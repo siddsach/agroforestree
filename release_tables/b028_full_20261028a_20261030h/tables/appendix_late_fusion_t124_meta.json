@@ -1,0 +1,18 @@
+{
+ "block_km": 10,
+ "sources": [
+  "s2_tcnn",
+  "s1_tcnn",
+  "ps_tcnn",
+  "ae_xgb",
+  "presto_xgb",
+  "tessera_xgb",
+  "gsv_lora",
+  "skysat_lora",
+  "lsinr"
+ ],
+ "n_subsets": 511,
+ "n_boot": 1000,
+ "n_pixels": 17671,
+ "grid": "0.05 for <= 3 sources, 0.1 for >= 4"
+}

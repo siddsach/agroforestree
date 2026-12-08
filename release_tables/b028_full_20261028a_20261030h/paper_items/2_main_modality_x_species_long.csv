@@ -1,0 +1,381 @@
+section,system,species,top5,positives,ap
+single,s2_tcnn,Aegle marmelos,0,129,0.017878943171078746
+single,s2_tcnn,Ailanthus excelsa,1,1074,0.22844560920737422
+single,s2_tcnn,Areca catechu,0,143,0.1910897706217876
+single,s2_tcnn,Azadirachta indica,1,4599,0.5294330527892562
+single,s2_tcnn,Cocos nucifera,1,1562,0.5059655120565628
+single,s2_tcnn,Dalbergia sissoo,0,427,0.06889784318507675
+single,s2_tcnn,Eucalyptus tereticornis,0,182,0.014622901174794787
+single,s2_tcnn,Ficus benghalensis,0,179,0.061784188067820864
+single,s2_tcnn,Ficus religiosa,0,284,0.06340484653266976
+single,s2_tcnn,Mangifera indica,0,294,0.0470578355495353
+single,s2_tcnn,Morus alba,0,270,0.0714871540567814
+single,s2_tcnn,Pongamia pinnata,0,828,0.23640308443751878
+single,s2_tcnn,Prosopis cineraria,1,1269,0.2756282915166037
+single,s2_tcnn,Prosopis juliflora,0,603,0.22766306148907947
+single,s2_tcnn,Samanea saman,0,99,0.030265314801361277
+single,s2_tcnn,Tamarindus indica,0,292,0.18005948116834342
+single,s2_tcnn,Tectona grandis,0,169,0.05453689557731747
+single,s2_tcnn,Vachellia nilotica,1,3607,0.40809551994620064
+single,s2_tcnn,Ziziphus jujuba,0,113,0.008657556248946572
+single,s1_tcnn,Aegle marmelos,0,129,0.015421250996304339
+single,s1_tcnn,Ailanthus excelsa,1,1074,0.1494530462517124
+single,s1_tcnn,Areca catechu,0,143,0.04470794864131792
+single,s1_tcnn,Azadirachta indica,1,4599,0.37468085664054934
+single,s1_tcnn,Cocos nucifera,1,1562,0.36003991054524154
+single,s1_tcnn,Dalbergia sissoo,0,427,0.046489858065729785
+single,s1_tcnn,Eucalyptus tereticornis,0,182,0.014792419330683378
+single,s1_tcnn,Ficus benghalensis,0,179,0.02874908305188798
+single,s1_tcnn,Ficus religiosa,0,284,0.03031764973368761
+single,s1_tcnn,Mangifera indica,0,294,0.03126308893634448
+single,s1_tcnn,Morus alba,0,270,0.0413213284964839
+single,s1_tcnn,Pongamia pinnata,0,828,0.1777978794892751
+single,s1_tcnn,Prosopis cineraria,1,1269,0.1650467835094982
+single,s1_tcnn,Prosopis juliflora,0,603,0.0970995347038951
+single,s1_tcnn,Samanea saman,0,99,0.021680874539797196
+single,s1_tcnn,Tamarindus indica,0,292,0.10216183064635571
+single,s1_tcnn,Tectona grandis,0,169,0.03554705926086759
+single,s1_tcnn,Vachellia nilotica,1,3607,0.29173310843528694
+single,s1_tcnn,Ziziphus jujuba,0,113,0.008915403753915955
+single,ps_tcnn,Aegle marmelos,0,129,0.02534888989528861
+single,ps_tcnn,Ailanthus excelsa,1,1074,0.22935729063998034
+single,ps_tcnn,Areca catechu,0,143,0.20883206711026836
+single,ps_tcnn,Azadirachta indica,1,4599,0.5656698420681575
+single,ps_tcnn,Cocos nucifera,1,1562,0.46047987570158605
+single,ps_tcnn,Dalbergia sissoo,0,427,0.07766458075418996
+single,ps_tcnn,Eucalyptus tereticornis,0,182,0.016682553483627738
+single,ps_tcnn,Ficus benghalensis,0,179,0.10381208868456986
+single,ps_tcnn,Ficus religiosa,0,284,0.06226549569269582
+single,ps_tcnn,Mangifera indica,0,294,0.03417420578086269
+single,ps_tcnn,Morus alba,0,270,0.07296150782828739
+single,ps_tcnn,Pongamia pinnata,0,828,0.21400411534366906
+single,ps_tcnn,Prosopis cineraria,1,1269,0.2840148606754732
+single,ps_tcnn,Prosopis juliflora,0,603,0.21175543613061712
+single,ps_tcnn,Samanea saman,0,99,0.028010946385417623
+single,ps_tcnn,Tamarindus indica,0,292,0.15964773309219782
+single,ps_tcnn,Tectona grandis,0,169,0.04088953235042801
+single,ps_tcnn,Vachellia nilotica,1,3607,0.4023520730098779
+single,ps_tcnn,Ziziphus jujuba,0,113,0.010112031615101586
+single,ae_xgb,Aegle marmelos,0,129,0.023546138551288096
+single,ae_xgb,Ailanthus excelsa,1,1074,0.19702137597578784
+single,ae_xgb,Areca catechu,0,143,0.1563723512672132
+single,ae_xgb,Azadirachta indica,1,4599,0.4837869031383166
+single,ae_xgb,Cocos nucifera,1,1562,0.5184441087591735
+single,ae_xgb,Dalbergia sissoo,0,427,0.061080533253942096
+single,ae_xgb,Eucalyptus tereticornis,0,182,0.014307181087782833
+single,ae_xgb,Ficus benghalensis,0,179,0.017638599242307436
+single,ae_xgb,Ficus religiosa,0,284,0.037598766387997515
+single,ae_xgb,Mangifera indica,0,294,0.032755217005159994
+single,ae_xgb,Morus alba,0,270,0.0439894989062426
+single,ae_xgb,Pongamia pinnata,0,828,0.19293888269577758
+single,ae_xgb,Prosopis cineraria,1,1269,0.25675695293838596
+single,ae_xgb,Prosopis juliflora,0,603,0.13816305110164212
+single,ae_xgb,Samanea saman,0,99,0.02490707308790158
+single,ae_xgb,Tamarindus indica,0,292,0.09531259377261755
+single,ae_xgb,Tectona grandis,0,169,0.038056567617462206
+single,ae_xgb,Vachellia nilotica,1,3607,0.35265693256195596
+single,ae_xgb,Ziziphus jujuba,0,113,0.006777099294183691
+single,presto_xgb,Aegle marmelos,0,129,0.02257062725837844
+single,presto_xgb,Ailanthus excelsa,1,1074,0.19935004337034093
+single,presto_xgb,Areca catechu,0,143,0.06651050122818061
+single,presto_xgb,Azadirachta indica,1,4599,0.475049033596648
+single,presto_xgb,Cocos nucifera,1,1562,0.41166052905107947
+single,presto_xgb,Dalbergia sissoo,0,427,0.05134327156664728
+single,presto_xgb,Eucalyptus tereticornis,0,182,0.014134769713089529
+single,presto_xgb,Ficus benghalensis,0,179,0.0443722143377364
+single,presto_xgb,Ficus religiosa,0,284,0.034588886491715036
+single,presto_xgb,Mangifera indica,0,294,0.03431169753688757
+single,presto_xgb,Morus alba,0,270,0.05678358900893585
+single,presto_xgb,Pongamia pinnata,0,828,0.1750873456590228
+single,presto_xgb,Prosopis cineraria,1,1269,0.2263956437361256
+single,presto_xgb,Prosopis juliflora,0,603,0.14811431803767428
+single,presto_xgb,Samanea saman,0,99,0.01387223401058181
+single,presto_xgb,Tamarindus indica,0,292,0.08934994611644796
+single,presto_xgb,Tectona grandis,0,169,0.0300909752221469
+single,presto_xgb,Vachellia nilotica,1,3607,0.3783027726082802
+single,presto_xgb,Ziziphus jujuba,0,113,0.009693916888800804
+single,tessera_xgb,Aegle marmelos,0,129,0.020181437716106462
+single,tessera_xgb,Ailanthus excelsa,1,1074,0.1732140348756166
+single,tessera_xgb,Areca catechu,0,143,0.15743755098750428
+single,tessera_xgb,Azadirachta indica,1,4599,0.4297921220153521
+single,tessera_xgb,Cocos nucifera,1,1562,0.4549526955193944
+single,tessera_xgb,Dalbergia sissoo,0,427,0.047692069964612394
+single,tessera_xgb,Eucalyptus tereticornis,0,182,0.017241058793857688
+single,tessera_xgb,Ficus benghalensis,0,179,0.030453481592830466
+single,tessera_xgb,Ficus religiosa,0,284,0.03158261335190038
+single,tessera_xgb,Mangifera indica,0,294,0.03374061276366054
+single,tessera_xgb,Morus alba,0,270,0.042202674399303954
+single,tessera_xgb,Pongamia pinnata,0,828,0.21097604099996456
+single,tessera_xgb,Prosopis cineraria,1,1269,0.20492695892241325
+single,tessera_xgb,Prosopis juliflora,0,603,0.10932509810894595
+single,tessera_xgb,Samanea saman,0,99,0.015294718596468476
+single,tessera_xgb,Tamarindus indica,0,292,0.10695256443552167
+single,tessera_xgb,Tectona grandis,0,169,0.026233322696602578
+single,tessera_xgb,Vachellia nilotica,1,3607,0.3468756406830301
+single,tessera_xgb,Ziziphus jujuba,0,113,0.009086696781586804
+single,gsv_lora,Aegle marmelos,0,129,0.06806823777960239
+single,gsv_lora,Ailanthus excelsa,1,1074,0.7217179454544957
+single,gsv_lora,Areca catechu,0,143,0.36953683860066244
+single,gsv_lora,Azadirachta indica,1,4599,0.7967930462384455
+single,gsv_lora,Cocos nucifera,1,1562,0.8623000960540707
+single,gsv_lora,Dalbergia sissoo,0,427,0.36574528761634567
+single,gsv_lora,Eucalyptus tereticornis,0,182,0.5555542976912878
+single,gsv_lora,Ficus benghalensis,0,179,0.335454320864124
+single,gsv_lora,Ficus religiosa,0,284,0.37789855009507084
+single,gsv_lora,Mangifera indica,0,294,0.28426674711440897
+single,gsv_lora,Morus alba,0,270,0.4382199901873404
+single,gsv_lora,Pongamia pinnata,0,828,0.48344305871066157
+single,gsv_lora,Prosopis cineraria,1,1269,0.6070426377447659
+single,gsv_lora,Prosopis juliflora,0,603,0.6545884456407709
+single,gsv_lora,Samanea saman,0,99,0.24624833068756183
+single,gsv_lora,Tamarindus indica,0,292,0.2821334401331222
+single,gsv_lora,Tectona grandis,0,169,0.2955766872821346
+single,gsv_lora,Vachellia nilotica,1,3607,0.7803402569031759
+single,gsv_lora,Ziziphus jujuba,0,113,0.0853545035202878
+single,skysat_lora,Aegle marmelos,0,129,0.009555640094815973
+single,skysat_lora,Ailanthus excelsa,1,1074,0.11679870707891174
+single,skysat_lora,Areca catechu,0,143,0.031179299880631173
+single,skysat_lora,Azadirachta indica,1,4599,0.38911905970400745
+single,skysat_lora,Cocos nucifera,1,1562,0.2675944217199582
+single,skysat_lora,Dalbergia sissoo,0,427,0.033631518935841424
+single,skysat_lora,Eucalyptus tereticornis,0,182,0.009983104316360075
+single,skysat_lora,Ficus benghalensis,0,179,0.012505796567443658
+single,skysat_lora,Ficus religiosa,0,284,0.014138515522784296
+single,skysat_lora,Mangifera indica,0,294,0.023500042732172096
+single,skysat_lora,Morus alba,0,270,0.025337962274475517
+single,skysat_lora,Pongamia pinnata,0,828,0.09930936994340728
+single,skysat_lora,Prosopis cineraria,1,1269,0.1405596845617468
+single,skysat_lora,Prosopis juliflora,0,603,0.05991358436243918
+single,skysat_lora,Samanea saman,0,99,0.027330651915835162
+single,skysat_lora,Tamarindus indica,0,292,0.04636626934186954
+single,skysat_lora,Tectona grandis,0,169,0.014396248948664099
+single,skysat_lora,Vachellia nilotica,1,3607,0.3047461964197492
+single,skysat_lora,Ziziphus jujuba,0,113,0.005691299803985255
+single,lsinr,Aegle marmelos,0,129,0.015665107582105212
+single,lsinr,Ailanthus excelsa,1,1074,0.19700857121302237
+single,lsinr,Areca catechu,0,143,0.12589607200124525
+single,lsinr,Azadirachta indica,1,4599,0.3942217662657955
+single,lsinr,Cocos nucifera,1,1562,0.4764865771232969
+single,lsinr,Dalbergia sissoo,0,427,0.0612376090947492
+single,lsinr,Eucalyptus tereticornis,0,182,0.02101703757620404
+single,lsinr,Ficus benghalensis,0,179,0.016726925512992687
+single,lsinr,Ficus religiosa,0,284,0.041344918180721696
+single,lsinr,Mangifera indica,0,294,0.03279927239105511
+single,lsinr,Morus alba,0,270,0.03482876814703942
+single,lsinr,Pongamia pinnata,0,828,0.16843075660772244
+single,lsinr,Prosopis cineraria,1,1269,0.18353384090670125
+single,lsinr,Prosopis juliflora,0,603,0.12121795917002715
+single,lsinr,Samanea saman,0,99,0.034039869448147124
+single,lsinr,Tamarindus indica,0,292,0.10766205377865622
+single,lsinr,Tectona grandis,0,169,0.05094380087151916
+single,lsinr,Vachellia nilotica,1,3607,0.29120707907148413
+single,lsinr,Ziziphus jujuba,0,113,0.008041553737785739
+single,lnet,Aegle marmelos,0,129,0.011809064481579269
+single,lnet,Ailanthus excelsa,1,1074,0.17328877631636888
+single,lnet,Areca catechu,0,143,0.10186160285320832
+single,lnet,Azadirachta indica,1,4599,0.43684564811480675
+single,lnet,Cocos nucifera,1,1562,0.46219219912801673
+single,lnet,Dalbergia sissoo,0,427,0.05602631198348241
+single,lnet,Eucalyptus tereticornis,0,182,0.013314497600507612
+single,lnet,Ficus benghalensis,0,179,0.01627553389561861
+single,lnet,Ficus religiosa,0,284,0.03405016734456287
+single,lnet,Mangifera indica,0,294,0.03243356720897237
+single,lnet,Morus alba,0,270,0.03246549654472605
+single,lnet,Pongamia pinnata,0,828,0.14763615331537497
+single,lnet,Prosopis cineraria,1,1269,0.21616852020540678
+single,lnet,Prosopis juliflora,0,603,0.08751332822000198
+single,lnet,Samanea saman,0,99,0.025614022208283068
+single,lnet,Tamarindus indica,0,292,0.1196593530361514
+single,lnet,Tectona grandis,0,169,0.03504280686907429
+single,lnet,Vachellia nilotica,1,3607,0.2539047757467043
+single,lnet,Ziziphus jujuba,0,113,0.008946132072609605
+intermediate fusion,midfusion_config1,Aegle marmelos,0,129,0.0214118248154243
+intermediate fusion,midfusion_config1,Ailanthus excelsa,1,1074,0.23449407146562745
+intermediate fusion,midfusion_config1,Areca catechu,0,143,0.18050154461103807
+intermediate fusion,midfusion_config1,Azadirachta indica,1,4599,0.5502073618919674
+intermediate fusion,midfusion_config1,Cocos nucifera,1,1562,0.5227166907582237
+intermediate fusion,midfusion_config1,Dalbergia sissoo,0,427,0.06523752456435075
+intermediate fusion,midfusion_config1,Eucalyptus tereticornis,0,182,0.01603271145578617
+intermediate fusion,midfusion_config1,Ficus benghalensis,0,179,0.05714618840347982
+intermediate fusion,midfusion_config1,Ficus religiosa,0,284,0.055045682665964435
+intermediate fusion,midfusion_config1,Mangifera indica,0,294,0.05309870085237311
+intermediate fusion,midfusion_config1,Morus alba,0,270,0.06699622381676838
+intermediate fusion,midfusion_config1,Pongamia pinnata,0,828,0.2287881189322391
+intermediate fusion,midfusion_config1,Prosopis cineraria,1,1269,0.2709126902310551
+intermediate fusion,midfusion_config1,Prosopis juliflora,0,603,0.24602920040799886
+intermediate fusion,midfusion_config1,Samanea saman,0,99,0.03151091274297002
+intermediate fusion,midfusion_config1,Tamarindus indica,0,292,0.151900438960802
+intermediate fusion,midfusion_config1,Tectona grandis,0,169,0.053138075773300396
+intermediate fusion,midfusion_config1,Vachellia nilotica,1,3607,0.4306930657506662
+intermediate fusion,midfusion_config1,Ziziphus jujuba,0,113,0.009680377040022633
+intermediate fusion,midfusion_config2,Aegle marmelos,0,129,0.021747398884629038
+intermediate fusion,midfusion_config2,Ailanthus excelsa,1,1074,0.2286734053523992
+intermediate fusion,midfusion_config2,Areca catechu,0,143,0.21999967308846374
+intermediate fusion,midfusion_config2,Azadirachta indica,1,4599,0.5471981076455446
+intermediate fusion,midfusion_config2,Cocos nucifera,1,1562,0.5015701752635215
+intermediate fusion,midfusion_config2,Dalbergia sissoo,0,427,0.06193184752797423
+intermediate fusion,midfusion_config2,Eucalyptus tereticornis,0,182,0.016876159500654426
+intermediate fusion,midfusion_config2,Ficus benghalensis,0,179,0.06148726842369209
+intermediate fusion,midfusion_config2,Ficus religiosa,0,284,0.04950022632772024
+intermediate fusion,midfusion_config2,Mangifera indica,0,294,0.051668193129473544
+intermediate fusion,midfusion_config2,Morus alba,0,270,0.07565825859004219
+intermediate fusion,midfusion_config2,Pongamia pinnata,0,828,0.20201474815124346
+intermediate fusion,midfusion_config2,Prosopis cineraria,1,1269,0.27668886576507307
+intermediate fusion,midfusion_config2,Prosopis juliflora,0,603,0.25721073423514257
+intermediate fusion,midfusion_config2,Samanea saman,0,99,0.031217387957609873
+intermediate fusion,midfusion_config2,Tamarindus indica,0,292,0.15565331829752377
+intermediate fusion,midfusion_config2,Tectona grandis,0,169,0.04732955972998775
+intermediate fusion,midfusion_config2,Vachellia nilotica,1,3607,0.4332123515952586
+intermediate fusion,midfusion_config2,Ziziphus jujuba,0,113,0.009357783625497374
+intermediate fusion,midfusion_config3,Aegle marmelos,0,129,0.04025063048309196
+intermediate fusion,midfusion_config3,Ailanthus excelsa,1,1074,0.7208754356618258
+intermediate fusion,midfusion_config3,Areca catechu,0,143,0.4068602309525318
+intermediate fusion,midfusion_config3,Azadirachta indica,1,4599,0.8224029246423568
+intermediate fusion,midfusion_config3,Cocos nucifera,1,1562,0.8567964212735268
+intermediate fusion,midfusion_config3,Dalbergia sissoo,0,427,0.28977078003353934
+intermediate fusion,midfusion_config3,Eucalyptus tereticornis,0,182,0.050771411843876214
+intermediate fusion,midfusion_config3,Ficus benghalensis,0,179,0.2134070737997889
+intermediate fusion,midfusion_config3,Ficus religiosa,0,284,0.22081610047144112
+intermediate fusion,midfusion_config3,Mangifera indica,0,294,0.08929371875002862
+intermediate fusion,midfusion_config3,Morus alba,0,270,0.27619774434859296
+intermediate fusion,midfusion_config3,Pongamia pinnata,0,828,0.34684454704805223
+intermediate fusion,midfusion_config3,Prosopis cineraria,1,1269,0.5603861417611309
+intermediate fusion,midfusion_config3,Prosopis juliflora,0,603,0.6069103679875171
+intermediate fusion,midfusion_config3,Samanea saman,0,99,0.05497627398180922
+intermediate fusion,midfusion_config3,Tamarindus indica,0,292,0.3106540384485386
+intermediate fusion,midfusion_config3,Tectona grandis,0,169,0.093028403900806
+intermediate fusion,midfusion_config3,Vachellia nilotica,1,3607,0.7727436437477962
+intermediate fusion,midfusion_config3,Ziziphus jujuba,0,113,0.05163804348725568
+reference late fusion,late S2+PS,Aegle marmelos,0,129,0.024875597409629947
+reference late fusion,late S2+PS,Ailanthus excelsa,1,1074,0.24399205066450577
+reference late fusion,late S2+PS,Areca catechu,0,143,0.23961676582980368
+reference late fusion,late S2+PS,Azadirachta indica,1,4599,0.5762638627032285
+reference late fusion,late S2+PS,Cocos nucifera,1,1562,0.5268700670996891
+reference late fusion,late S2+PS,Dalbergia sissoo,0,427,0.08059401018997983
+reference late fusion,late S2+PS,Eucalyptus tereticornis,0,182,0.016324158340092265
+reference late fusion,late S2+PS,Ficus benghalensis,0,179,0.10632480911126639
+reference late fusion,late S2+PS,Ficus religiosa,0,284,0.07287857278364292
+reference late fusion,late S2+PS,Mangifera indica,0,294,0.04853482053741696
+reference late fusion,late S2+PS,Morus alba,0,270,0.08372280257191889
+reference late fusion,late S2+PS,Pongamia pinnata,0,828,0.24970644740585435
+reference late fusion,late S2+PS,Prosopis cineraria,1,1269,0.2935841239860842
+reference late fusion,late S2+PS,Prosopis juliflora,0,603,0.24137804030304083
+reference late fusion,late S2+PS,Samanea saman,0,99,0.0313603687286661
+reference late fusion,late S2+PS,Tamarindus indica,0,292,0.1834227158911332
+reference late fusion,late S2+PS,Tectona grandis,0,169,0.054537191430152274
+reference late fusion,late S2+PS,Vachellia nilotica,1,3607,0.42977466689007765
+reference late fusion,late S2+PS,Ziziphus jujuba,0,113,0.010694803015238343
+reference late fusion,late S2+SINR,Aegle marmelos,0,129,0.01861675805786945
+reference late fusion,late S2+SINR,Ailanthus excelsa,1,1074,0.2355888778408035
+reference late fusion,late S2+SINR,Areca catechu,0,143,0.20370223985660574
+reference late fusion,late S2+SINR,Azadirachta indica,1,4599,0.5286113387151203
+reference late fusion,late S2+SINR,Cocos nucifera,1,1562,0.5252467753836844
+reference late fusion,late S2+SINR,Dalbergia sissoo,0,427,0.07307851433434616
+reference late fusion,late S2+SINR,Eucalyptus tereticornis,0,182,0.01567468127159473
+reference late fusion,late S2+SINR,Ficus benghalensis,0,179,0.06897312621992317
+reference late fusion,late S2+SINR,Ficus religiosa,0,284,0.0654006438453382
+reference late fusion,late S2+SINR,Mangifera indica,0,294,0.04452310160915607
+reference late fusion,late S2+SINR,Morus alba,0,270,0.07465313488530942
+reference late fusion,late S2+SINR,Pongamia pinnata,0,828,0.23705275804539483
+reference late fusion,late S2+SINR,Prosopis cineraria,1,1269,0.2752205137230148
+reference late fusion,late S2+SINR,Prosopis juliflora,0,603,0.22825459586426589
+reference late fusion,late S2+SINR,Samanea saman,0,99,0.033905750714792245
+reference late fusion,late S2+SINR,Tamarindus indica,0,292,0.1808791462757592
+reference late fusion,late S2+SINR,Tectona grandis,0,169,0.056491984217761214
+reference late fusion,late S2+SINR,Vachellia nilotica,1,3607,0.4080558271551609
+reference late fusion,late S2+SINR,Ziziphus jujuba,0,113,0.009057333115741152
+reference late fusion,late S2+S1+PS,Aegle marmelos,0,129,0.021527969030176484
+reference late fusion,late S2+S1+PS,Ailanthus excelsa,1,1074,0.23392920679143414
+reference late fusion,late S2+S1+PS,Areca catechu,0,143,0.2235670196808498
+reference late fusion,late S2+S1+PS,Azadirachta indica,1,4599,0.5631628864848379
+reference late fusion,late S2+S1+PS,Cocos nucifera,1,1562,0.5073728346651528
+reference late fusion,late S2+S1+PS,Dalbergia sissoo,0,427,0.08101456861603196
+reference late fusion,late S2+S1+PS,Eucalyptus tereticornis,0,182,0.016022378343174395
+reference late fusion,late S2+S1+PS,Ficus benghalensis,0,179,0.11327211510167721
+reference late fusion,late S2+S1+PS,Ficus religiosa,0,284,0.06553542616539944
+reference late fusion,late S2+S1+PS,Mangifera indica,0,294,0.05094916373472427
+reference late fusion,late S2+S1+PS,Morus alba,0,270,0.08629209333643549
+reference late fusion,late S2+S1+PS,Pongamia pinnata,0,828,0.25552351584623817
+reference late fusion,late S2+S1+PS,Prosopis cineraria,1,1269,0.2896865280085697
+reference late fusion,late S2+S1+PS,Prosopis juliflora,0,603,0.24078201174202307
+reference late fusion,late S2+S1+PS,Samanea saman,0,99,0.031184332152033485
+reference late fusion,late S2+S1+PS,Tamarindus indica,0,292,0.17469975013595043
+reference late fusion,late S2+S1+PS,Tectona grandis,0,169,0.05634412942264792
+reference late fusion,late S2+S1+PS,Vachellia nilotica,1,3607,0.426944114591278
+reference late fusion,late S2+S1+PS,Ziziphus jujuba,0,113,0.012468776197809875
+reference late fusion,late S2+S1+PS+SINR,Aegle marmelos,0,129,0.022136947723217313
+reference late fusion,late S2+S1+PS+SINR,Ailanthus excelsa,1,1074,0.2367792413835045
+reference late fusion,late S2+S1+PS+SINR,Areca catechu,0,143,0.22774868592230613
+reference late fusion,late S2+S1+PS+SINR,Azadirachta indica,1,4599,0.5650473155243031
+reference late fusion,late S2+S1+PS+SINR,Cocos nucifera,1,1562,0.5125816003810671
+reference late fusion,late S2+S1+PS+SINR,Dalbergia sissoo,0,427,0.08220917280931751
+reference late fusion,late S2+S1+PS+SINR,Eucalyptus tereticornis,0,182,0.01636451569450813
+reference late fusion,late S2+S1+PS+SINR,Ficus benghalensis,0,179,0.1089386451939787
+reference late fusion,late S2+S1+PS+SINR,Ficus religiosa,0,284,0.06769270865286611
+reference late fusion,late S2+S1+PS+SINR,Mangifera indica,0,294,0.04866936384335203
+reference late fusion,late S2+S1+PS+SINR,Morus alba,0,270,0.08783103341788626
+reference late fusion,late S2+S1+PS+SINR,Pongamia pinnata,0,828,0.2548366192197979
+reference late fusion,late S2+S1+PS+SINR,Prosopis cineraria,1,1269,0.2912515197776253
+reference late fusion,late S2+S1+PS+SINR,Prosopis juliflora,0,603,0.2415411860196138
+reference late fusion,late S2+S1+PS+SINR,Samanea saman,0,99,0.031676103568210406
+reference late fusion,late S2+S1+PS+SINR,Tamarindus indica,0,292,0.17294865503276793
+reference late fusion,late S2+S1+PS+SINR,Tectona grandis,0,169,0.05729542081588772
+reference late fusion,late S2+S1+PS+SINR,Vachellia nilotica,1,3607,0.4277509039864292
+reference late fusion,late S2+S1+PS+SINR,Ziziphus jujuba,0,113,0.01325817658328314
+reference late fusion,late all 9 sources,Aegle marmelos,0,129,0.06230861283558889
+reference late fusion,late all 9 sources,Ailanthus excelsa,1,1074,0.7370761480241708
+reference late fusion,late all 9 sources,Areca catechu,0,143,0.505096351785282
+reference late fusion,late all 9 sources,Azadirachta indica,1,4599,0.8188182329707039
+reference late fusion,late all 9 sources,Cocos nucifera,1,1562,0.8440575633586413
+reference late fusion,late all 9 sources,Dalbergia sissoo,0,427,0.4012101589136298
+reference late fusion,late all 9 sources,Eucalyptus tereticornis,0,182,0.54535692053161
+reference late fusion,late all 9 sources,Ficus benghalensis,0,179,0.358992429654308
+reference late fusion,late all 9 sources,Ficus religiosa,0,284,0.3760775087253982
+reference late fusion,late all 9 sources,Mangifera indica,0,294,0.266402634248748
+reference late fusion,late all 9 sources,Morus alba,0,270,0.402950831179436
+reference late fusion,late all 9 sources,Pongamia pinnata,0,828,0.5014957068656092
+reference late fusion,late all 9 sources,Prosopis cineraria,1,1269,0.6221580081782636
+reference late fusion,late all 9 sources,Prosopis juliflora,0,603,0.6935507261799156
+reference late fusion,late all 9 sources,Samanea saman,0,99,0.23375592754956084
+reference late fusion,late all 9 sources,Tamarindus indica,0,292,0.33854284668493817
+reference late fusion,late all 9 sources,Tectona grandis,0,169,0.2974227629650621
+reference late fusion,late all 9 sources,Vachellia nilotica,1,3607,0.7785662373375862
+reference late fusion,late all 9 sources,Ziziphus jujuba,0,113,0.08543756157940818
+reference geo prior,geo GSV x SINR,Aegle marmelos,0,129,0.08397630858617715
+reference geo prior,geo GSV x SINR,Ailanthus excelsa,1,1074,0.6990920699165787
+reference geo prior,geo GSV x SINR,Areca catechu,0,143,0.47090497114774366
+reference geo prior,geo GSV x SINR,Azadirachta indica,1,4599,0.7872001245596103
+reference geo prior,geo GSV x SINR,Cocos nucifera,1,1562,0.8394400411643957
+reference geo prior,geo GSV x SINR,Dalbergia sissoo,0,427,0.3718331695346005
+reference geo prior,geo GSV x SINR,Eucalyptus tereticornis,0,182,0.4644684627623376
+reference geo prior,geo GSV x SINR,Ficus benghalensis,0,179,0.3414632493836255
+reference geo prior,geo GSV x SINR,Ficus religiosa,0,284,0.3564059683653642
+reference geo prior,geo GSV x SINR,Mangifera indica,0,294,0.2019736464844405
+reference geo prior,geo GSV x SINR,Morus alba,0,270,0.39928191184061684
+reference geo prior,geo GSV x SINR,Pongamia pinnata,0,828,0.4773587384167446
+reference geo prior,geo GSV x SINR,Prosopis cineraria,1,1269,0.5925220286625652
+reference geo prior,geo GSV x SINR,Prosopis juliflora,0,603,0.6296374886836613
+reference geo prior,geo GSV x SINR,Samanea saman,0,99,0.2803132069292912
+reference geo prior,geo GSV x SINR,Tamarindus indica,0,292,0.33524240575076414
+reference geo prior,geo GSV x SINR,Tectona grandis,0,169,0.3087387657436233
+reference geo prior,geo GSV x SINR,Vachellia nilotica,1,3607,0.7338062874523571
+reference geo prior,geo GSV x SINR,Ziziphus jujuba,0,113,0.06326769602525431
+reference geo prior,geo S2 x SINR,Aegle marmelos,0,129,0.01973688121897789
+reference geo prior,geo S2 x SINR,Ailanthus excelsa,1,1074,0.23639204857241203
+reference geo prior,geo S2 x SINR,Areca catechu,0,143,0.19415433668116144
+reference geo prior,geo S2 x SINR,Azadirachta indica,1,4599,0.5122857480506501
+reference geo prior,geo S2 x SINR,Cocos nucifera,1,1562,0.5391751331845015
+reference geo prior,geo S2 x SINR,Dalbergia sissoo,0,427,0.07467031376055534
+reference geo prior,geo S2 x SINR,Eucalyptus tereticornis,0,182,0.016559467329130353
+reference geo prior,geo S2 x SINR,Ficus benghalensis,0,179,0.06196532944187916
+reference geo prior,geo S2 x SINR,Ficus religiosa,0,284,0.062384863632423994
+reference geo prior,geo S2 x SINR,Mangifera indica,0,294,0.04095663998442378
+reference geo prior,geo S2 x SINR,Morus alba,0,270,0.06655263905268528
+reference geo prior,geo S2 x SINR,Pongamia pinnata,0,828,0.23340615262933812
+reference geo prior,geo S2 x SINR,Prosopis cineraria,1,1269,0.2659199161847505
+reference geo prior,geo S2 x SINR,Prosopis juliflora,0,603,0.21280942316069568
+reference geo prior,geo S2 x SINR,Samanea saman,0,99,0.034969583465573044
+reference geo prior,geo S2 x SINR,Tamarindus indica,0,292,0.17001764353332688
+reference geo prior,geo S2 x SINR,Tectona grandis,0,169,0.056614796068631526
+reference geo prior,geo S2 x SINR,Vachellia nilotica,1,3607,0.4051275903066478
+reference geo prior,geo S2 x SINR,Ziziphus jujuba,0,113,0.009158621192534412

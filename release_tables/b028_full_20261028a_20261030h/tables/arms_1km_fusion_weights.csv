@@ -1,0 +1,5 @@
+image,location,w_fold0,w_fold1,w_fold2,w_fold3,w_fold4
+s2_tcnn,lsinr,0.8,0.7,1.0,0.65,0.85
+s2_tcnn,lnet,0.6,0.65,0.8,0.8,0.85
+s2_xgb,lsinr,0.6,0.7,1.0,0.55,0.85
+s2_xgb,lnet,0.55,0.7,0.8,0.6,0.75

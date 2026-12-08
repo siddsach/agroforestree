@@ -1,0 +1,5362 @@
+{
+ "pass_": true,
+ "tolerance": 1e-09,
+ "worst_abs_diff": 1.6653345369377348e-16,
+ "n_pixels": 17671,
+ "tables": {
+  "eval_10km": {
+   "rows_checked": 37,
+   "rows_in_table": 37,
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "eval_15km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "eval_1km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "eval_5km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "eval_fewshot_10km": {
+   "rows_checked": 81,
+   "rows_in_table": null,
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "eval_10km_combos": {
+   "rows_checked": 515,
+   "rows_in_table": 515,
+   "max_abs_diff": 1.6653345369377348e-16
+  }
+ },
+ "detail": {
+  "eval_10km": {
+   "rows_checked": 37,
+   "rows_in_table": 37,
+   "max_abs_diff": 5.551115123125783e-17,
+   "rows": {
+    "ae_xgb": {
+     "independent": {
+      "all": 0.1416899908760599,
+      "Karnataka": 0.10862236637863235,
+      "Rajasthan": 0.12189540212396578
+     },
+     "max_abs_diff": 0.0
+    },
+    "gsv_lora": {
+     "independent": {
+      "all": 0.4531727746483334,
+      "Karnataka": 0.3165321042974163,
+      "Rajasthan": 0.4864773585312248
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "lnet": {
+     "independent": {
+      "all": 0.11921305037607664,
+      "Karnataka": 0.08591370027779952,
+      "Rajasthan": 0.09893447747810248
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "lnet_satclip": {
+     "independent": {
+      "all": 0.12518166429294333,
+      "Karnataka": 0.08843305767288737,
+      "Rajasthan": 0.11012748515982325
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "lnet_sinrext": {
+     "independent": {
+      "all": 0.12538680935061466,
+      "Karnataka": 0.10142772102539306,
+      "Rajasthan": 0.10140826653611192
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "lsinr": {
+     "independent": {
+      "all": 0.1253847125621195,
+      "Karnataka": 0.10288310690136002,
+      "Rajasthan": 0.10072101557734636
+     },
+     "max_abs_diff": 0.0
+    },
+    "presto_xgb": {
+     "independent": {
+      "all": 0.1306095955494063,
+      "Karnataka": 0.08967729963233062,
+      "Rajasthan": 0.12559356963234541
+     },
+     "max_abs_diff": 0.0
+    },
+    "ps_tcnn": {
+     "independent": {
+      "all": 0.16884395401275246,
+      "Karnataka": 0.1105067945565364,
+      "Rajasthan": 0.15791818190130247
+     },
+     "max_abs_diff": 0.0
+    },
+    "s12_tcnn": {
+     "independent": {
+      "all": 0.16971790445462864,
+      "Karnataka": 0.11485228995699051,
+      "Rajasthan": 0.1526612920533923
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s1_tcnn": {
+     "independent": {
+      "all": 0.10722204815941234,
+      "Karnataka": 0.07887951895835985,
+      "Rajasthan": 0.0953061439984678
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_mlp": {
+     "independent": {
+      "all": 0.14448465685783204,
+      "Karnataka": 0.0977020651961511,
+      "Rajasthan": 0.13453191150443156
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_mlp_apsel": {
+     "independent": {
+      "all": 0.14478520735205824,
+      "Karnataka": 0.09723661286506306,
+      "Rajasthan": 0.1350871291995256
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_tcnn": {
+     "independent": {
+      "all": 0.1695461506104268,
+      "Karnataka": 0.1157251164753836,
+      "Rajasthan": 0.1505530581788222
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb": {
+     "independent": {
+      "all": 0.13106952005431682,
+      "Karnataka": 0.09014754615796973,
+      "Rajasthan": 0.12124669825058283
+     },
+     "max_abs_diff": 0.0
+    },
+    "satclip_ext": {
+     "independent": {
+      "all": 0.0861454981078027,
+      "Karnataka": 0.07019220645817081,
+      "Rajasthan": 0.07647695755788195
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "satclip_ext_ft": {
+     "independent": {
+      "all": 0.11660489967545681,
+      "Karnataka": 0.08590695420328992,
+      "Rajasthan": 0.09986547951592213
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "satclip_tgt": {
+     "independent": {
+      "all": 0.11480055759934327,
+      "Karnataka": 0.08602204849192428,
+      "Rajasthan": 0.09827429386077255
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "sinr_ext": {
+     "independent": {
+      "all": 0.07167702614229175,
+      "Karnataka": 0.06186685807457738,
+      "Rajasthan": 0.07490811258544838
+     },
+     "max_abs_diff": 6.938893903907228e-18
+    },
+    "sinr_ext_ft": {
+     "independent": {
+      "all": 0.12577102885844624,
+      "Karnataka": 0.10343433855742412,
+      "Rajasthan": 0.10215013187510034
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "skysat_lora": {
+     "independent": {
+      "all": 0.08587670390132096,
+      "Karnataka": 0.05856365261318054,
+      "Rajasthan": 0.09459424025360459
+     },
+     "max_abs_diff": 0.0
+    },
+    "tessera_xgb": {
+     "independent": {
+      "all": 0.12990323122129857,
+      "Karnataka": 0.10022836899566043,
+      "Rajasthan": 0.10929524038238204
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_tcnn+lsinr": {
+     "independent": {
+      "all": 0.1727887947964022,
+      "Karnataka": 0.12158922112432083,
+      "Rajasthan": 0.15127420412007717
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn+lnet": {
+     "independent": {
+      "all": 0.1717543460350322,
+      "Karnataka": 0.11866526100547843,
+      "Rajasthan": 0.15160500110859126
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb+lsinr": {
+     "independent": {
+      "all": 0.13369452024961648,
+      "Karnataka": 0.09638632084646528,
+      "Rajasthan": 0.1138633209336258
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "s2_xgb+lnet": {
+     "independent": {
+      "all": 0.1308186314998106,
+      "Karnataka": 0.08800265757056236,
+      "Rajasthan": 0.11531428036140366
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_mlp+lsinr": {
+     "independent": {
+      "all": 0.14590983513239306,
+      "Karnataka": 0.1042420960314295,
+      "Rajasthan": 0.1281492897185488
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_mlp+lnet": {
+     "independent": {
+      "all": 0.13126134267834902,
+      "Karnataka": 0.09010253857580146,
+      "Rajasthan": 0.12245748791690492
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "s2_mlp_apsel+lsinr": {
+     "independent": {
+      "all": 0.15043486228701788,
+      "Karnataka": 0.10943256832635555,
+      "Rajasthan": 0.1306286428301304
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_mlp_apsel+lnet": {
+     "independent": {
+      "all": 0.1346956577646563,
+      "Karnataka": 0.09710129612969529,
+      "Rajasthan": 0.11828067051994386
+     },
+     "max_abs_diff": 0.0
+    },
+    "s1_tcnn+lsinr": {
+     "independent": {
+      "all": 0.13022740215236087,
+      "Karnataka": 0.10170198722752483,
+      "Rajasthan": 0.10927199256682212
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s1_tcnn+lnet": {
+     "independent": {
+      "all": 0.1231541159694458,
+      "Karnataka": 0.08927313113840789,
+      "Rajasthan": 0.10532408188666391
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s12_tcnn+lsinr": {
+     "independent": {
+      "all": 0.1700546230982605,
+      "Karnataka": 0.11757907818732445,
+      "Rajasthan": 0.1508460136013592
+     },
+     "max_abs_diff": 0.0
+    },
+    "s12_tcnn+lnet": {
+     "independent": {
+      "all": 0.17277710441565805,
+      "Karnataka": 0.11657596313916417,
+      "Rajasthan": 0.15527214976926804
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "ae_xgb+lsinr": {
+     "independent": {
+      "all": 0.13537578890635144,
+      "Karnataka": 0.1035999670010149,
+      "Rajasthan": 0.11724366632918351
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "ae_xgb+lnet": {
+     "independent": {
+      "all": 0.13113069291250246,
+      "Karnataka": 0.09988604821400847,
+      "Rajasthan": 0.11265618589063418
+     },
+     "max_abs_diff": 0.0
+    },
+    "ps_tcnn+lsinr": {
+     "independent": {
+      "all": 0.16960878563524678,
+      "Karnataka": 0.11448635807591508,
+      "Rajasthan": 0.15503861204007788
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "ps_tcnn+lnet": {
+     "independent": {
+      "all": 0.1655810002681025,
+      "Karnataka": 0.11063292085595604,
+      "Rajasthan": 0.15079632499938442
+     },
+     "max_abs_diff": 0.0
+    }
+   }
+  },
+  "eval_15km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17,
+   "rows": {
+    "lnet": {
+     "independent": {
+      "all": 0.11593045947219818,
+      "Karnataka": 0.08583798720124242,
+      "Rajasthan": 0.09841002475573435
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "lsinr": {
+     "independent": {
+      "all": 0.12405755607093498,
+      "Karnataka": 0.09226795348069071,
+      "Rajasthan": 0.10604919642560509
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_tcnn": {
+     "independent": {
+      "all": 0.16179977990632088,
+      "Karnataka": 0.1044385756018242,
+      "Rajasthan": 0.15335040989609625
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "s2_tcnn_loc": {
+     "independent": {
+      "all": 0.16372799152651757,
+      "Karnataka": 0.1067244396925082,
+      "Rajasthan": 0.15162054402612862
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb": {
+     "independent": {
+      "all": 0.12241979961846339,
+      "Karnataka": 0.0816758446383,
+      "Rajasthan": 0.11809914525569053
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn+lsinr": {
+     "independent": {
+      "all": 0.16691878985462652,
+      "Karnataka": 0.11259774023317057,
+      "Rajasthan": 0.15340552524877957
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn+lnet": {
+     "independent": {
+      "all": 0.16516490094281877,
+      "Karnataka": 0.11001563816233184,
+      "Rajasthan": 0.1529008270565148
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb+lsinr": {
+     "independent": {
+      "all": 0.12544136859411065,
+      "Karnataka": 0.0880379543187344,
+      "Rajasthan": 0.11824920403921195
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb+lnet": {
+     "independent": {
+      "all": 0.12486572103682281,
+      "Karnataka": 0.08829920406160585,
+      "Rajasthan": 0.11156645435581226
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    }
+   }
+  },
+  "eval_1km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17,
+   "rows": {
+    "lnet": {
+     "independent": {
+      "all": 0.13162283176756828,
+      "Karnataka": 0.09826265992973207,
+      "Rajasthan": 0.11106765201878058
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "lsinr": {
+     "independent": {
+      "all": 0.14808558840837668,
+      "Karnataka": 0.11294883545431109,
+      "Rajasthan": 0.12519319839870344
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn": {
+     "independent": {
+      "all": 0.19338428356396706,
+      "Karnataka": 0.13294074171092107,
+      "Rajasthan": 0.1797074313554976
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn_loc": {
+     "independent": {
+      "all": 0.1953910655907476,
+      "Karnataka": 0.13704916681628704,
+      "Rajasthan": 0.1789199571395672
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb": {
+     "independent": {
+      "all": 0.14455603333901063,
+      "Karnataka": 0.10158362663697654,
+      "Rajasthan": 0.13696139883212893
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn+lsinr": {
+     "independent": {
+      "all": 0.19487362052102178,
+      "Karnataka": 0.1351524311726704,
+      "Rajasthan": 0.18008284100716482
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn+lnet": {
+     "independent": {
+      "all": 0.1979629605985018,
+      "Karnataka": 0.13670828787113787,
+      "Rajasthan": 0.18174197942939413
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_xgb+lsinr": {
+     "independent": {
+      "all": 0.13886234039420994,
+      "Karnataka": 0.10212548102340069,
+      "Rajasthan": 0.1295471480288249
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_xgb+lnet": {
+     "independent": {
+      "all": 0.14807299428188828,
+      "Karnataka": 0.10573149632469617,
+      "Rajasthan": 0.1357369781286534
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    }
+   }
+  },
+  "eval_5km": {
+   "rows_checked": 9,
+   "rows_in_table": 9,
+   "max_abs_diff": 2.7755575615628914e-17,
+   "rows": {
+    "lnet": {
+     "independent": {
+      "all": 0.11955212800602082,
+      "Karnataka": 0.08550954266802284,
+      "Rajasthan": 0.10219680070400709
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "lsinr": {
+     "independent": {
+      "all": 0.13242094910126898,
+      "Karnataka": 0.09693860186315553,
+      "Rajasthan": 0.11345243279961988
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_tcnn": {
+     "independent": {
+      "all": 0.17753420559831362,
+      "Karnataka": 0.11714495955485718,
+      "Rajasthan": 0.16148614211800152
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_tcnn_loc": {
+     "independent": {
+      "all": 0.17705178360617668,
+      "Karnataka": 0.11857342892066944,
+      "Rajasthan": 0.16133007106046882
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_xgb": {
+     "independent": {
+      "all": 0.13570578163447958,
+      "Karnataka": 0.0889037218073126,
+      "Rajasthan": 0.12901595971179264
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "s2_tcnn+lsinr": {
+     "independent": {
+      "all": 0.183238513595749,
+      "Karnataka": 0.12148304101999849,
+      "Rajasthan": 0.16631566534935743
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_tcnn+lnet": {
+     "independent": {
+      "all": 0.17846206832950876,
+      "Karnataka": 0.11699044346194204,
+      "Rajasthan": 0.16173260437476528
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_xgb+lsinr": {
+     "independent": {
+      "all": 0.15455678177407728,
+      "Karnataka": 0.10357679866603177,
+      "Rajasthan": 0.14011433470959717
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_xgb+lnet": {
+     "independent": {
+      "all": 0.13053439616040677,
+      "Karnataka": 0.08972258327114072,
+      "Rajasthan": 0.11792833051941386
+     },
+     "max_abs_diff": 0.0
+    }
+   }
+  },
+  "eval_fewshot_10km": {
+   "rows_checked": 81,
+   "rows_in_table": null,
+   "max_abs_diff": 5.551115123125783e-17,
+   "rows": {
+    "k1/shot42/ae_xgb": {
+     "independent": {
+      "all": 0.05589524787295781,
+      "Karnataka": 0.057731047516991166,
+      "Rajasthan": 0.06897067316873644
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot42/gsv_lora": {
+     "independent": {
+      "all": 0.12700978685519404,
+      "Karnataka": 0.12264354701759894,
+      "Rajasthan": 0.14410175842362302
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "k1/shot42/lsinr": {
+     "independent": {
+      "all": 0.06759271072123897,
+      "Karnataka": 0.061875047523486174,
+      "Rajasthan": 0.07731813109118023
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot42/presto_xgb": {
+     "independent": {
+      "all": 0.0630534839940816,
+      "Karnataka": 0.060554365504491336,
+      "Rajasthan": 0.07328617354545106
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot42/ps_tcnn": {
+     "independent": {
+      "all": 0.05453162103890366,
+      "Karnataka": 0.05721149728773078,
+      "Rajasthan": 0.06991233961341049
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot42/s1_tcnn": {
+     "independent": {
+      "all": 0.053619142920977934,
+      "Karnataka": 0.052605531076232295,
+      "Rajasthan": 0.07227902696799593
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot42/s2_tcnn": {
+     "independent": {
+      "all": 0.05216687784977686,
+      "Karnataka": 0.05353925656232115,
+      "Rajasthan": 0.07158393087317749
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot42/skysat_lora": {
+     "independent": {
+      "all": 0.05066577090010391,
+      "Karnataka": 0.05432032982114342,
+      "Rajasthan": 0.07033201221907638
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot42/tessera_xgb": {
+     "independent": {
+      "all": 0.053093417386668944,
+      "Karnataka": 0.05267737415331869,
+      "Rajasthan": 0.06831018641129825
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot43/ae_xgb": {
+     "independent": {
+      "all": 0.05425917704207521,
+      "Karnataka": 0.05391306929843111,
+      "Rajasthan": 0.07221714588561061
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k1/shot43/gsv_lora": {
+     "independent": {
+      "all": 0.12476544073776202,
+      "Karnataka": 0.12374542714238196,
+      "Rajasthan": 0.14378544479530933
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k1/shot43/lsinr": {
+     "independent": {
+      "all": 0.06971419676896233,
+      "Karnataka": 0.05984413209125512,
+      "Rajasthan": 0.07580742996250792
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot43/presto_xgb": {
+     "independent": {
+      "all": 0.05708518045408423,
+      "Karnataka": 0.05482513076191183,
+      "Rajasthan": 0.07092192934058687
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot43/ps_tcnn": {
+     "independent": {
+      "all": 0.05462568255336312,
+      "Karnataka": 0.05549178712954847,
+      "Rajasthan": 0.07121870138009542
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot43/s1_tcnn": {
+     "independent": {
+      "all": 0.053432251613428426,
+      "Karnataka": 0.05250560247373824,
+      "Rajasthan": 0.072064339962478
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot43/s2_tcnn": {
+     "independent": {
+      "all": 0.06090228660385015,
+      "Karnataka": 0.061054896700503375,
+      "Rajasthan": 0.0698329217095812
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot43/skysat_lora": {
+     "independent": {
+      "all": 0.05049475293107365,
+      "Karnataka": 0.05401669460950198,
+      "Rajasthan": 0.07028432126360629
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot43/tessera_xgb": {
+     "independent": {
+      "all": 0.05577801945402274,
+      "Karnataka": 0.05684638534624446,
+      "Rajasthan": 0.07304118771643665
+     },
+     "max_abs_diff": 6.938893903907228e-18
+    },
+    "k1/shot44/ae_xgb": {
+     "independent": {
+      "all": 0.05755654073627206,
+      "Karnataka": 0.05743269757512362,
+      "Rajasthan": 0.07410424572984231
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot44/gsv_lora": {
+     "independent": {
+      "all": 0.1275827583910718,
+      "Karnataka": 0.12566418535097648,
+      "Rajasthan": 0.1441958674460652
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k1/shot44/lsinr": {
+     "independent": {
+      "all": 0.07945826581457924,
+      "Karnataka": 0.06484131155875986,
+      "Rajasthan": 0.07864604251181706
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot44/presto_xgb": {
+     "independent": {
+      "all": 0.0592178989861113,
+      "Karnataka": 0.05298217409548214,
+      "Rajasthan": 0.07535047556503945
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot44/ps_tcnn": {
+     "independent": {
+      "all": 0.05900399630090802,
+      "Karnataka": 0.05375465612860897,
+      "Rajasthan": 0.0739575967212606
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k1/shot44/s1_tcnn": {
+     "independent": {
+      "all": 0.053235903378812344,
+      "Karnataka": 0.05365070691588905,
+      "Rajasthan": 0.07105289603208058
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k1/shot44/s2_tcnn": {
+     "independent": {
+      "all": 0.05755619029129553,
+      "Karnataka": 0.055861396709113276,
+      "Rajasthan": 0.07335346471586794
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot44/skysat_lora": {
+     "independent": {
+      "all": 0.0505776044018817,
+      "Karnataka": 0.0539992379291336,
+      "Rajasthan": 0.07027669296569354
+     },
+     "max_abs_diff": 0.0
+    },
+    "k1/shot44/tessera_xgb": {
+     "independent": {
+      "all": 0.052614144712428444,
+      "Karnataka": 0.05817888499868727,
+      "Rajasthan": 0.0663925049376183
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot42/ae_xgb": {
+     "independent": {
+      "all": 0.07546154670184935,
+      "Karnataka": 0.06692088771603988,
+      "Rajasthan": 0.08083115431012934
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot42/gsv_lora": {
+     "independent": {
+      "all": 0.11893246417159294,
+      "Karnataka": 0.1136558605177937,
+      "Rajasthan": 0.13473855123918257
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k10/shot42/lsinr": {
+     "independent": {
+      "all": 0.09965909295871697,
+      "Karnataka": 0.06886342775069106,
+      "Rajasthan": 0.08609029565933084
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot42/presto_xgb": {
+     "independent": {
+      "all": 0.07679460886586888,
+      "Karnataka": 0.06258932077418737,
+      "Rajasthan": 0.08572174069801215
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot42/ps_tcnn": {
+     "independent": {
+      "all": 0.06509374510401525,
+      "Karnataka": 0.05815556355135068,
+      "Rajasthan": 0.07900809175756511
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot42/s1_tcnn": {
+     "independent": {
+      "all": 0.05860843852340208,
+      "Karnataka": 0.05236086312855038,
+      "Rajasthan": 0.07122546549199833
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot42/s2_tcnn": {
+     "independent": {
+      "all": 0.09940558935753573,
+      "Karnataka": 0.0784886113100478,
+      "Rajasthan": 0.09033868756619735
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k10/shot42/skysat_lora": {
+     "independent": {
+      "all": 0.05064225518998039,
+      "Karnataka": 0.05400684250419191,
+      "Rajasthan": 0.07042221119031324
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot42/tessera_xgb": {
+     "independent": {
+      "all": 0.07493706649746812,
+      "Karnataka": 0.06845779874120674,
+      "Rajasthan": 0.07954344567121999
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot43/ae_xgb": {
+     "independent": {
+      "all": 0.08306203543956657,
+      "Karnataka": 0.07465305616366935,
+      "Rajasthan": 0.08197843281395616
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/gsv_lora": {
+     "independent": {
+      "all": 0.12426444367418468,
+      "Karnataka": 0.12066767566915637,
+      "Rajasthan": 0.1386878177067927
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k10/shot43/lsinr": {
+     "independent": {
+      "all": 0.09930420189843776,
+      "Karnataka": 0.06988776458080873,
+      "Rajasthan": 0.08921394363707201
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot43/presto_xgb": {
+     "independent": {
+      "all": 0.0758733277095061,
+      "Karnataka": 0.062374607464229494,
+      "Rajasthan": 0.08483598240412911
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/ps_tcnn": {
+     "independent": {
+      "all": 0.0935630654436746,
+      "Karnataka": 0.07027904793781753,
+      "Rajasthan": 0.08942207173793122
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/s1_tcnn": {
+     "independent": {
+      "all": 0.07063168674479474,
+      "Karnataka": 0.05772603950284858,
+      "Rajasthan": 0.07889833315299612
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/s2_tcnn": {
+     "independent": {
+      "all": 0.09239949874132687,
+      "Karnataka": 0.07210299678464448,
+      "Rajasthan": 0.08673191951714157
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/skysat_lora": {
+     "independent": {
+      "all": 0.05039975532756311,
+      "Karnataka": 0.05407670457104896,
+      "Rajasthan": 0.07034703315078275
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot43/tessera_xgb": {
+     "independent": {
+      "all": 0.06934676397738515,
+      "Karnataka": 0.06141530901144447,
+      "Rajasthan": 0.07754143834918183
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot44/ae_xgb": {
+     "independent": {
+      "all": 0.09351284651820939,
+      "Karnataka": 0.08463575708185782,
+      "Rajasthan": 0.0814600881729843
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot44/gsv_lora": {
+     "independent": {
+      "all": 0.11392577668346393,
+      "Karnataka": 0.1111830679339655,
+      "Rajasthan": 0.1293893987899014
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k10/shot44/lsinr": {
+     "independent": {
+      "all": 0.09653619087905675,
+      "Karnataka": 0.07046334376965446,
+      "Rajasthan": 0.08455138111722883
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot44/presto_xgb": {
+     "independent": {
+      "all": 0.06892756235681606,
+      "Karnataka": 0.05879570375124833,
+      "Rajasthan": 0.08013184314946663
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot44/ps_tcnn": {
+     "independent": {
+      "all": 0.06818403346367898,
+      "Karnataka": 0.061373856610194205,
+      "Rajasthan": 0.07841709901212388
+     },
+     "max_abs_diff": 6.938893903907228e-18
+    },
+    "k10/shot44/s1_tcnn": {
+     "independent": {
+      "all": 0.061812999195692185,
+      "Karnataka": 0.05263117527763553,
+      "Rajasthan": 0.07587432855935625
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k10/shot44/s2_tcnn": {
+     "independent": {
+      "all": 0.09527628947442683,
+      "Karnataka": 0.08170395901227098,
+      "Rajasthan": 0.08354106614682026
+     },
+     "max_abs_diff": 0.0
+    },
+    "k10/shot44/skysat_lora": {
+     "independent": {
+      "all": 0.050517425068656356,
+      "Karnataka": 0.053978607736756966,
+      "Rajasthan": 0.07034993455266073
+     },
+     "max_abs_diff": 6.938893903907228e-18
+    },
+    "k10/shot44/tessera_xgb": {
+     "independent": {
+      "all": 0.08106546477635071,
+      "Karnataka": 0.0697124270174076,
+      "Rajasthan": 0.07869551445051993
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k100/shot42/ae_xgb": {
+     "independent": {
+      "all": 0.11122471050858113,
+      "Karnataka": 0.09283605572003527,
+      "Rajasthan": 0.10044731988911755
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k100/shot42/gsv_lora": {
+     "independent": {
+      "all": 0.26613727941778836,
+      "Karnataka": 0.22182194955491208,
+      "Rajasthan": 0.28671692834619183
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "k100/shot42/lsinr": {
+     "independent": {
+      "all": 0.12059331669072153,
+      "Karnataka": 0.09397297193565332,
+      "Rajasthan": 0.0964496830023105
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot42/presto_xgb": {
+     "independent": {
+      "all": 0.10196876796175977,
+      "Karnataka": 0.06843045197835343,
+      "Rajasthan": 0.10322544119408172
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k100/shot42/ps_tcnn": {
+     "independent": {
+      "all": 0.12693932694423088,
+      "Karnataka": 0.08463607923530311,
+      "Rajasthan": 0.11638986927484378
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k100/shot42/s1_tcnn": {
+     "independent": {
+      "all": 0.09262059666214864,
+      "Karnataka": 0.06993011031211528,
+      "Rajasthan": 0.08551296405300136
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot42/s2_tcnn": {
+     "independent": {
+      "all": 0.13066473641230764,
+      "Karnataka": 0.09402336263592365,
+      "Rajasthan": 0.11193706620534138
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot42/skysat_lora": {
+     "independent": {
+      "all": 0.0666384951656672,
+      "Karnataka": 0.05663909340106154,
+      "Rajasthan": 0.07309151683648488
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot42/tessera_xgb": {
+     "independent": {
+      "all": 0.10202476894117124,
+      "Karnataka": 0.08444023930693796,
+      "Rajasthan": 0.09048810077533484
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/ae_xgb": {
+     "independent": {
+      "all": 0.11963754157946602,
+      "Karnataka": 0.09012575138446993,
+      "Rajasthan": 0.09913883940572091
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/gsv_lora": {
+     "independent": {
+      "all": 0.26592060384637417,
+      "Karnataka": 0.21996338599080784,
+      "Rajasthan": 0.28527383429529135
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "k100/shot43/lsinr": {
+     "independent": {
+      "all": 0.11904762699183602,
+      "Karnataka": 0.09507567485179286,
+      "Rajasthan": 0.09568493134285798
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/presto_xgb": {
+     "independent": {
+      "all": 0.10228370307942578,
+      "Karnataka": 0.06777431498004535,
+      "Rajasthan": 0.10236028602193703
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/ps_tcnn": {
+     "independent": {
+      "all": 0.1244232168925292,
+      "Karnataka": 0.08060996990139911,
+      "Rajasthan": 0.11623761910751444
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/s1_tcnn": {
+     "independent": {
+      "all": 0.09086927765736992,
+      "Karnataka": 0.06811646514622868,
+      "Rajasthan": 0.08410896581022513
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k100/shot43/s2_tcnn": {
+     "independent": {
+      "all": 0.12199488333240786,
+      "Karnataka": 0.08079573172481097,
+      "Rajasthan": 0.11235804617181562
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/skysat_lora": {
+     "independent": {
+      "all": 0.06669333161437078,
+      "Karnataka": 0.0563438251537903,
+      "Rajasthan": 0.07322584827611453
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot43/tessera_xgb": {
+     "independent": {
+      "all": 0.10165536970485291,
+      "Karnataka": 0.08349344910224607,
+      "Rajasthan": 0.08923602268197574
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot44/ae_xgb": {
+     "independent": {
+      "all": 0.11257729141900205,
+      "Karnataka": 0.08464186005641608,
+      "Rajasthan": 0.10071353794437084
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k100/shot44/gsv_lora": {
+     "independent": {
+      "all": 0.268352943983497,
+      "Karnataka": 0.2226611035468016,
+      "Rajasthan": 0.2895328021232077
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "k100/shot44/lsinr": {
+     "independent": {
+      "all": 0.11856206651961652,
+      "Karnataka": 0.08770453264603148,
+      "Rajasthan": 0.09551671201263012
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "k100/shot44/presto_xgb": {
+     "independent": {
+      "all": 0.10163461722021108,
+      "Karnataka": 0.06925679955367599,
+      "Rajasthan": 0.10047162687233122
+     },
+     "max_abs_diff": 4.163336342344337e-17
+    },
+    "k100/shot44/ps_tcnn": {
+     "independent": {
+      "all": 0.1297717965653786,
+      "Karnataka": 0.08675596768911162,
+      "Rajasthan": 0.11853741660307834
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot44/s1_tcnn": {
+     "independent": {
+      "all": 0.09012069470191056,
+      "Karnataka": 0.06844715471883446,
+      "Rajasthan": 0.08221966394758837
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot44/s2_tcnn": {
+     "independent": {
+      "all": 0.12384826419683252,
+      "Karnataka": 0.0834428794857129,
+      "Rajasthan": 0.11050255875803712
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "k100/shot44/skysat_lora": {
+     "independent": {
+      "all": 0.06570557627094278,
+      "Karnataka": 0.058089998180112665,
+      "Rajasthan": 0.07122060581136867
+     },
+     "max_abs_diff": 0.0
+    },
+    "k100/shot44/tessera_xgb": {
+     "independent": {
+      "all": 0.10914432965071605,
+      "Karnataka": 0.08534081118001753,
+      "Rajasthan": 0.09315896394541698
+     },
+     "max_abs_diff": 0.0
+    }
+   }
+  },
+  "eval_10km_combos": {
+   "rows_checked": 515,
+   "rows_in_table": 515,
+   "max_abs_diff": 1.6653345369377348e-16,
+   "rows": {
+    "S2": {
+     "independent": {
+      "all": 0.1695461506104268,
+      "Karnataka": 0.1157251164753836,
+      "Rajasthan": 0.1505530581788222
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1": {
+     "independent": {
+      "all": 0.10722204815941234,
+      "Karnataka": 0.07887951895835985,
+      "Rajasthan": 0.0953061439984678
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS": {
+     "independent": {
+      "all": 0.16884395401275246,
+      "Karnataka": 0.1105067945565364,
+      "Rajasthan": 0.15791818190130247
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE": {
+     "independent": {
+      "all": 0.1416899908760599,
+      "Karnataka": 0.10862236637863235,
+      "Rajasthan": 0.12189540212396578
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto": {
+     "independent": {
+      "all": 0.1306095955494063,
+      "Karnataka": 0.08967729963233062,
+      "Rajasthan": 0.12559356963234541
+     },
+     "max_abs_diff": 0.0
+    },
+    "Tessera": {
+     "independent": {
+      "all": 0.12990323122129857,
+      "Karnataka": 0.10022836899566043,
+      "Rajasthan": 0.10929524038238204
+     },
+     "max_abs_diff": 0.0
+    },
+    "GSV": {
+     "independent": {
+      "all": 0.4531727746483334,
+      "Karnataka": 0.3165321042974163,
+      "Rajasthan": 0.4864773585312248
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "SkySat": {
+     "independent": {
+      "all": 0.08587670390132096,
+      "Karnataka": 0.05856365261318054,
+      "Rajasthan": 0.09459424025360459
+     },
+     "max_abs_diff": 0.0
+    },
+    "SINR": {
+     "independent": {
+      "all": 0.1253847125621195,
+      "Karnataka": 0.10288310690136002,
+      "Rajasthan": 0.10072101557734636
+     },
+     "max_abs_diff": 0.0
+    },
+    "s2_mlp": {
+     "independent": {
+      "all": 0.14448465685783204,
+      "Karnataka": 0.0977020651961511,
+      "Rajasthan": 0.13453191150443156
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "s2_xgb": {
+     "independent": {
+      "all": 0.13106952005431682,
+      "Karnataka": 0.09014754615796973,
+      "Rajasthan": 0.12124669825058283
+     },
+     "max_abs_diff": 0.0
+    },
+    "lnet": {
+     "independent": {
+      "all": 0.11921305037607664,
+      "Karnataka": 0.08591370027779952,
+      "Rajasthan": 0.09893447747810248
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "s12_tcnn": {
+     "independent": {
+      "all": 0.16971790445462864,
+      "Karnataka": 0.11485228995699051,
+      "Rajasthan": 0.1526612920533923
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1": {
+     "independent": {
+      "all": 0.16957566220697906,
+      "Karnataka": 0.11418671642613573,
+      "Rajasthan": 0.15150651252411604
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS": {
+     "independent": {
+      "all": 0.18497136183639057,
+      "Karnataka": 0.12466956163281856,
+      "Rajasthan": 0.16715783565222136
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE": {
+     "independent": {
+      "all": 0.16867953484808584,
+      "Karnataka": 0.11962418500034629,
+      "Rajasthan": 0.14657338499934017
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Presto": {
+     "independent": {
+      "all": 0.1680565549207859,
+      "Karnataka": 0.11505232246905878,
+      "Rajasthan": 0.14851943234133141
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Tessera": {
+     "independent": {
+      "all": 0.1685942844800763,
+      "Karnataka": 0.12131140415982145,
+      "Rajasthan": 0.14402633135419776
+     },
+     "max_abs_diff": 8.326672684688674e-17
+    },
+    "S2+GSV": {
+     "independent": {
+      "all": 0.4718764345896743,
+      "Karnataka": 0.32549825747876526,
+      "Rajasthan": 0.48444940434995126
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+SkySat": {
+     "independent": {
+      "all": 0.16695243507066762,
+      "Karnataka": 0.11283297599702986,
+      "Rajasthan": 0.1503040641259986
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+SINR": {
+     "independent": {
+      "all": 0.1727887947964022,
+      "Karnataka": 0.12158922112432083,
+      "Rajasthan": 0.15127420412007717
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS": {
+     "independent": {
+      "all": 0.17293579066058484,
+      "Karnataka": 0.1143986633101861,
+      "Rajasthan": 0.1616823892321076
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE": {
+     "independent": {
+      "all": 0.13655693842692784,
+      "Karnataka": 0.10742173703252694,
+      "Rajasthan": 0.11738746381022623
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Presto": {
+     "independent": {
+      "all": 0.13515245778244625,
+      "Karnataka": 0.09380945882227776,
+      "Rajasthan": 0.12741804871998869
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+Tessera": {
+     "independent": {
+      "all": 0.13262615411195303,
+      "Karnataka": 0.1012132399489176,
+      "Rajasthan": 0.11185813408845972
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+GSV": {
+     "independent": {
+      "all": 0.4567134321216479,
+      "Karnataka": 0.3173890711800048,
+      "Rajasthan": 0.478068529358505
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+SkySat": {
+     "independent": {
+      "all": 0.10961625150398752,
+      "Karnataka": 0.07268608471144242,
+      "Rajasthan": 0.1029149543596845
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+SINR": {
+     "independent": {
+      "all": 0.13022740215236087,
+      "Karnataka": 0.10170198722752483,
+      "Rajasthan": 0.10927199256682212
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE": {
+     "independent": {
+      "all": 0.1751400933857385,
+      "Karnataka": 0.12492900424937017,
+      "Rajasthan": 0.15420574114492314
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+Presto": {
+     "independent": {
+      "all": 0.1729968887121487,
+      "Karnataka": 0.11546060143032952,
+      "Rajasthan": 0.161637423174838
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "PS+Tessera": {
+     "independent": {
+      "all": 0.17114594044413298,
+      "Karnataka": 0.11899168615729833,
+      "Rajasthan": 0.15496389338004724
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+GSV": {
+     "independent": {
+      "all": 0.4767025384769677,
+      "Karnataka": 0.3267404181484166,
+      "Rajasthan": 0.4919325351854592
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+SkySat": {
+     "independent": {
+      "all": 0.1679214706802339,
+      "Karnataka": 0.10862468333900542,
+      "Rajasthan": 0.15860744385049325
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+SINR": {
+     "independent": {
+      "all": 0.16960878563524678,
+      "Karnataka": 0.11448635807591508,
+      "Rajasthan": 0.15503861204007788
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto": {
+     "independent": {
+      "all": 0.14634287086299266,
+      "Karnataka": 0.10662934943944165,
+      "Rajasthan": 0.13115880352881876
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Tessera": {
+     "independent": {
+      "all": 0.14980241902430644,
+      "Karnataka": 0.11716826247490061,
+      "Rajasthan": 0.12378617516847859
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "AE+GSV": {
+     "independent": {
+      "all": 0.4660235027455655,
+      "Karnataka": 0.3236346190601608,
+      "Rajasthan": 0.4858960770097685
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+SkySat": {
+     "independent": {
+      "all": 0.1293171661377517,
+      "Karnataka": 0.09237783765753986,
+      "Rajasthan": 0.1207204035199355
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "AE+SINR": {
+     "independent": {
+      "all": 0.13537578890635144,
+      "Karnataka": 0.1035999670010149,
+      "Rajasthan": 0.11724366632918351
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "Presto+Tessera": {
+     "independent": {
+      "all": 0.14413916221760595,
+      "Karnataka": 0.10407542784561769,
+      "Rajasthan": 0.12923411018129047
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto+GSV": {
+     "independent": {
+      "all": 0.4561840022516768,
+      "Karnataka": 0.30724131267731164,
+      "Rajasthan": 0.48161942702205834
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "Presto+SkySat": {
+     "independent": {
+      "all": 0.12142583122523148,
+      "Karnataka": 0.08517093625120298,
+      "Rajasthan": 0.11882189267812149
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "Presto+SINR": {
+     "independent": {
+      "all": 0.13606196807256116,
+      "Karnataka": 0.10300566182317865,
+      "Rajasthan": 0.1186678265409002
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "Tessera+GSV": {
+     "independent": {
+      "all": 0.45187496620296946,
+      "Karnataka": 0.30903283903422823,
+      "Rajasthan": 0.47835145195341805
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "Tessera+SkySat": {
+     "independent": {
+      "all": 0.12483728562417963,
+      "Karnataka": 0.0978002591953833,
+      "Rajasthan": 0.10722961026496396
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "Tessera+SINR": {
+     "independent": {
+      "all": 0.13306518400674627,
+      "Karnataka": 0.1016058585999184,
+      "Rajasthan": 0.11231088386350511
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "GSV+SkySat": {
+     "independent": {
+      "all": 0.452617021295748,
+      "Karnataka": 0.31003850874471095,
+      "Rajasthan": 0.48508903963677447
+     },
+     "max_abs_diff": 0.0
+    },
+    "GSV+SINR": {
+     "independent": {
+      "all": 0.4704868882018108,
+      "Karnataka": 0.32538543841020207,
+      "Rajasthan": 0.480557777030805
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "SkySat+SINR": {
+     "independent": {
+      "all": 0.12663504877305165,
+      "Karnataka": 0.10192364748022735,
+      "Rajasthan": 0.10353952663492308
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS": {
+     "independent": {
+      "all": 0.18159362210770758,
+      "Karnataka": 0.12169823155735028,
+      "Rajasthan": 0.16470236857178092
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE": {
+     "independent": {
+      "all": 0.1619624258847012,
+      "Karnataka": 0.11481906438361143,
+      "Rajasthan": 0.14219751829666946
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Presto": {
+     "independent": {
+      "all": 0.16257264094028073,
+      "Karnataka": 0.11121576355188531,
+      "Rajasthan": 0.14460382482289627
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Tessera": {
+     "independent": {
+      "all": 0.15951202278480317,
+      "Karnataka": 0.11588613381375149,
+      "Rajasthan": 0.13655943771372245
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+GSV": {
+     "independent": {
+      "all": 0.46684794409342223,
+      "Karnataka": 0.32162432365632304,
+      "Rajasthan": 0.4790881787631598
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+SkySat": {
+     "independent": {
+      "all": 0.1659882893483853,
+      "Karnataka": 0.10905860076919957,
+      "Rajasthan": 0.15257234653967183
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+SINR": {
+     "independent": {
+      "all": 0.17237931984346067,
+      "Karnataka": 0.11767913345071021,
+      "Rajasthan": 0.15363928467994123
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE": {
+     "independent": {
+      "all": 0.1776202942259576,
+      "Karnataka": 0.12933066420568506,
+      "Rajasthan": 0.15449374261498208
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Presto": {
+     "independent": {
+      "all": 0.1820126821651767,
+      "Karnataka": 0.1251514430011558,
+      "Rajasthan": 0.16302672176354885
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Tessera": {
+     "independent": {
+      "all": 0.18111100138394634,
+      "Karnataka": 0.1257558764487665,
+      "Rajasthan": 0.16218020673507977
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+GSV": {
+     "independent": {
+      "all": 0.4729170893072601,
+      "Karnataka": 0.3239440539076757,
+      "Rajasthan": 0.4845334138260626
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+SkySat": {
+     "independent": {
+      "all": 0.18288215376198702,
+      "Karnataka": 0.12237890993934765,
+      "Rajasthan": 0.16649208630075035
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+SINR": {
+     "independent": {
+      "all": 0.18299415421377757,
+      "Karnataka": 0.12488503580878821,
+      "Rajasthan": 0.1644790551897699
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto": {
+     "independent": {
+      "all": 0.17182960400392538,
+      "Karnataka": 0.12128417487068655,
+      "Rajasthan": 0.15177928052829087
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Tessera": {
+     "independent": {
+      "all": 0.17446882629959393,
+      "Karnataka": 0.12794927561913924,
+      "Rajasthan": 0.14885967818602897
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+GSV": {
+     "independent": {
+      "all": 0.45173303338717874,
+      "Karnataka": 0.3153582755717108,
+      "Rajasthan": 0.46380754427431264
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+SkySat": {
+     "independent": {
+      "all": 0.17172755384423408,
+      "Karnataka": 0.12157223355018826,
+      "Rajasthan": 0.15141987120489528
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+SINR": {
+     "independent": {
+      "all": 0.16473449044563823,
+      "Karnataka": 0.11722263758614986,
+      "Rajasthan": 0.14354958295196066
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+Presto+Tessera": {
+     "independent": {
+      "all": 0.16481772877870607,
+      "Karnataka": 0.11417801234945377,
+      "Rajasthan": 0.14915958863549889
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+Presto+GSV": {
+     "independent": {
+      "all": 0.45405896307455984,
+      "Karnataka": 0.3141661841923665,
+      "Rajasthan": 0.46734811112657165
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Presto+SkySat": {
+     "independent": {
+      "all": 0.15934486918490653,
+      "Karnataka": 0.1081184547920474,
+      "Rajasthan": 0.1449103952533025
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Presto+SINR": {
+     "independent": {
+      "all": 0.16697212767846914,
+      "Karnataka": 0.11911111287170084,
+      "Rajasthan": 0.14491951847832057
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Tessera+GSV": {
+     "independent": {
+      "all": 0.46648482124601137,
+      "Karnataka": 0.32465262273639645,
+      "Rajasthan": 0.4758831434817225
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16421623946443062,
+      "Karnataka": 0.11799393525851318,
+      "Rajasthan": 0.14093272126609505
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Tessera+SINR": {
+     "independent": {
+      "all": 0.1718774197037496,
+      "Karnataka": 0.12281887259193144,
+      "Rajasthan": 0.14898641879883073
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+GSV+SkySat": {
+     "independent": {
+      "all": 0.4700179305494262,
+      "Karnataka": 0.3223009667043103,
+      "Rajasthan": 0.48236116928169565
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+GSV+SINR": {
+     "independent": {
+      "all": 0.47294668877310464,
+      "Karnataka": 0.3248877613248323,
+      "Rajasthan": 0.4809925419456511
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+SkySat+SINR": {
+     "independent": {
+      "all": 0.1705066540703202,
+      "Karnataka": 0.11653935168563805,
+      "Rajasthan": 0.15214749302962632
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+AE": {
+     "independent": {
+      "all": 0.16984843745104375,
+      "Karnataka": 0.12377111958549561,
+      "Rajasthan": 0.14881602695143292
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+Presto": {
+     "independent": {
+      "all": 0.1767209273574946,
+      "Karnataka": 0.11810210497161992,
+      "Rajasthan": 0.16430783366478965
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+Tessera": {
+     "independent": {
+      "all": 0.17066340848479863,
+      "Karnataka": 0.12018466583077293,
+      "Rajasthan": 0.15406378763835984
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+GSV": {
+     "independent": {
+      "all": 0.4749718346677066,
+      "Karnataka": 0.32170748805779226,
+      "Rajasthan": 0.49053564477844924
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+SkySat": {
+     "independent": {
+      "all": 0.1662442005166018,
+      "Karnataka": 0.10909176336394887,
+      "Rajasthan": 0.15812636145250258
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+SINR": {
+     "independent": {
+      "all": 0.17302596358217456,
+      "Karnataka": 0.11688478282120643,
+      "Rajasthan": 0.15934364792185493
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+AE+Presto": {
+     "independent": {
+      "all": 0.14148169126122043,
+      "Karnataka": 0.10694941317126537,
+      "Rajasthan": 0.12471647910878177
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+AE+Tessera": {
+     "independent": {
+      "all": 0.14573236998655661,
+      "Karnataka": 0.1152071714425592,
+      "Rajasthan": 0.12057368518245846
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+GSV": {
+     "independent": {
+      "all": 0.4519723591384026,
+      "Karnataka": 0.31438656743006155,
+      "Rajasthan": 0.47046402802878806
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE+SkySat": {
+     "independent": {
+      "all": 0.12921672041660245,
+      "Karnataka": 0.10019215182479062,
+      "Rajasthan": 0.11388318554031587
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+AE+SINR": {
+     "independent": {
+      "all": 0.14176968265766954,
+      "Karnataka": 0.1103317592165983,
+      "Rajasthan": 0.11889384906294934
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+Presto+Tessera": {
+     "independent": {
+      "all": 0.14632447833451537,
+      "Karnataka": 0.10486268720486097,
+      "Rajasthan": 0.13182585523604168
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+GSV": {
+     "independent": {
+      "all": 0.4540972211621444,
+      "Karnataka": 0.31279831796401353,
+      "Rajasthan": 0.4701229372138395
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+SkySat": {
+     "independent": {
+      "all": 0.13300479911038382,
+      "Karnataka": 0.0903170046640592,
+      "Rajasthan": 0.12819505340516898
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+SINR": {
+     "independent": {
+      "all": 0.1384924679997019,
+      "Karnataka": 0.10557615597288754,
+      "Rajasthan": 0.12002889728374475
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Tessera+GSV": {
+     "independent": {
+      "all": 0.448933929993101,
+      "Karnataka": 0.3101292494941226,
+      "Rajasthan": 0.4692317770909565
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+Tessera+SkySat": {
+     "independent": {
+      "all": 0.13166303551105132,
+      "Karnataka": 0.09665711649086375,
+      "Rajasthan": 0.11437173073650173
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Tessera+SINR": {
+     "independent": {
+      "all": 0.13155371410799455,
+      "Karnataka": 0.10502264412529613,
+      "Rajasthan": 0.10774235719057539
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+GSV+SkySat": {
+     "independent": {
+      "all": 0.4552281146781734,
+      "Karnataka": 0.30853972252450923,
+      "Rajasthan": 0.4775855471219829
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+GSV+SINR": {
+     "independent": {
+      "all": 0.4702772303832342,
+      "Karnataka": 0.3281405050932466,
+      "Rajasthan": 0.4788212629393706
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+SkySat+SINR": {
+     "independent": {
+      "all": 0.13070507852857113,
+      "Karnataka": 0.09637228891985779,
+      "Rajasthan": 0.11437206802880524
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+Presto": {
+     "independent": {
+      "all": 0.17111487872048275,
+      "Karnataka": 0.1230288068953432,
+      "Rajasthan": 0.15279428409557066
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Tessera": {
+     "independent": {
+      "all": 0.17598883948140862,
+      "Karnataka": 0.12711287371737623,
+      "Rajasthan": 0.1535060032353486
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+GSV": {
+     "independent": {
+      "all": 0.46544786539916355,
+      "Karnataka": 0.32421514775612914,
+      "Rajasthan": 0.477928852470901
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+SkySat": {
+     "independent": {
+      "all": 0.17186108880878193,
+      "Karnataka": 0.12146466172107581,
+      "Rajasthan": 0.1525027824368989
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+SINR": {
+     "independent": {
+      "all": 0.16540378778282083,
+      "Karnataka": 0.12027361208149442,
+      "Rajasthan": 0.1435084993264279
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+Presto+Tessera": {
+     "independent": {
+      "all": 0.1664745271416603,
+      "Karnataka": 0.11681711394628021,
+      "Rajasthan": 0.15170741062161516
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "PS+Presto+GSV": {
+     "independent": {
+      "all": 0.4744605663462842,
+      "Karnataka": 0.32432520691078565,
+      "Rajasthan": 0.48828678986769736
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+Presto+SkySat": {
+     "independent": {
+      "all": 0.17381037637378727,
+      "Karnataka": 0.11542641705931742,
+      "Rajasthan": 0.16303524150175533
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Presto+SINR": {
+     "independent": {
+      "all": 0.17354156197706122,
+      "Karnataka": 0.11846373618937345,
+      "Rajasthan": 0.15749793979190713
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+Tessera+GSV": {
+     "independent": {
+      "all": 0.4690470628661178,
+      "Karnataka": 0.32094024617678624,
+      "Rajasthan": 0.48362480949078673
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17473668182408097,
+      "Karnataka": 0.12015784180546228,
+      "Rajasthan": 0.1585796868154635
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Tessera+SINR": {
+     "independent": {
+      "all": 0.1723750040979345,
+      "Karnataka": 0.12211881447435219,
+      "Rajasthan": 0.1523115520587485
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+GSV+SkySat": {
+     "independent": {
+      "all": 0.4735773472815163,
+      "Karnataka": 0.3210941859584787,
+      "Rajasthan": 0.49019397430096295
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+GSV+SINR": {
+     "independent": {
+      "all": 0.47995222248964875,
+      "Karnataka": 0.32622097667137884,
+      "Rajasthan": 0.49243217747843004
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+SkySat+SINR": {
+     "independent": {
+      "all": 0.16744662500921506,
+      "Karnataka": 0.11299751298541436,
+      "Rajasthan": 0.15345532036774126
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.15040252527218273,
+      "Karnataka": 0.11081367856394551,
+      "Rajasthan": 0.1326073537854486
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Presto+GSV": {
+     "independent": {
+      "all": 0.4638417048446431,
+      "Karnataka": 0.3163719502818433,
+      "Rajasthan": 0.482490330058897
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.139751274887898,
+      "Karnataka": 0.10334373413299261,
+      "Rajasthan": 0.12863949813482958
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "AE+Presto+SINR": {
+     "independent": {
+      "all": 0.1467458081142783,
+      "Karnataka": 0.10627218185402143,
+      "Rajasthan": 0.13107161774959133
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.4600938053712443,
+      "Karnataka": 0.31765870230562115,
+      "Rajasthan": 0.4792878413479443
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.14422705273383563,
+      "Karnataka": 0.10867987878175203,
+      "Rajasthan": 0.12514879149935254
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.14694827258453005,
+      "Karnataka": 0.11421944126556861,
+      "Rajasthan": 0.12277944617868483
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.45881096671447746,
+      "Karnataka": 0.3204257159180222,
+      "Rajasthan": 0.4795385433913935
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+GSV+SINR": {
+     "independent": {
+      "all": 0.4491133844083586,
+      "Karnataka": 0.3081641179384833,
+      "Rajasthan": 0.4645683698053783
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.12087002498347497,
+      "Karnataka": 0.08603818298079954,
+      "Rajasthan": 0.11546448065286995
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.45934362229033027,
+      "Karnataka": 0.31238641732934574,
+      "Rajasthan": 0.4808499022477445
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.13965008077957738,
+      "Karnataka": 0.10361123265645983,
+      "Rajasthan": 0.12500358577115475
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.14183529852577967,
+      "Karnataka": 0.10428068852023772,
+      "Rajasthan": 0.12437572559200026
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.45096619091825213,
+      "Karnataka": 0.3058317678317637,
+      "Rajasthan": 0.47672917447299096
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4703208455725953,
+      "Karnataka": 0.3210487525465725,
+      "Rajasthan": 0.48522937284978507
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.13323007796753236,
+      "Karnataka": 0.09987877376451304,
+      "Rajasthan": 0.11678437668017676
+     },
+     "max_abs_diff": 0.0
+    },
+    "Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.45201242229031335,
+      "Karnataka": 0.3133975087586348,
+      "Rajasthan": 0.4764379149675664
+     },
+     "max_abs_diff": 0.0
+    },
+    "Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4637981019391636,
+      "Karnataka": 0.3199845802381938,
+      "Rajasthan": 0.4744113624986901
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1258910664171404,
+      "Karnataka": 0.0946018295823794,
+      "Rajasthan": 0.11061969740987009
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46495184798358397,
+      "Karnataka": 0.31893407253417944,
+      "Rajasthan": 0.47695835623929966
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+AE": {
+     "independent": {
+      "all": 0.1749982367736321,
+      "Karnataka": 0.12381730914772315,
+      "Rajasthan": 0.1537522430317518
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Presto": {
+     "independent": {
+      "all": 0.17860534172945292,
+      "Karnataka": 0.12171763575967263,
+      "Rajasthan": 0.16154398776746795
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Tessera": {
+     "independent": {
+      "all": 0.18161273287977994,
+      "Karnataka": 0.12581241164897045,
+      "Rajasthan": 0.1620801716117461
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+GSV": {
+     "independent": {
+      "all": 0.47573927493025964,
+      "Karnataka": 0.3250422679188161,
+      "Rajasthan": 0.48796696958342073
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+SkySat": {
+     "independent": {
+      "all": 0.182381523703529,
+      "Karnataka": 0.12105404885515453,
+      "Rajasthan": 0.16674953014328733
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+SINR": {
+     "independent": {
+      "all": 0.18245041134473275,
+      "Karnataka": 0.12295871728327412,
+      "Rajasthan": 0.16549482216820519
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+AE+Presto": {
+     "independent": {
+      "all": 0.15755591802723676,
+      "Karnataka": 0.11246868810329949,
+      "Rajasthan": 0.13901014449545923
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+AE+Tessera": {
+     "independent": {
+      "all": 0.16591956482224396,
+      "Karnataka": 0.12061457280904235,
+      "Rajasthan": 0.14252424403853173
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+AE+GSV": {
+     "independent": {
+      "all": 0.43872595779752505,
+      "Karnataka": 0.30511830081371216,
+      "Rajasthan": 0.4529213684576529
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+SkySat": {
+     "independent": {
+      "all": 0.1653923124631679,
+      "Karnataka": 0.11564907826230195,
+      "Rajasthan": 0.14603038851233144
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+SINR": {
+     "independent": {
+      "all": 0.1566191564380584,
+      "Karnataka": 0.11135560237138237,
+      "Rajasthan": 0.1378006307752033
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Presto+Tessera": {
+     "independent": {
+      "all": 0.1614060412983915,
+      "Karnataka": 0.1154789489799285,
+      "Rajasthan": 0.14040266514404642
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Presto+GSV": {
+     "independent": {
+      "all": 0.4476399285506082,
+      "Karnataka": 0.30931965450256704,
+      "Rajasthan": 0.4592029071698924
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Presto+SkySat": {
+     "independent": {
+      "all": 0.15229178624495632,
+      "Karnataka": 0.10280421227882805,
+      "Rajasthan": 0.13940083914505894
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Presto+SINR": {
+     "independent": {
+      "all": 0.1644831212790403,
+      "Karnataka": 0.11300662518768573,
+      "Rajasthan": 0.1463126285610568
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Tessera+GSV": {
+     "independent": {
+      "all": 0.4716938656879174,
+      "Karnataka": 0.3260532877976986,
+      "Rajasthan": 0.48351241380808335
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16425447955789976,
+      "Karnataka": 0.11590178587556212,
+      "Rajasthan": 0.142641405700954
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Tessera+SINR": {
+     "independent": {
+      "all": 0.15060245413921175,
+      "Karnataka": 0.11203380504221125,
+      "Rajasthan": 0.12857169115544964
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+GSV+SkySat": {
+     "independent": {
+      "all": 0.4679971037834143,
+      "Karnataka": 0.3204205437969212,
+      "Rajasthan": 0.4810029301561007
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+GSV+SINR": {
+     "independent": {
+      "all": 0.4643990244884163,
+      "Karnataka": 0.3187918326952687,
+      "Rajasthan": 0.47322322345132056
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+SkySat+SINR": {
+     "independent": {
+      "all": 0.16950597190840325,
+      "Karnataka": 0.11654501705163983,
+      "Rajasthan": 0.1507179438030133
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto": {
+     "independent": {
+      "all": 0.17925047016115486,
+      "Karnataka": 0.13028649496364292,
+      "Rajasthan": 0.1554088468909825
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+AE+Tessera": {
+     "independent": {
+      "all": 0.17976093835285215,
+      "Karnataka": 0.12849699258310737,
+      "Rajasthan": 0.15679476381950191
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+GSV": {
+     "independent": {
+      "all": 0.46629688370929745,
+      "Karnataka": 0.32014455106169803,
+      "Rajasthan": 0.47738701493772623
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+SkySat": {
+     "independent": {
+      "all": 0.1785081064958339,
+      "Karnataka": 0.12344375612880104,
+      "Rajasthan": 0.15905595750243426
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+AE+SINR": {
+     "independent": {
+      "all": 0.17590995368932788,
+      "Karnataka": 0.12292112417342108,
+      "Rajasthan": 0.15619888768785556
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Presto+Tessera": {
+     "independent": {
+      "all": 0.18100790196749145,
+      "Karnataka": 0.12703144979018255,
+      "Rajasthan": 0.16127362454942934
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+GSV": {
+     "independent": {
+      "all": 0.47157999303763737,
+      "Karnataka": 0.32411645248906384,
+      "Rajasthan": 0.48162420873994743
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Presto+SkySat": {
+     "independent": {
+      "all": 0.17528978141108653,
+      "Karnataka": 0.11945380077340999,
+      "Rajasthan": 0.16012967928781593
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+SINR": {
+     "independent": {
+      "all": 0.18351309041569194,
+      "Karnataka": 0.12680965746626374,
+      "Rajasthan": 0.163405968477843
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Tessera+GSV": {
+     "independent": {
+      "all": 0.4681547036810918,
+      "Karnataka": 0.32092288286981996,
+      "Rajasthan": 0.4793502518365121
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17761561815237542,
+      "Karnataka": 0.12274319418562418,
+      "Rajasthan": 0.16028017430430505
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Tessera+SINR": {
+     "independent": {
+      "all": 0.18330003540116127,
+      "Karnataka": 0.12729992884693042,
+      "Rajasthan": 0.16402059880138967
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+GSV+SkySat": {
+     "independent": {
+      "all": 0.4763554369447189,
+      "Karnataka": 0.3252411736447326,
+      "Rajasthan": 0.48797573051809284
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+GSV+SINR": {
+     "independent": {
+      "all": 0.47738563419785135,
+      "Karnataka": 0.3267456419923752,
+      "Rajasthan": 0.4901072926401571
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+SkySat+SINR": {
+     "independent": {
+      "all": 0.18325611882147627,
+      "Karnataka": 0.12388581303500236,
+      "Rajasthan": 0.1654887885275516
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.17224265220215862,
+      "Karnataka": 0.12496819974575261,
+      "Rajasthan": 0.14825695895534324
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.46327700449953574,
+      "Karnataka": 0.32251463543634473,
+      "Rajasthan": 0.47365768266520564
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.16819196934536204,
+      "Karnataka": 0.11897760552646,
+      "Rajasthan": 0.14790131367984877
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.1652306175462733,
+      "Karnataka": 0.12227416028938612,
+      "Rajasthan": 0.14138116044961554
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.45207289152520286,
+      "Karnataka": 0.31750487086039075,
+      "Rajasthan": 0.4617732532461355
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17166722322153666,
+      "Karnataka": 0.12567219454592987,
+      "Rajasthan": 0.14902914149054194
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.16453181202557435,
+      "Karnataka": 0.12088107092439623,
+      "Rajasthan": 0.14006378280264067
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.4371742549875604,
+      "Karnataka": 0.303034179873102,
+      "Rajasthan": 0.45360882450052264
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.44895163053139586,
+      "Karnataka": 0.31076074988891556,
+      "Rajasthan": 0.4556143172781395
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.16522656361883148,
+      "Karnataka": 0.11559339694465091,
+      "Rajasthan": 0.1470647197615977
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.46243844212614343,
+      "Karnataka": 0.32083926362440607,
+      "Rajasthan": 0.47682688834503884
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16478997200539677,
+      "Karnataka": 0.11368654871287082,
+      "Rajasthan": 0.1491815421079414
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.17078924590546682,
+      "Karnataka": 0.12073976453026923,
+      "Rajasthan": 0.15000093853559765
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.44479860909951685,
+      "Karnataka": 0.3069146482544624,
+      "Rajasthan": 0.4617898574222569
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4738929977945487,
+      "Karnataka": 0.32410515869053486,
+      "Rajasthan": 0.4815198601349627
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.15335451260257707,
+      "Karnataka": 0.10600167852409995,
+      "Rajasthan": 0.13851082963085581
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4715457549313589,
+      "Karnataka": 0.3263081190143643,
+      "Rajasthan": 0.4833589993356266
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.474072700795867,
+      "Karnataka": 0.32839420563205635,
+      "Rajasthan": 0.4814472361052939
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17331948811471054,
+      "Karnataka": 0.12478207869858249,
+      "Rajasthan": 0.14974117355708563
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46482790450339984,
+      "Karnataka": 0.3199361128918538,
+      "Rajasthan": 0.47373498163610844
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto": {
+     "independent": {
+      "all": 0.16779311512028916,
+      "Karnataka": 0.12023673067934962,
+      "Rajasthan": 0.15286598506555688
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+AE+Tessera": {
+     "independent": {
+      "all": 0.16641617776554987,
+      "Karnataka": 0.12259256064613594,
+      "Rajasthan": 0.14384809768016463
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+AE+GSV": {
+     "independent": {
+      "all": 0.463447223418089,
+      "Karnataka": 0.3179439675292577,
+      "Rajasthan": 0.47514477303264374
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+SkySat": {
+     "independent": {
+      "all": 0.16718830802780626,
+      "Karnataka": 0.1196433545090662,
+      "Rajasthan": 0.1501801466352882
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+AE+SINR": {
+     "independent": {
+      "all": 0.17187758911503312,
+      "Karnataka": 0.1228426869776018,
+      "Rajasthan": 0.15133393190362684
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+Presto+Tessera": {
+     "independent": {
+      "all": 0.16652476930017077,
+      "Karnataka": 0.11608443673920972,
+      "Rajasthan": 0.15131574917883706
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+Presto+GSV": {
+     "independent": {
+      "all": 0.4626935387770735,
+      "Karnataka": 0.31774679093626734,
+      "Rajasthan": 0.4729772376874219
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+Presto+SkySat": {
+     "independent": {
+      "all": 0.16267254571103568,
+      "Karnataka": 0.11058383257131925,
+      "Rajasthan": 0.15361287756422434
+     },
+     "max_abs_diff": 8.326672684688674e-17
+    },
+    "S1+PS+Presto+SINR": {
+     "independent": {
+      "all": 0.17138501400997533,
+      "Karnataka": 0.11838546802124801,
+      "Rajasthan": 0.15457695676936734
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+Tessera+GSV": {
+     "independent": {
+      "all": 0.46610782397601414,
+      "Karnataka": 0.31965112689235187,
+      "Rajasthan": 0.47873799496952824
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17131062536980193,
+      "Karnataka": 0.11961323422069224,
+      "Rajasthan": 0.1545225858668966
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+Tessera+SINR": {
+     "independent": {
+      "all": 0.16980047109530297,
+      "Karnataka": 0.12229338032542153,
+      "Rajasthan": 0.14995364597632577
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+GSV+SkySat": {
+     "independent": {
+      "all": 0.47393722443956665,
+      "Karnataka": 0.32308681506363923,
+      "Rajasthan": 0.4888006389767038
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+GSV+SINR": {
+     "independent": {
+      "all": 0.4747521025692974,
+      "Karnataka": 0.32474700461936157,
+      "Rajasthan": 0.4843076644437141
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+SkySat+SINR": {
+     "independent": {
+      "all": 0.16803564840462656,
+      "Karnataka": 0.11243824296189889,
+      "Rajasthan": 0.15806771397192812
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.1487279033973576,
+      "Karnataka": 0.11197383433387884,
+      "Rajasthan": 0.12888693510242097
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.44872629908827655,
+      "Karnataka": 0.3138803028688578,
+      "Rajasthan": 0.45908569651196773
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.14876977654780385,
+      "Karnataka": 0.10769329719847039,
+      "Rajasthan": 0.13231633323474315
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.14209457117774144,
+      "Karnataka": 0.10754923898785847,
+      "Rajasthan": 0.12364905243514826
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.44482963993915936,
+      "Karnataka": 0.31032842197054766,
+      "Rajasthan": 0.45778660460839843
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.14315300117553023,
+      "Karnataka": 0.10881991745626453,
+      "Rajasthan": 0.1224002632950809
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.1511010442919272,
+      "Karnataka": 0.1184156504688942,
+      "Rajasthan": 0.12385581255359777
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.43189356592334277,
+      "Karnataka": 0.299756559552224,
+      "Rajasthan": 0.4500493324147435
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.4653670358001049,
+      "Karnataka": 0.32521220888269786,
+      "Rajasthan": 0.47491463885953555
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.12659470745496065,
+      "Karnataka": 0.09893122879124673,
+      "Rajasthan": 0.11287018215565248
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4514358860652717,
+      "Karnataka": 0.3098339665624342,
+      "Rajasthan": 0.46946094575255254
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.1419707204288744,
+      "Karnataka": 0.10238083395864787,
+      "Rajasthan": 0.1285742045398444
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.14526266816153757,
+      "Karnataka": 0.10765781593049276,
+      "Rajasthan": 0.12566484728186908
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4476342049834099,
+      "Karnataka": 0.3070619072019882,
+      "Rajasthan": 0.4654977875770078
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4644474190994043,
+      "Karnataka": 0.31591662096285156,
+      "Rajasthan": 0.4768502706630779
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1418556638619032,
+      "Karnataka": 0.10144008047921468,
+      "Rajasthan": 0.1263200515266007
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4467023630430716,
+      "Karnataka": 0.3031790309533574,
+      "Rajasthan": 0.46802755365880805
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45127346746344127,
+      "Karnataka": 0.3078494519697921,
+      "Rajasthan": 0.46714419078783204
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.12993182844001552,
+      "Karnataka": 0.10115015030316526,
+      "Rajasthan": 0.10808635403891287
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4580955819098121,
+      "Karnataka": 0.3134982845904538,
+      "Rajasthan": 0.47138978873627385
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.16817067191104723,
+      "Karnataka": 0.12226216957268271,
+      "Rajasthan": 0.14929575769651302
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.47635686947598815,
+      "Karnataka": 0.3266119192546488,
+      "Rajasthan": 0.4882312321804186
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.1668262276022116,
+      "Karnataka": 0.11728927803895245,
+      "Rajasthan": 0.15271122757053066
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.17299466565818725,
+      "Karnataka": 0.1271672105042139,
+      "Rajasthan": 0.1501702501532145
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.4762343324197748,
+      "Karnataka": 0.32663056889318537,
+      "Rajasthan": 0.48739588059221156
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16771544847848954,
+      "Karnataka": 0.12321753708146926,
+      "Rajasthan": 0.14716808822232894
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "PS+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.17043829913529834,
+      "Karnataka": 0.12517638153912847,
+      "Rajasthan": 0.14678629681718927
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.4719378782790497,
+      "Karnataka": 0.3243548130184859,
+      "Rajasthan": 0.4868991582416214
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.47275135385710254,
+      "Karnataka": 0.322969634416648,
+      "Rajasthan": 0.48639992479876043
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.1583607831356538,
+      "Karnataka": 0.11370066953765007,
+      "Rajasthan": 0.1415115233026356
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4736827597921506,
+      "Karnataka": 0.3246964174080542,
+      "Rajasthan": 0.4857555886863517
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.15320322144733903,
+      "Karnataka": 0.10673210597386565,
+      "Rajasthan": 0.1439803578347322
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.1746656932164916,
+      "Karnataka": 0.12357653935528759,
+      "Rajasthan": 0.15513801272067235
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "PS+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.46844866492980214,
+      "Karnataka": 0.3195994711159741,
+      "Rajasthan": 0.4841319631255133
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4727106395755105,
+      "Karnataka": 0.32427283639798454,
+      "Rajasthan": 0.4847996893290733
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1737268640983024,
+      "Karnataka": 0.1182392518984832,
+      "Rajasthan": 0.15965183195019522
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.47106755421497654,
+      "Karnataka": 0.3212047485524641,
+      "Rajasthan": 0.48682095519057705
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.47583375149937934,
+      "Karnataka": 0.3283754702253794,
+      "Rajasthan": 0.48679711753095695
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1724422631278875,
+      "Karnataka": 0.12130935858875468,
+      "Rajasthan": 0.15405782761139922
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4822780702066042,
+      "Karnataka": 0.3299342239875154,
+      "Rajasthan": 0.49519900202048167
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4631208687430869,
+      "Karnataka": 0.3174465890709232,
+      "Rajasthan": 0.48202468340639454
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.15185844713190327,
+      "Karnataka": 0.11528792372850827,
+      "Rajasthan": 0.13096084737281194
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.14521974114220146,
+      "Karnataka": 0.10858883323774347,
+      "Rajasthan": 0.1274055686498909
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4469937955459356,
+      "Karnataka": 0.30573117455744236,
+      "Rajasthan": 0.47124328162216067
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4649049344583966,
+      "Karnataka": 0.3163880946209524,
+      "Rajasthan": 0.4789988888018733
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.14893341517400205,
+      "Karnataka": 0.11078719164119702,
+      "Rajasthan": 0.13110054804026486
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.45087654343374584,
+      "Karnataka": 0.31369215168080944,
+      "Rajasthan": 0.4694733364623064
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45302421285086963,
+      "Karnataka": 0.3090886082969857,
+      "Rajasthan": 0.46743330497882474
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.14075659080440675,
+      "Karnataka": 0.10516049615095932,
+      "Rajasthan": 0.12396172111837048
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45498446802794623,
+      "Karnataka": 0.31426485697000955,
+      "Rajasthan": 0.4676592556131305
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.45350689942615396,
+      "Karnataka": 0.3098374592662634,
+      "Rajasthan": 0.4767075875535026
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45751485630268784,
+      "Karnataka": 0.3101996036690486,
+      "Rajasthan": 0.4761554180599407
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.13570583008213855,
+      "Karnataka": 0.10104762450467,
+      "Rajasthan": 0.12071029054954145
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46585830749775387,
+      "Karnataka": 0.31610120908747175,
+      "Rajasthan": 0.47731321357814427
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4579548797226372,
+      "Karnataka": 0.3136513382203898,
+      "Rajasthan": 0.47071814333083406
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+AE+Presto": {
+     "independent": {
+      "all": 0.17252448882548022,
+      "Karnataka": 0.12350455323377904,
+      "Rajasthan": 0.15114521369224146
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+Tessera": {
+     "independent": {
+      "all": 0.1681437664565989,
+      "Karnataka": 0.12159596385331775,
+      "Rajasthan": 0.1470151327584737
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+GSV": {
+     "independent": {
+      "all": 0.4638334697520765,
+      "Karnataka": 0.3178769647030759,
+      "Rajasthan": 0.4744886296326542
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+AE+SkySat": {
+     "independent": {
+      "all": 0.17381531479835172,
+      "Karnataka": 0.12293234802696085,
+      "Rajasthan": 0.153023207450177
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+SINR": {
+     "independent": {
+      "all": 0.1703298084207102,
+      "Karnataka": 0.11948208820496399,
+      "Rajasthan": 0.15124542027790186
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+Presto+Tessera": {
+     "independent": {
+      "all": 0.1776015291176675,
+      "Karnataka": 0.12325796834523478,
+      "Rajasthan": 0.1585994146795719
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+Presto+GSV": {
+     "independent": {
+      "all": 0.46579077176500444,
+      "Karnataka": 0.3196179324881208,
+      "Rajasthan": 0.47510989897689054
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+SkySat": {
+     "independent": {
+      "all": 0.17401023224215814,
+      "Karnataka": 0.11805830756553078,
+      "Rajasthan": 0.15965415688032608
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Presto+SINR": {
+     "independent": {
+      "all": 0.17752813984787394,
+      "Karnataka": 0.1225257163431656,
+      "Rajasthan": 0.15859466843040138
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+PS+Tessera+GSV": {
+     "independent": {
+      "all": 0.46819602796152043,
+      "Karnataka": 0.3211187865003251,
+      "Rajasthan": 0.47987860669218246
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17185734378717077,
+      "Karnataka": 0.12098673638269365,
+      "Rajasthan": 0.15323934659723307
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Tessera+SINR": {
+     "independent": {
+      "all": 0.1802573465264301,
+      "Karnataka": 0.12727695874794928,
+      "Rajasthan": 0.15896075455482836
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+GSV+SkySat": {
+     "independent": {
+      "all": 0.47573927493025964,
+      "Karnataka": 0.3250422679188161,
+      "Rajasthan": 0.48796696958342073
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+GSV+SINR": {
+     "independent": {
+      "all": 0.47123035241630934,
+      "Karnataka": 0.3209421635102715,
+      "Rajasthan": 0.47991587052705803
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+SkySat+SINR": {
+     "independent": {
+      "all": 0.18304984436876556,
+      "Karnataka": 0.12237556265590366,
+      "Rajasthan": 0.16625052951022123
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.16374084445919604,
+      "Karnataka": 0.11874135848626279,
+      "Rajasthan": 0.14184823759973764
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.4552370070112037,
+      "Karnataka": 0.3155490099268859,
+      "Rajasthan": 0.4659332970568894
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.16041870266505182,
+      "Karnataka": 0.1116435164088381,
+      "Rajasthan": 0.14334267444793686
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.15499531235975672,
+      "Karnataka": 0.11116487930730051,
+      "Rajasthan": 0.13666085208586692
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.4510347274818064,
+      "Karnataka": 0.31627906718254706,
+      "Rajasthan": 0.4619504218470038
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.1632880250358914,
+      "Karnataka": 0.12014353529446696,
+      "Rajasthan": 0.14022863381698233
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.16141042097604705,
+      "Karnataka": 0.11858752465032796,
+      "Rajasthan": 0.13783887041870926
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.4309846453803436,
+      "Karnataka": 0.29852159143086204,
+      "Rajasthan": 0.4465468532296759
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.44857329856333894,
+      "Karnataka": 0.3102227349122141,
+      "Rajasthan": 0.45557628551350765
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.16014351355140308,
+      "Karnataka": 0.1137193000364279,
+      "Rajasthan": 0.14077901268278717
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4569071613922435,
+      "Karnataka": 0.3168265463256107,
+      "Rajasthan": 0.4705381511398429
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.15536559805206815,
+      "Karnataka": 0.1106469289373482,
+      "Rajasthan": 0.13714226643179742
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.15902686719956075,
+      "Karnataka": 0.11643978749629572,
+      "Rajasthan": 0.13664928125903364
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.44032409581151954,
+      "Karnataka": 0.3044360678761461,
+      "Rajasthan": 0.4536870697938616
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4655401844845902,
+      "Karnataka": 0.3169537889425375,
+      "Rajasthan": 0.4716751051101939
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1514991925846585,
+      "Karnataka": 0.10643053560262991,
+      "Rajasthan": 0.13557629927730094
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4651547036763225,
+      "Karnataka": 0.31967667525784493,
+      "Rajasthan": 0.47764441055122914
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46772823467924074,
+      "Karnataka": 0.32356460196882664,
+      "Rajasthan": 0.4747492856898431
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.16371620264755596,
+      "Karnataka": 0.11747329108930646,
+      "Rajasthan": 0.14042692429471212
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4642068378757414,
+      "Karnataka": 0.3186974249660992,
+      "Rajasthan": 0.4736202445012578
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.18032786624474947,
+      "Karnataka": 0.12904580317821138,
+      "Rajasthan": 0.15657687085870933
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.4728322166451759,
+      "Karnataka": 0.32320982977574136,
+      "Rajasthan": 0.4838599575423669
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.15765320783352843,
+      "Karnataka": 0.11421069456805609,
+      "Rajasthan": 0.14306744608442398
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.1746153488690162,
+      "Karnataka": 0.1273034473152083,
+      "Rajasthan": 0.15204532627368955
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.46336058212349107,
+      "Karnataka": 0.317194653536914,
+      "Rajasthan": 0.47362842820342516
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17865067932897066,
+      "Karnataka": 0.12586403899685839,
+      "Rajasthan": 0.1594767652668947
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.17257029502630372,
+      "Karnataka": 0.12479144477184523,
+      "Rajasthan": 0.14976104990233555
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+PS+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.46702700096946587,
+      "Karnataka": 0.3219066789597889,
+      "Rajasthan": 0.477697984127002
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.46756331007682717,
+      "Karnataka": 0.3186916005913836,
+      "Rajasthan": 0.4826608591453156
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.17935901440761115,
+      "Karnataka": 0.12644984326380254,
+      "Rajasthan": 0.15749121040560068
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4717805933618854,
+      "Karnataka": 0.32491146993163067,
+      "Rajasthan": 0.48152722605238996
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16844344593000218,
+      "Karnataka": 0.11975034649227893,
+      "Rajasthan": 0.15228050037739907
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.17756175273464705,
+      "Karnataka": 0.12663417976856423,
+      "Rajasthan": 0.15663532960761506
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4711123702832087,
+      "Karnataka": 0.32407406726020305,
+      "Rajasthan": 0.48185145773527915
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.46615943007183835,
+      "Karnataka": 0.32122943114036995,
+      "Rajasthan": 0.4755144905780621
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1696871176636236,
+      "Karnataka": 0.11679564840697662,
+      "Rajasthan": 0.1552134799972175
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4681547036810918,
+      "Karnataka": 0.32092288286981996,
+      "Rajasthan": 0.4793502518365121
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4719837044314036,
+      "Karnataka": 0.32365291874705365,
+      "Rajasthan": 0.48354283609094884
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17141889354801573,
+      "Karnataka": 0.1215268829044564,
+      "Rajasthan": 0.15280203030922304
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4724084440159335,
+      "Karnataka": 0.3207738905609451,
+      "Rajasthan": 0.4858712804214102
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4488372787581276,
+      "Karnataka": 0.3073503174918863,
+      "Rajasthan": 0.4670079974513245
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16990961690996995,
+      "Karnataka": 0.12291860539022662,
+      "Rajasthan": 0.14885110064813362
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.16948929293944212,
+      "Karnataka": 0.12381998818679862,
+      "Rajasthan": 0.14502565266757525
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4521190120908623,
+      "Karnataka": 0.31336569167097983,
+      "Rajasthan": 0.4679896277659491
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.456786791170142,
+      "Karnataka": 0.3122965602513962,
+      "Rajasthan": 0.46632067052319626
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.15822697701601288,
+      "Karnataka": 0.110263147911366,
+      "Rajasthan": 0.1424361224530808
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4426162432380132,
+      "Karnataka": 0.30797798971329926,
+      "Rajasthan": 0.4581858833303585
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45313345574592495,
+      "Karnataka": 0.31328885911707355,
+      "Rajasthan": 0.460644244577638
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17329497423041815,
+      "Karnataka": 0.12929046070148348,
+      "Rajasthan": 0.14839737553164128
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.44784858792499244,
+      "Karnataka": 0.30933047039423023,
+      "Rajasthan": 0.45576050455798256
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4535354976719037,
+      "Karnataka": 0.3155105684448226,
+      "Rajasthan": 0.46921306787562805
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46143221586687655,
+      "Karnataka": 0.3150799156309123,
+      "Rajasthan": 0.47232852471355447
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1698510918084454,
+      "Karnataka": 0.12103645203586595,
+      "Rajasthan": 0.1495551564144238
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4745546032043717,
+      "Karnataka": 0.3273242292124462,
+      "Rajasthan": 0.48092296365187914
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47170065239929587,
+      "Karnataka": 0.32735151373720867,
+      "Rajasthan": 0.4794367810853948
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.15950109032935203,
+      "Karnataka": 0.11618097383033776,
+      "Rajasthan": 0.14216816617956893
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.4675327270272042,
+      "Karnataka": 0.3190155134433431,
+      "Rajasthan": 0.4781277805899572
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.16459586684686203,
+      "Karnataka": 0.11889816283152635,
+      "Rajasthan": 0.14683693756678037
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.1743473339871229,
+      "Karnataka": 0.12721348793858667,
+      "Rajasthan": 0.1519529889178623
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.46507537270212534,
+      "Karnataka": 0.31706712983037366,
+      "Rajasthan": 0.4765143512635973
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16974587564727237,
+      "Karnataka": 0.12282065170797032,
+      "Rajasthan": 0.1512974356579111
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.1617946269177332,
+      "Karnataka": 0.12162010683717367,
+      "Rajasthan": 0.13780850265389102
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.463447223418089,
+      "Karnataka": 0.3179439675292577,
+      "Rajasthan": 0.47514477303264374
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.46562934708971787,
+      "Karnataka": 0.31790790681470804,
+      "Rajasthan": 0.4782799515580406
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.16475806478610097,
+      "Karnataka": 0.12041394900265387,
+      "Rajasthan": 0.14562385207793585
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4692164461229289,
+      "Karnataka": 0.32256511258989695,
+      "Rajasthan": 0.47830245643752783
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.14990611761076905,
+      "Karnataka": 0.10221377234846443,
+      "Rajasthan": 0.1428842377471205
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.1628616935632523,
+      "Karnataka": 0.11511309649743338,
+      "Rajasthan": 0.14661587653194869
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.46176437328047837,
+      "Karnataka": 0.31671044207243015,
+      "Rajasthan": 0.4734504996273009
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4668108930418845,
+      "Karnataka": 0.31956453953089986,
+      "Rajasthan": 0.47788498807682683
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.16699612699477745,
+      "Karnataka": 0.11395442842709638,
+      "Rajasthan": 0.15437823876373138
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+PS+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46610782397601414,
+      "Karnataka": 0.31965112689235187,
+      "Rajasthan": 0.47873799496952824
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46615699228420465,
+      "Karnataka": 0.31857791253976075,
+      "Rajasthan": 0.47803536848271205
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.16790380930808554,
+      "Karnataka": 0.11989343916487305,
+      "Rajasthan": 0.14846558935417462
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47497706705238874,
+      "Karnataka": 0.3245040377761277,
+      "Rajasthan": 0.4849275619386269
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.44517974397132254,
+      "Karnataka": 0.30927136601780303,
+      "Rajasthan": 0.4590045959335107
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.15395127120135135,
+      "Karnataka": 0.11432332194274603,
+      "Rajasthan": 0.13263844642270067
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.15564268184719152,
+      "Karnataka": 0.11958479811337658,
+      "Rajasthan": 0.1299573556361738
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.45063375038139813,
+      "Karnataka": 0.3121000774266568,
+      "Rajasthan": 0.46622008569930257
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4633704264990313,
+      "Karnataka": 0.3201162700091402,
+      "Rajasthan": 0.47253821760035114
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1530639156272274,
+      "Karnataka": 0.11414208890728936,
+      "Rajasthan": 0.13256132975512172
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.450730108983233,
+      "Karnataka": 0.3150591099557321,
+      "Rajasthan": 0.4640110118319294
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.44497822615395555,
+      "Karnataka": 0.30663876712576027,
+      "Rajasthan": 0.45595344361873463
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.14763164440770496,
+      "Karnataka": 0.11375300982303273,
+      "Rajasthan": 0.12386925491134315
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S1+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4539256137980598,
+      "Karnataka": 0.31201370964255964,
+      "Rajasthan": 0.4685373666566185
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.44663437960893787,
+      "Karnataka": 0.30727357383595105,
+      "Rajasthan": 0.4631165831673751
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4475820056508586,
+      "Karnataka": 0.30357371053820825,
+      "Rajasthan": 0.4654907882598359
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.13930982343433337,
+      "Karnataka": 0.10412719216771657,
+      "Rajasthan": 0.12360880867414438
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4638216120809469,
+      "Karnataka": 0.3135980449303176,
+      "Rajasthan": 0.47714147457329054
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46473492323055154,
+      "Karnataka": 0.3203718654750684,
+      "Rajasthan": 0.4757100450120575
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4745489400850755,
+      "Karnataka": 0.3268251829984495,
+      "Rajasthan": 0.48928777434859383
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17216083743228344,
+      "Karnataka": 0.12541998530186213,
+      "Rajasthan": 0.15231581763906316
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.16906270035270593,
+      "Karnataka": 0.12546514027008582,
+      "Rajasthan": 0.14553087254703662
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4711804801745808,
+      "Karnataka": 0.3212308102660162,
+      "Rajasthan": 0.48652069349280297
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.47262607397319156,
+      "Karnataka": 0.3245079173209808,
+      "Rajasthan": 0.48512907212756945
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "PS+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.16312284556599427,
+      "Karnataka": 0.11775509519767113,
+      "Rajasthan": 0.1438670225623087
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4755055969985323,
+      "Karnataka": 0.3279695445184764,
+      "Rajasthan": 0.48675486192309997
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.47114033975507125,
+      "Karnataka": 0.32226392398776105,
+      "Rajasthan": 0.4855146510239223
+     },
+     "max_abs_diff": 1.6653345369377348e-16
+    },
+    "PS+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.16746599936792056,
+      "Karnataka": 0.12604378042291273,
+      "Rajasthan": 0.14351384864946135
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47275135385710254,
+      "Karnataka": 0.322969634416648,
+      "Rajasthan": 0.48639992479876043
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.47133423435626937,
+      "Karnataka": 0.32304453505766323,
+      "Rajasthan": 0.48422540639157174
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4722433698449919,
+      "Karnataka": 0.32529744290291623,
+      "Rajasthan": 0.4839247002669383
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.15945617868198847,
+      "Karnataka": 0.11230682724329338,
+      "Rajasthan": 0.14563954886887157
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "PS+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4639396011382395,
+      "Karnataka": 0.3198968534325889,
+      "Rajasthan": 0.474229971908034
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47952882309733447,
+      "Karnataka": 0.3304441664810251,
+      "Rajasthan": 0.4905867524619759
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.45719661274747597,
+      "Karnataka": 0.31222232295703445,
+      "Rajasthan": 0.4767914915099869
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46499069182304603,
+      "Karnataka": 0.3173913180776482,
+      "Rajasthan": 0.4799113338016353
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.15504016105215762,
+      "Karnataka": 0.11662366600731168,
+      "Rajasthan": 0.13129891497452875
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4636151761605132,
+      "Karnataka": 0.3186405703059486,
+      "Rajasthan": 0.4750496998728796
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45476870719533097,
+      "Karnataka": 0.3150122571877846,
+      "Rajasthan": 0.4666696085121856
+     },
+     "max_abs_diff": 0.0
+    },
+    "Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4514977443511851,
+      "Karnataka": 0.30710948501203966,
+      "Rajasthan": 0.4728552246292967
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+Tessera": {
+     "independent": {
+      "all": 0.1682710261723632,
+      "Karnataka": 0.12083459774359587,
+      "Rajasthan": 0.14744369686607398
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+PS+AE+Presto+GSV": {
+     "independent": {
+      "all": 0.47005031129233193,
+      "Karnataka": 0.3202736633187585,
+      "Rajasthan": 0.4826611593080961
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+SkySat": {
+     "independent": {
+      "all": 0.1570118824120398,
+      "Karnataka": 0.11150235022948839,
+      "Rajasthan": 0.1427091565423842
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+Presto+SINR": {
+     "independent": {
+      "all": 0.17152069714995544,
+      "Karnataka": 0.12302103124561915,
+      "Rajasthan": 0.15029702833091152
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Tessera+GSV": {
+     "independent": {
+      "all": 0.46364076200160476,
+      "Karnataka": 0.31748081207563467,
+      "Rajasthan": 0.4742466669004302
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+AE+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17588469566370804,
+      "Karnataka": 0.12464379316705908,
+      "Rajasthan": 0.1539012914052855
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Tessera+SINR": {
+     "independent": {
+      "all": 0.1667990722110127,
+      "Karnataka": 0.12170594865896267,
+      "Rajasthan": 0.1449018409836746
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+GSV+SkySat": {
+     "independent": {
+      "all": 0.4644227934368754,
+      "Karnataka": 0.31990766018384,
+      "Rajasthan": 0.47480772849821057
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+AE+GSV+SINR": {
+     "independent": {
+      "all": 0.46174864084290906,
+      "Karnataka": 0.3143961707484786,
+      "Rajasthan": 0.47551719469278275
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+SkySat+SINR": {
+     "independent": {
+      "all": 0.16852336362660825,
+      "Karnataka": 0.11839815628914749,
+      "Rajasthan": 0.1489847671285241
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4660148020059043,
+      "Karnataka": 0.32054732999226876,
+      "Rajasthan": 0.47509957209113135
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17082232836596076,
+      "Karnataka": 0.1187960421070117,
+      "Rajasthan": 0.15506851725069018
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.17618081317201187,
+      "Karnataka": 0.12449766182584344,
+      "Rajasthan": 0.1555505720584181
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.46545241090151307,
+      "Karnataka": 0.31954172608335707,
+      "Rajasthan": 0.475493686141362
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4659921486797205,
+      "Karnataka": 0.3207743513360848,
+      "Rajasthan": 0.47574827381153684
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.17732768484774966,
+      "Karnataka": 0.12113148311371957,
+      "Rajasthan": 0.16202639639797262
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46819602796152043,
+      "Karnataka": 0.3211187865003251,
+      "Rajasthan": 0.47987860669218246
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4658606733623393,
+      "Karnataka": 0.31869695207447224,
+      "Rajasthan": 0.4764777252653715
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1733349357171182,
+      "Karnataka": 0.12470234096019321,
+      "Rajasthan": 0.1516574985281646
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.471907428677145,
+      "Karnataka": 0.3207462062274452,
+      "Rajasthan": 0.48117697861390907
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4393922154560227,
+      "Karnataka": 0.2989725800336585,
+      "Rajasthan": 0.45873414926470435
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.16930161678270647,
+      "Karnataka": 0.1208615668121304,
+      "Rajasthan": 0.14836168874224076
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.162566437184583,
+      "Karnataka": 0.11872168173055557,
+      "Rajasthan": 0.14017612220024725
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4374575882712,
+      "Karnataka": 0.3009059389089984,
+      "Rajasthan": 0.4537916877799155
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4485392076064615,
+      "Karnataka": 0.3058554869641962,
+      "Rajasthan": 0.4580454358478508
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.15765208083049717,
+      "Karnataka": 0.11071565145727721,
+      "Rajasthan": 0.14038475697987016
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.43510670305975446,
+      "Karnataka": 0.3021152361267513,
+      "Rajasthan": 0.4508810707124655
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.44568627223478596,
+      "Karnataka": 0.3071905183453204,
+      "Rajasthan": 0.45334590257317137
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1616521994039685,
+      "Karnataka": 0.11997327642030486,
+      "Rajasthan": 0.1378611626488086
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.447490046427964,
+      "Karnataka": 0.30881728110197004,
+      "Rajasthan": 0.4557267561282637
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4409021131482644,
+      "Karnataka": 0.3052183669054418,
+      "Rajasthan": 0.45712075465349644
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45377532294855966,
+      "Karnataka": 0.30806029685690584,
+      "Rajasthan": 0.4630661785637457
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1531085777904878,
+      "Karnataka": 0.11302403743554335,
+      "Rajasthan": 0.13216235544081187
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4660461238855704,
+      "Karnataka": 0.31989503305655176,
+      "Rajasthan": 0.47103371173442043
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4656934126008054,
+      "Karnataka": 0.3222750762994969,
+      "Rajasthan": 0.4730504005091948
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.47013911870499775,
+      "Karnataka": 0.3237241821864455,
+      "Rajasthan": 0.48538551760302096
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17221452811061355,
+      "Karnataka": 0.12206836864749011,
+      "Rajasthan": 0.1534538164360822
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+PS+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.1782005052322138,
+      "Karnataka": 0.12850163889642374,
+      "Rajasthan": 0.15411201324900234
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4728738308864985,
+      "Karnataka": 0.32416368755620095,
+      "Rajasthan": 0.48408219773862626
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.4673074948147406,
+      "Karnataka": 0.32046531673360856,
+      "Rajasthan": 0.4783316431874599
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.15571108281876403,
+      "Karnataka": 0.11335281523639322,
+      "Rajasthan": 0.14136413333112222
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46329637064553353,
+      "Karnataka": 0.3167834444566914,
+      "Rajasthan": 0.47405553726614874
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.466011766913584,
+      "Karnataka": 0.31817741897492074,
+      "Rajasthan": 0.4793759567182665
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.18011224954042593,
+      "Karnataka": 0.12830807718083442,
+      "Rajasthan": 0.15692321964263348
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46079894590347936,
+      "Karnataka": 0.3119101864095689,
+      "Rajasthan": 0.4772721690168108
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4717805933618854,
+      "Karnataka": 0.32491146993163067,
+      "Rajasthan": 0.48152722605238996
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46465588545682124,
+      "Karnataka": 0.32048393576442935,
+      "Rajasthan": 0.4738936288079909
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1681594943888061,
+      "Karnataka": 0.12206321619057162,
+      "Rajasthan": 0.14901659765682007
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+PS+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4598444794315795,
+      "Karnataka": 0.3152270348699557,
+      "Rajasthan": 0.47192082107120026
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47711417575139975,
+      "Karnataka": 0.3256792824103256,
+      "Rajasthan": 0.48948822991283786
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4402967413845237,
+      "Karnataka": 0.30097129823252255,
+      "Rajasthan": 0.46152357155097734
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4601518805947687,
+      "Karnataka": 0.31559537816501465,
+      "Rajasthan": 0.4686893737542056
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1648770468178704,
+      "Karnataka": 0.12062281818506741,
+      "Rajasthan": 0.14350642880024314
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45704712808708053,
+      "Karnataka": 0.31323639066656167,
+      "Rajasthan": 0.4664475679296392
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4555115638672645,
+      "Karnataka": 0.31711191620796614,
+      "Rajasthan": 0.462543720713667
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.473126549892478,
+      "Karnataka": 0.32624555092597735,
+      "Rajasthan": 0.4790101087208885
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.4692115755058644,
+      "Karnataka": 0.3222585563280903,
+      "Rajasthan": 0.48356819770246756
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.1602018607527213,
+      "Karnataka": 0.11516347193166943,
+      "Rajasthan": 0.1473085745452394
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.16700883210768167,
+      "Karnataka": 0.1214504310908053,
+      "Rajasthan": 0.14512014453901953
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.4645191594332042,
+      "Karnataka": 0.3158036344410401,
+      "Rajasthan": 0.47784717703138707
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.46671483759535226,
+      "Karnataka": 0.3192544858302824,
+      "Rajasthan": 0.4790211972846315
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.1580256705099723,
+      "Karnataka": 0.11603528606923406,
+      "Rajasthan": 0.1403156499055604
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+PS+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46373008803526333,
+      "Karnataka": 0.3172596122875888,
+      "Rajasthan": 0.47526458396847177
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4575397285622351,
+      "Karnataka": 0.3110208068944123,
+      "Rajasthan": 0.47145944337397644
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17622975037484598,
+      "Karnataka": 0.12595471611454268,
+      "Rajasthan": 0.15560056707941058
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46562934708971787,
+      "Karnataka": 0.31790790681470804,
+      "Rajasthan": 0.4782799515580406
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46595469442144094,
+      "Karnataka": 0.31954815356396854,
+      "Rajasthan": 0.4762828778112542
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46596920988748064,
+      "Karnataka": 0.31976261750200663,
+      "Rajasthan": 0.4769132676407137
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1525556642267613,
+      "Karnataka": 0.10519793479107022,
+      "Rajasthan": 0.14394652866159582
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4644581883527516,
+      "Karnataka": 0.3204492685417253,
+      "Rajasthan": 0.4741752426182911
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4736192025871892,
+      "Karnataka": 0.32392217266649326,
+      "Rajasthan": 0.4847877018294981
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4474090570783876,
+      "Karnataka": 0.30858692574906255,
+      "Rajasthan": 0.4638391398745584
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45317211490751497,
+      "Karnataka": 0.31245465260165795,
+      "Rajasthan": 0.4643893554752801
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.15609437671327192,
+      "Karnataka": 0.11915575177325166,
+      "Rajasthan": 0.13062579109329206
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S1+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46390242819812444,
+      "Karnataka": 0.32008781196972724,
+      "Rajasthan": 0.474439517251626
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4543952053686098,
+      "Karnataka": 0.3140003195080237,
+      "Rajasthan": 0.4682487975997223
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4426620238139812,
+      "Karnataka": 0.29822855642219914,
+      "Rajasthan": 0.46580436974107353
+     },
+     "max_abs_diff": 0.0
+    },
+    "PS+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4742531276545748,
+      "Karnataka": 0.32723192143029506,
+      "Rajasthan": 0.4888284040372901
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.47057963967518607,
+      "Karnataka": 0.32377418714281025,
+      "Rajasthan": 0.48268062192670724
+     },
+     "max_abs_diff": 1.6653345369377348e-16
+    },
+    "PS+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1675175919629721,
+      "Karnataka": 0.12451249899325667,
+      "Rajasthan": 0.14615201454328372
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "PS+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.470972653824055,
+      "Karnataka": 0.32244826209245053,
+      "Rajasthan": 0.4844564970587753
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4774255627245796,
+      "Karnataka": 0.32772366459309626,
+      "Rajasthan": 0.49027238576726984
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4636814358784751,
+      "Karnataka": 0.3199165236126469,
+      "Rajasthan": 0.4738543538998374
+     },
+     "max_abs_diff": 0.0
+    },
+    "AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45556749762836984,
+      "Karnataka": 0.31354472431084035,
+      "Rajasthan": 0.4704595155997784
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+Tessera+GSV": {
+     "independent": {
+      "all": 0.46563256816499543,
+      "Karnataka": 0.31969751913825617,
+      "Rajasthan": 0.4809456582226739
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+Tessera+SkySat": {
+     "independent": {
+      "all": 0.17146934493918722,
+      "Karnataka": 0.12091001024624073,
+      "Rajasthan": 0.15201233471162998
+     },
+     "max_abs_diff": 1.3877787807814457e-17
+    },
+    "S2+S1+PS+AE+Presto+Tessera+SINR": {
+     "independent": {
+      "all": 0.16710591380157738,
+      "Karnataka": 0.12097983528531338,
+      "Rajasthan": 0.14556031422369314
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+Presto+GSV+SkySat": {
+     "independent": {
+      "all": 0.47009953800548226,
+      "Karnataka": 0.321396561288507,
+      "Rajasthan": 0.483041681748673
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+GSV+SINR": {
+     "independent": {
+      "all": 0.46711125204148823,
+      "Karnataka": 0.32005903121742163,
+      "Rajasthan": 0.47844440469822375
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+SkySat+SINR": {
+     "independent": {
+      "all": 0.15663259041414035,
+      "Karnataka": 0.11193935338963164,
+      "Rajasthan": 0.14172653590572887
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46363336232731456,
+      "Karnataka": 0.3170177063496282,
+      "Rajasthan": 0.4747925572418024
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4588729312071295,
+      "Karnataka": 0.3125623535039677,
+      "Rajasthan": 0.47146783722836016
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17646126110812574,
+      "Karnataka": 0.1263160393462769,
+      "Rajasthan": 0.152784293539695
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+AE+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46160717022091996,
+      "Karnataka": 0.31340842828981563,
+      "Rajasthan": 0.4763525719915734
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4660148020059043,
+      "Karnataka": 0.32054732999226876,
+      "Rajasthan": 0.47509957209113135
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46450567541750365,
+      "Karnataka": 0.3198932662014969,
+      "Rajasthan": 0.47420550275434303
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.17041965152284955,
+      "Karnataka": 0.12126689348908343,
+      "Rajasthan": 0.15189752769569378
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+PS+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45970247194249386,
+      "Karnataka": 0.31452114055487784,
+      "Rajasthan": 0.47224780124375487
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4722545816203555,
+      "Karnataka": 0.32176814360690187,
+      "Rajasthan": 0.48320000921689693
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.42340836123692493,
+      "Karnataka": 0.28676675817221564,
+      "Rajasthan": 0.4462525028035077
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.45175147664053317,
+      "Karnataka": 0.3088434039244727,
+      "Rajasthan": 0.46035899089570925
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.16776466312741856,
+      "Karnataka": 0.12190748792467954,
+      "Rajasthan": 0.14392594214398322
+     },
+     "max_abs_diff": 2.7755575615628914e-17
+    },
+    "S2+S1+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.448762549608674,
+      "Karnataka": 0.3066755710134828,
+      "Rajasthan": 0.4582250413594231
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4482804018286827,
+      "Karnataka": 0.31133866101409424,
+      "Rajasthan": 0.4553375567144015
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4651970184822136,
+      "Karnataka": 0.3190157867864347,
+      "Rajasthan": 0.4696586815645723
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.46984584913459587,
+      "Karnataka": 0.3231456466584425,
+      "Rajasthan": 0.4860180059107789
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46375264483153655,
+      "Karnataka": 0.3185486033147433,
+      "Rajasthan": 0.474767326458704
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.165087513365761,
+      "Karnataka": 0.11797477788675025,
+      "Rajasthan": 0.14703946691141276
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4608611708750884,
+      "Karnataka": 0.314700050673458,
+      "Rajasthan": 0.47460032863638607
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+PS+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47327072772235534,
+      "Karnataka": 0.32432429224159476,
+      "Rajasthan": 0.4847952157688194
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+PS+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46530889200830217,
+      "Karnataka": 0.3208745548662337,
+      "Rajasthan": 0.47443780827634996
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4572161372957583,
+      "Karnataka": 0.3140286177281618,
+      "Rajasthan": 0.46625842998382167
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.469459114077393,
+      "Karnataka": 0.32346777704195095,
+      "Rajasthan": 0.48374577575801625
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.46347561641308094,
+      "Karnataka": 0.31739900131365595,
+      "Rajasthan": 0.47589883372058434
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S1+PS+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.1576669155760152,
+      "Karnataka": 0.11492347215020665,
+      "Rajasthan": 0.14343782673828112
+     },
+     "max_abs_diff": 0.0
+    },
+    "S1+PS+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4666832578514756,
+      "Karnataka": 0.3194609303948951,
+      "Rajasthan": 0.4785557568391373
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4650679251454928,
+      "Karnataka": 0.3173960099395634,
+      "Rajasthan": 0.4772221513489944
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4639698997876214,
+      "Karnataka": 0.32011871366823436,
+      "Rajasthan": 0.4735684626277612
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.45542028683517566,
+      "Karnataka": 0.3137900784878144,
+      "Rajasthan": 0.4694961047901041
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "PS+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.47096748522889026,
+      "Karnataka": 0.32362425336364553,
+      "Rajasthan": 0.4840894525735718
+     },
+     "max_abs_diff": 1.6653345369377348e-16
+    },
+    "S2+S1+PS+AE+Presto+Tessera+GSV+SkySat": {
+     "independent": {
+      "all": 0.4653810273875701,
+      "Karnataka": 0.31914851843317477,
+      "Rajasthan": 0.48154355162848134
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+AE+Presto+Tessera+GSV+SINR": {
+     "independent": {
+      "all": 0.4635058030172758,
+      "Karnataka": 0.31796954020620266,
+      "Rajasthan": 0.4748786889572391
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+AE+Presto+Tessera+SkySat+SINR": {
+     "independent": {
+      "all": 0.163999737394894,
+      "Karnataka": 0.11617673981257676,
+      "Rajasthan": 0.1462530702531757
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+PS+AE+Presto+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.460689655202124,
+      "Karnataka": 0.3140720310256412,
+      "Rajasthan": 0.4747996162909427
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+AE+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4664541564142849,
+      "Karnataka": 0.3189790837739143,
+      "Rajasthan": 0.4771716305732512
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+S1+PS+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.46511069430036595,
+      "Karnataka": 0.32020936231225594,
+      "Rajasthan": 0.47469511712590196
+     },
+     "max_abs_diff": 0.0
+    },
+    "S2+S1+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4489610257740929,
+      "Karnataka": 0.30744158494199525,
+      "Rajasthan": 0.45806199767695954
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S2+PS+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.467018066227178,
+      "Karnataka": 0.3213331126832008,
+      "Rajasthan": 0.47722210860712694
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    },
+    "S1+PS+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.466708869135161,
+      "Karnataka": 0.3201189222727871,
+      "Rajasthan": 0.4783520026035423
+     },
+     "max_abs_diff": 1.1102230246251565e-16
+    },
+    "S2+S1+PS+AE+Presto+Tessera+GSV+SkySat+SINR": {
+     "independent": {
+      "all": 0.4668040615562032,
+      "Karnataka": 0.32073742768981195,
+      "Rajasthan": 0.4773807059853837
+     },
+     "max_abs_diff": 5.551115123125783e-17
+    }
+   }
+  }
+ }
+}

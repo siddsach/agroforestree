@@ -1,0 +1,35 @@
+{
+ "block_km": 10.0,
+ "arms": [
+  "ae_xgb",
+  "gsv_lora",
+  "lnet",
+  "lnet_satclip",
+  "lnet_sinrext",
+  "lsinr",
+  "presto_xgb",
+  "ps_tcnn",
+  "s12_tcnn",
+  "s1_tcnn",
+  "s2_mlp",
+  "s2_mlp_apsel",
+  "s2_tcnn",
+  "s2_xgb",
+  "satclip_ext",
+  "satclip_ext_ft",
+  "satclip_tgt",
+  "sinr_ext",
+  "sinr_ext_ft",
+  "skysat_lora",
+  "tessera_xgb"
+ ],
+ "n_boot": 1000,
+ "n_pixels": 17671,
+ "fold_sizes": [
+  3531,
+  3498,
+  3539,
+  3563,
+  3540
+ ]
+}

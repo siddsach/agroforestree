@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "created_utc": "2026-10-27T16:38:55Z",
+ "source_coop": {
+  "base": "https://data.source.coop/planet/agroforestry-tree-species-identification-india/",
+  "inventory": "/scratch/groups/dlobell/siddsach/agroforestree_experiments/SpeciesMapping/reproduction/b028_public_reproduction_20261021/source_coop_inventory_20261027.csv",
+  "inventory_sha256": "4a5beac595fd678cf9e608229474bcd8b7a8a6b5b23b3c5adb6f8f9716cb978e",
+  "n_objects": 93049
+ },
+ "inputs": {
+  "sc_publication_manifest": {
+   "dest": "source_coop/manifest/publication_manifest_23156.csv",
+   "public": true,
+   "routes": [
+    [
+     "source_coop",
+     "manifest/publication_manifest_23156.csv"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/inputs/publication_manifest_23156.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "0b2473b5b2fe906b75cb27d31fec14a0289e855f63cefc4658693c319217e389",
+   "bytes": 2620565,
+   "source_coop_object": {
+    "key": "manifest/publication_manifest_23156.csv",
+    "bytes": "2620565",
+    "etag": "d49d61588b3746d6aa5746f10a0c9973",
+    "last_modified": "2026-05-07T22:28:42.000Z"
+   }
+  },
+  "sc_tree_metadata": {
+   "dest": "source_coop/tree_metadata.csv",
+   "public": true,
+   "routes": [
+    [
+     "source_coop",
+     "tree_metadata.csv"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/inputs/tree_metadata.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "9de8a1c61085fc60752222d7a84cb97dee23d504dfd72e43f35ce27d61dc989f",
+   "bytes": 13270468,
+   "source_coop_object": {
+    "key": "tree_metadata.csv",
+    "bytes": "13270468",
+    "etag": "30273f4f78559f014c961170d0f75703-2",
+    "last_modified": "2026-05-07T22:54:38.000Z"
+   }
+  },
+  "sc_all_locations": {
+   "dest": "source_coop/all_locations.csv",
+   "public": true,
+   "routes": [
+    [
+     "source_coop",
+     "all_locations.csv"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/inputs/all_locations.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "39dfc4a75bb82a727daa9027843e24c36de78451de3076553a0924602ee9054e",
+   "bytes": 7236681,
+   "source_coop_object": {
+    "key": "all_locations.csv",
+    "bytes": "7236681",
+    "etag": "1489565be15e04afa781c4feb0169f9c",
+    "last_modified": "2026-05-07T22:28:39.000Z"
+   }
+  },
+  "sc_gsv_pano_ids": {
+   "dest": "source_coop/gsv_pano_ids.csv",
+   "public": true,
+   "routes": [
+    [
+     "source_coop",
+     "gsv_pano_ids.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "f18266ce7f1b595a5d46ec57081a81089c5dea6e749289e0d368cae9d26a9850",
+   "bytes": 6608912,
+   "source_coop_object": {
+    "key": "gsv_pano_ids.csv",
+    "bytes": "6608912",
+    "etag": "2dfbae6d9a89b3be5e24a6719b48eda6",
+    "last_modified": "2026-05-07T22:28:39.000Z"
+   }
+  },
+  "sc_sentinel_with_vectors": {
+   "dest": "source_coop/species_classification_vectors_5full/metadata/sentinel_with_vectors.csv",
+   "public": true,
+   "routes": [
+    [
+     "source_coop",
+     "species_classification_vectors_5full/metadata/sentinel_with_vectors.csv"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/inputs/sentinel_with_vectors.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "0b046d277ca1d7d884920d5c3199c8bfde5f3111b6e969c0a785c0fff64c6d9a",
+   "bytes": 26175638,
+   "source_coop_object": {
+    "key": "species_classification_vectors_5full/metadata/sentinel_with_vectors.csv",
+    "bytes": "26175638",
+    "etag": "fcde314da2d3d97a5a268b6f78bebef3-4",
+    "last_modified": "2026-05-07T22:54:38.000Z"
+   }
+  },
+  "sc_skysat_crops": {
+   "dest": "source_coop/skysat_crops",
+   "kind": "dir",
+   "public": true,
+   "routes": [
+    [
+     "source_coop_prefix",
+     "skysat_crops/"
+    ]
+   ],
+   "tree_sha256": "cf94ce889f38b4b3a5c262978c41e8b2ed5cdf769b94541f9114a992730c2bd3",
+   "n_files": 23156,
+   "bytes": 13348066,
+   "source_coop_prefix_objects": 23156,
+   "source_coop_prefix_bytes": 13348066
+  },
+  "pool_manifests": {
+   "dest": "pool/manifests",
+   "kind": "dir",
+   "public": false,
+   "files": [
+    "target_seed42_train.csv",
+    "target_seed42_val.csv",
+    "target_seed42_test.csv",
+    "label_mapping.csv"
+   ],
+   "public_gap": "derived from historical split files; ship in the repo/release (small) - T126",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_location_prior_20260818/manifests"
+    ]
+   ],
+   "tree_sha256": "cb4255841def0360aaf813588147be12314df35fab59d9f7ba38c81cf4ebd63c",
+   "n_files": 4,
+   "bytes": 2984327
+  },
+  "s2_ee_rows": {
+   "dest": "b029/t129e/release_s2/s2_ee_rows.parquet",
+   "public": false,
+   "public_gap": "Earth Engine release table; archived copy until it is published (Zenodo)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t129e/release_s2/s2_ee_rows.parquet"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "86f4dd0a1b28768f9ffed1046f40daa368872ac25f61461007fe2ca6df004f2d",
+   "bytes": 161552147
+  },
+  "s1_ee_rows": {
+   "dest": "b029/t129e/release_s1/s1_ee_rows.parquet",
+   "public": false,
+   "public_gap": "Earth Engine release table; archived copy until it is published (Zenodo)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t129e/release_s1/s1_ee_rows.parquet"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "17efbe2693f04b5ee9cc0193173fd75fc9d6f4a1e8746328c9b855ae78b909cf",
+   "bytes": 54552047
+  },
+  "pixels_b029_ee": {
+   "dest": "b029/inputs/pixels_b029_ee.csv",
+   "public": false,
+   "public_gap": "release centres table (A1)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/inputs/pixels_b029_ee.csv"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "e1995b89c5a25cc270ecdb8f9d168390e59826156e25973f20ebe0a051e5dd26",
+   "bytes": 1658908
+  },
+  "ps_rows_full": {
+   "dest": "b029/t131c_planetscope/full/rows",
+   "kind": "dir",
+   "public": false,
+   "public_gap": "PlanetScope rows: redistribution depends on the Planet licence",
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/t131c_planetscope_full_20261026/rows"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t131c_planetscope/full/rows"
+    ]
+   ],
+   "tree_sha256": "2a20c5c519d9011387348a23ca9792c97e48ec3127fa3346e82ce32d299d4caf",
+   "n_files": 968,
+   "bytes": 1141166623
+  },
+  "ps_rows_pilot": {
+   "dest": "b029/t131c_planetscope/pilot/rows",
+   "kind": "dir",
+   "public": false,
+   "public_gap": "PlanetScope rows: Planet licence",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t131c_planetscope/pilot/rows"
+    ]
+   ],
+   "tree_sha256": "ef0e7e3fc6aaf0361ed63b0648c2397c9aea1bd9e9b8ca6b078c03222eb89124",
+   "n_files": 229,
+   "bytes": 29773474
+  },
+  "alphaearth_pool": {
+   "dest": "b029/t133e/alphaearth_pool.npz",
+   "public": false,
+   "public_gap": "regenerable from Earth Engine GOOGLE/SATELLITE_EMBEDDING (needs an EE account)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133e/alphaearth_pool.npz"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "4dde2ddd95d381de81f715818e4bbcd9345864a5eb09e128c2380288e2adf75c",
+   "bytes": 8968829
+  },
+  "inat_curated_zip": {
+   "dest": "inat/inaturalist_core19_curated_snapshot_20260820_v1.zip",
+   "public": false,
+   "public_gap": "Zenodo DOI not minted yet; --local-zip route until then",
+   "routes": [
+    [
+     "doi",
+     null
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/speciesmapping_inat_curated_release_20261026/package/inaturalist_core19_curated_snapshot_20260820_v1.zip"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "fd08bef5b32584abf217e177d6c40fda2af9ac014c8d2dee65e485597d629872",
+   "bytes": 9313921
+  },
+  "gsv_images": {
+   "dest": "gsv",
+   "kind": "dir",
+   "public": false,
+   "public_gap": "GSV imagery is not redistributed: outside users hydrate it from public pano IDs with their own API key (hydrate_gsv_strict.py); our run uses our verified copies (P3)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/p3_gsv_images_20261027"
+    ]
+   ],
+   "tree_sha256": "1932310cae43627606a43cbff9797a070c1797d5617ec43006e1aaecfa6b38a8",
+   "n_files": 17670,
+   "bytes": 881330058
+  },
+  "tessera_2024": {
+   "dest": "tessera/tessera_v1.0_2024_pool.npz",
+   "public": true,
+   "public_gap": "regenerable from the public TESSERA v1.0 tiles with tessera_embed.py (geotessera 0.11.0)",
+   "routes": [
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1/tessera/tessera_v1.0_2024_pool.npz"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "0f0287ba1848a23a32769e26a2082aff0f0006c18c2fd49beefdecd425c485c6",
+   "bytes": 11279275
+  },
+  "presto_weights": {
+   "dest": "deps/presto/default_model.pt",
+   "public": true,
+   "routes": [
+    [
+     "url",
+     "https://huggingface.co/nasaharvest/presto/resolve/1b97f885969da4e2d5834ca8c92707c737911464/default_model.pt"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1/deps/presto/default_model_hf_1b97f885.pt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "559c9d76f525bdf2dd3774da8b1e7f1510769b73baacac12e9e4d8d5c67fbe65",
+   "bytes": 3321716
+  },
+  "clip_lora_repo": {
+   "dest": "deps/clip_lora_repo",
+   "kind": "dir",
+   "public": true,
+   "public_gap": "github.com/sidt36/CLIP-LoRA-Species-Mapping commit 38a4922 (archived copy)",
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/clip_lora_repo"
+    ]
+   ],
+   "tree_sha256": "ed9adc7cbe84e177b4dfd9aa67a9ad082e9c0c766e33fb290149e9f449d218c5",
+   "n_files": 103,
+   "bytes": 40551902
+  },
+  "bioclip_lora_weights": {
+   "dest": "deps/bioclip_lora_weights/bio_clip_model_weights.pt",
+   "public": true,
+   "public_gap": "derived from imageomics/bioclip-2 rev dd1457e2 open_clip safetensors (SHA256 b7b2bf6f...) by the recovery converter; archived copy",
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/bioclip_lora_weights/bio_clip_model_weights.pt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "bafd2bdff143936faa4402cd8912616ba0c2c10ca35d098ba5463109d7855d77",
+   "bytes": 1710631670
+  },
+  "bioclip_text_bank": {
+   "dest": "deps/location_prior_dependencies/bioclip2_core20_text_bank_2957b322.npz",
+   "public": true,
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/location_prior_dependencies/bioclip2_core20_text_bank_2957b322.npz"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "1465e125a0508ddf35b5a1dbb0f849e3275fc40de5a59b9f538a40d2de537800",
+   "bytes": 65752
+  },
+  "satclip_repo": {
+   "dest": "deps/location_prior_dependencies/satclip_copy_1ead1067e9a00d44b132403b6bb2ce061e48d48e",
+   "kind": "dir",
+   "public": true,
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/location_prior_dependencies/satclip_copy_1ead1067e9a00d44b132403b6bb2ce061e48d48e"
+    ]
+   ],
+   "tree_sha256": "33ff6844f6990b4dddfaf39aaae835640f2e0e5c34adc2cd9b3d5ee7f0b7fecc",
+   "n_files": 174,
+   "bytes": 66030313
+  },
+  "satclip_ckpt": {
+   "dest": "deps/satclip_ckpt/satclip-vit16-l10.ckpt",
+   "public": true,
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/satclip_ckpt/satclip-vit16-l10.ckpt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "c7596a5f7aacf72a7c49587a2a5a80f23cf61000a36b46e471c1422b273ca9c0",
+   "bytes": 102550795
+  },
+  "b026_sinr_external_ckpt": {
+   "dest": "deps/b026_runs/sinr_coordinate/external_adapt/checkpoint_epoch_0003.pt",
+   "public": false,
+   "public_gap": "B026 external SINR checkpoint; retrained in T123 from the curated iNaturalist package",
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/b026_sinr_external_adapt/checkpoint_epoch_0003.pt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "53233914a7a7b2fe98730f9f56593499ad8bf6950b5e19b891c50ee96db82b26",
+   "bytes": 12909902
+  },
+  "b026_satclip_external_ckpt": {
+   "dest": "deps/b026_runs/satclip_bioclip/external_adapt/checkpoint_epoch_0001.pt",
+   "public": false,
+   "public_gap": "B026 external SatCLIP-BioCLIP checkpoint; retrained in T123",
+   "routes": [
+    [
+     "local",
+     "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/b026_satclip_external_adapt/checkpoint_epoch_0001.pt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "241ebdd87bff8f242a5c091df8a962f523973e8ca7cfac82a9b05dc219748e82",
+   "bytes": 9969563
+  },
+  "t144_resnet50_imagenet1k_v1": {
+   "dest": "deps/t144_weights/resnet50-0676ba61.pth",
+   "public": true,
+   "routes": [
+    [
+     "url",
+     "https://download.pytorch.org/models/resnet50-0676ba61.pth"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1/deps/t144_weights/resnet50-0676ba61.pth"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+   "bytes": 102530333
+  },
+  "t144_vit_b16_imagenet1k_v1": {
+   "dest": "deps/t144_weights/vit_b_16-c867db91.pth",
+   "public": true,
+   "routes": [
+    [
+     "url",
+     "https://download.pytorch.org/models/vit_b_16-c867db91.pth"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1/deps/t144_weights/vit_b_16-c867db91.pth"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+   "bytes": 346328529
+  },
+  "t144_openai_clip_vit_l14": {
+   "dest": "deps/t144_weights/ViT-L-14.pt",
+   "public": true,
+   "routes": [
+    [
+     "url",
+     "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt"
+    ],
+    [
+     "local",
+     "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1/deps/t144_weights/ViT-L-14.pt"
+    ]
+   ],
+   "kind": "file",
+   "sha256": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836",
+   "bytes": 932768134
+  }
+ },
+ "extended_utc": "2026-10-29T05:15:44Z"
+}

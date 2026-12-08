@@ -1,0 +1,5 @@
+locesi__xgb	xgb	loc	-	-
+s2f4esi__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133/stage1_t129e/features/f4_semimonth.npz	-
+s2f4esi_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133/stage1_t129e/features/f4_semimonth.npz	-
+s2f1esi__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133/stage1_t129e/features/f1_baseline.npz	-
+s2f1esi_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133/stage1_t129e/features/f1_baseline.npz	-

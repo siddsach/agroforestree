@@ -1,0 +1,17 @@
+image,location,w_fold0,w_fold1,w_fold2,w_fold3,w_fold4
+s2_tcnn,lsinr,0.75,0.85,0.75,0.65,0.65
+s2_tcnn,lnet,0.7,0.85,0.6,0.5,0.65
+s2_xgb,lsinr,0.85,0.45,0.5,0.65,0.85
+s2_xgb,lnet,0.55,0.1,0.65,0.25,0.5
+s2_mlp,lsinr,0.65,0.8,0.6,0.6,0.85
+s2_mlp,lnet,0.2,0.35,0.7,0.6,0.7
+s2_mlp_apsel,lsinr,0.9,0.75,0.7,0.65,0.65
+s2_mlp_apsel,lnet,0.95,0.35,0.7,0.6,0.6
+s1_tcnn,lsinr,0.55,0.1,0.45,0.5,0.25
+s1_tcnn,lnet,0.45,0.15,0.25,0.2,0.0
+s12_tcnn,lsinr,0.85,0.85,0.7,0.45,1.0
+s12_tcnn,lnet,0.7,0.9,0.6,0.5,0.55
+ae_xgb,lsinr,1.0,0.65,1.0,0.75,0.8
+ae_xgb,lnet,0.95,0.55,0.9,0.6,0.5
+ps_tcnn,lsinr,0.75,0.7,0.7,0.5,0.8
+ps_tcnn,lnet,0.55,0.65,0.65,0.15,0.65

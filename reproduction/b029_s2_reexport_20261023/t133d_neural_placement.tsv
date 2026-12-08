@@ -1,0 +1,4 @@
+tempcnn_nocw_s2wcrowndt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_placement_dt/s2w_crown.npz
+tempcnn_nocw_s2wcrowndt_loc	tempcnn --loc --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_placement_dt/s2w_crown.npz
+tempcnn_nocw_s2wsnapdt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_placement_dt/s2w_snap.npz
+tempcnn_nocw_s2wsnapdt_loc	tempcnn --loc --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_placement_dt/s2w_snap.npz

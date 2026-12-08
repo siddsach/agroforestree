@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Citation metadata is provisional until the project owner approves a release."
+title: "agroforestree"
+type: software
+authors:
+  - family-names: "Sachdeva"
+    given-names: "Siddharth"
+license: "PolyForm-Noncommercial-1.0.0"
+repository-code: "https://github.com/siddsach/agroforestree"
+version: "unreleased-dmlr-phase2-20260807"
+abstract: >-
+  Validated software and artifact metadata for DMLR Phase 2 tree-species
+  classification analyses using ground imagery, satellite time series, and
+  foundation-model features in Karnataka and Rajasthan.

@@ -1,0 +1,6 @@
+tempcnn	tempcnn
+tempcnn_loc	tempcnn --loc
+tempcnn_nocw	tempcnn --no-class-weight
+mlpshared	mlp
+mlpshared_loc	mlp --loc
+locnet	loc

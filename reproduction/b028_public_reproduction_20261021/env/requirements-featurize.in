@@ -1,0 +1,10 @@
+# B028 featurization/acquisition environment (Python 3.12.1 from Sherlock module python/3.12).
+# Exact versions = the ~/.local packages that produced the B029 T133e features (jobs 49605448, 49615015).
+numpy==2.2.6
+pandas==2.3.2
+pyarrow==20.0.0
+scipy==1.16.3
+scikit-learn==1.6.1
+earthengine-api==1.7.30
+google-auth==2.54.0
+requests==2.34.2

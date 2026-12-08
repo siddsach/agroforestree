@@ -1,0 +1,46 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\begin{tabular}{lrrrr}
+\toprule
+Ranking & $K$ & Precision@$K$ & Annotations per 100 trees & Enrichment \\
+\midrule
+GSV BioCLIP+LoRA & 25 & 0.434 & 230 & 37.5 \\
+ & 50 & 0.319 & 313 & 27.0 \\
+ & 100 & 0.222 & 451 & 18.4 \\
+ & 200 & 0.140 & 713 & 11.5 \\
+\midrule
+GSV + S2 TempCNN + SINR (late fusion) & 25 & 0.450 & 222 & 38.8 \\
+ & 50 & 0.336 & 298 & 28.6 \\
+ & 100 & 0.232 & 430 & 19.3 \\
+ & 200 & 0.146 & 685 & 12.0 \\
+\midrule
+Two-stage: S2+SINR top 500 -> GSV rerank & 25 & 0.365 & 274 & 31.8 \\
+ & 50 & 0.253 & 396 & 21.4 \\
+ & 100 & 0.162 & 617 & 13.5 \\
+ & 200 & 0.095 & 1{,}051 & 7.9 \\
+\midrule
+Two-stage: S2+SINR top 200 -> GSV rerank & 25 & 0.309 & 324 & 26.7 \\
+ & 50 & 0.197 & 508 & 16.7 \\
+ & 100 & 0.117 & 856 & 9.8 \\
+ & 200 & 0.063 & 1{,}592 & 5.2 \\
+\midrule
+S2 TempCNN + SINR (late fusion) & 25 & 0.113 & 882 & 9.8 \\
+ & 50 & 0.091 & 1{,}099 & 7.7 \\
+ & 100 & 0.077 & 1{,}299 & 6.4 \\
+ & 200 & 0.063 & 1{,}592 & 5.2 \\
+\midrule
+S2 TempCNN & 25 & 0.111 & 904 & 9.7 \\
+ & 50 & 0.089 & 1{,}119 & 7.5 \\
+ & 100 & 0.073 & 1{,}370 & 5.9 \\
+ & 200 & 0.061 & 1{,}637 & 5.1 \\
+\midrule
+SINR & 25 & 0.052 & 1{,}923 & 4.5 \\
+ & 50 & 0.056 & 1{,}796 & 4.9 \\
+ & 100 & 0.056 & 1{,}770 & 4.5 \\
+ & 200 & 0.050 & 2{,}003 & 4.2 \\
+\bottomrule
+\end{tabular}
+\caption{Supersampling simulation for the 12 rare species: precision of the top $K$ candidates per species, annotations needed per 100 trees (random: 8{,}216), and enrichment over random.}
+\label{tab:app-supersampling}
+\end{table}

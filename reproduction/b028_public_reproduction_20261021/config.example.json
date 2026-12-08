@@ -1,0 +1,9 @@
+{
+ "comment": "B028 roots on Sherlock. A fresh clone copies config.example.json and edits these three paths.",
+ "input_root": "/path/to/b028_outputs/inputs_v1",
+ "output_root": "/path/to/b028_outputs",
+ "source_coop_inventory": "./source_coop_inventory_20261027.csv",
+ "container": "/path/to/speciesmap_recovery_20260805.sif",
+ "featurize_venv": "/path/to/envs/speciesmapping_b028_featurize_py312",
+ "slurm": {"partition": "serc", "gpu_partition": "serc"}
+}

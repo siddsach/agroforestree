@@ -1,0 +1,105 @@
+{
+ "block_km": 10,
+ "locations": [
+  "lnet",
+  "lsinr",
+  "sinr_ext",
+  "sinr_ext_ft",
+  "satclip_tgt",
+  "satclip_ext",
+  "satclip_ext_ft",
+  "lnet_satclip",
+  "lnet_sinrext"
+ ],
+ "selected": "lnet_sinrext",
+ "n_boot": 1000,
+ "n_pixels": 17671,
+ "systems": {
+  "s2_tcnn+ps_tcnn": [
+   "s2_tcnn",
+   "ps_tcnn"
+  ],
+  "s2_tcnn+lnet": [
+   "s2_tcnn",
+   "lnet"
+  ],
+  "s2_tcnn+ps_tcnn+lnet": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "lnet"
+  ],
+  "s2_tcnn+lsinr": [
+   "s2_tcnn",
+   "lsinr"
+  ],
+  "s2_tcnn+ps_tcnn+lsinr": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "lsinr"
+  ],
+  "s2_tcnn+sinr_ext": [
+   "s2_tcnn",
+   "sinr_ext"
+  ],
+  "s2_tcnn+ps_tcnn+sinr_ext": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "sinr_ext"
+  ],
+  "s2_tcnn+sinr_ext_ft": [
+   "s2_tcnn",
+   "sinr_ext_ft"
+  ],
+  "s2_tcnn+ps_tcnn+sinr_ext_ft": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "sinr_ext_ft"
+  ],
+  "s2_tcnn+satclip_tgt": [
+   "s2_tcnn",
+   "satclip_tgt"
+  ],
+  "s2_tcnn+ps_tcnn+satclip_tgt": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "satclip_tgt"
+  ],
+  "s2_tcnn+satclip_ext": [
+   "s2_tcnn",
+   "satclip_ext"
+  ],
+  "s2_tcnn+ps_tcnn+satclip_ext": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "satclip_ext"
+  ],
+  "s2_tcnn+satclip_ext_ft": [
+   "s2_tcnn",
+   "satclip_ext_ft"
+  ],
+  "s2_tcnn+ps_tcnn+satclip_ext_ft": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "satclip_ext_ft"
+  ],
+  "s2_tcnn+lnet_satclip": [
+   "s2_tcnn",
+   "lnet_satclip"
+  ],
+  "s2_tcnn+ps_tcnn+lnet_satclip": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "lnet_satclip"
+  ],
+  "s2_tcnn+lnet_sinrext": [
+   "s2_tcnn",
+   "lnet_sinrext"
+  ],
+  "s2_tcnn+ps_tcnn+lnet_sinrext": [
+   "s2_tcnn",
+   "ps_tcnn",
+   "lnet_sinrext"
+  ]
+ },
+ "embeddings_sha256": "fbf221436e3f17f7061a9bad93f99914af01b8441a39cac84f6fcdbb62abffa5"
+}

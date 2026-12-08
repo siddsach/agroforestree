@@ -1,0 +1,4 @@
+ae2024__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/alphaearth2024_seed42_trainval.npz	-
+ae2024_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/alphaearth2024_seed42_trainval.npz	-
+ae3y__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/alphaearth_seed42_trainval.npz	-
+ae3y_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/alphaearth_seed42_trainval.npz	-

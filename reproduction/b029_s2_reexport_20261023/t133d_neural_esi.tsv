@@ -1,0 +1,7 @@
+tempcnn_nocw_esi	tempcnn --no-class-weight --es-inner
+tempcnn_nocw_esi_loc	tempcnn --loc --no-class-weight --es-inner
+locnet_nocw_esi	loc --no-class-weight --es-inner
+gated_nocw_esi	gated --no-class-weight --es-inner
+tempcnn_esi	tempcnn --es-inner
+tempcnn_esi_loc	tempcnn --loc --es-inner
+locnet_esi	loc --es-inner

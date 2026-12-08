@@ -1,0 +1,13 @@
+s2f4dt__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz	-	-
+s2f4dt_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz	-	-
+s2f4dt__mlp	mlp	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz	-	-
+s2f4dt_loc__mlp	mlp	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz	-	-
+s2f4dt_sinrext__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz	-	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/location_emb/sinr_ext_emb.npz
+s2wcentredt__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_centre.npz	-	-
+s2wcentredt_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_centre.npz	-	-
+s2wmeandt__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_mean.npz	-	-
+s2wmeandt_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_mean.npz	-	-
+s2wmaxndvidt__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_maxndvi.npz	-	-
+s2wmaxndvidt_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_maxndvi.npz	-	-
+s2wall9dt__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_all9.npz	-	-
+s2wall9dt_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_all9.npz	-	-

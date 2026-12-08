@@ -1,0 +1,14 @@
+{
+ "name": "inaturalist_core19_curated_snapshot_20260820_v1",
+ "doi": "10.5281/zenodo.PLACEHOLDER",
+ "download_url": "https://zenodo.org/records/PLACEHOLDER/files/inaturalist_core19_curated_snapshot_20260820_v1.zip?download=1",
+ "zip_name": "inaturalist_core19_curated_snapshot_20260820_v1.zip",
+ "zip_bytes": 9313921,
+ "zip_sha256": "fd08bef5b32584abf217e177d6c40fda2af9ac014c8d2dee65e485597d629872",
+ "curated_manifest_sha256": "d113b96eeee731d2e77ab8a2d0cb19c46642f8e69d20d262b9c9a9cbd863d707",
+ "curated_occurrences_sha256": "2fe6d686567c3efc998299cf4e57ad84cf62f2e8b2449d631333094d25d6dd3d",
+ "sha256sums_sha256": "aec0426dfb1d78f668f239ae7f78ac8a1fde5c49245a14216d5099387f5008c7",
+ "records": 78424,
+ "source_archive_sha256": "b0e8c39f3c02698e3d21d0c0321bf15ff1ed0767a949d9f163a656c4f74bacd7",
+ "status": "PREPARED_NOT_UPLOADED"
+}

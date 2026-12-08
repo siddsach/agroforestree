@@ -1,0 +1,594 @@
+macro,value,text,source
+nPixels,17671.0,"17,671",bundle 1
+nSpecies,19.0,19,bundle item 1
+nPositivePixels,16123.0,"16,123",bundle item 1
+nOtherSpeciesPixels,1548.0,"1,548",bundle item 1
+topFiveSharePct,75.11629349376666,75,bundle item 1
+rarestPositives,99.0,99,bundle item 1
+nRareSpecies,12.0,12,bundle item 1
+rareFourteenChance,0.012789315828193,0.013,bundle item 1
+GsvLoraMacroApAllOneNine,0.442257744244826,0.442,per-seed T143 mean
+GsvLoraMacroApAllOneNineSd,0.00135462423975,0.001,per-seed T143 SD
+GsvLoraMacroApTopFive,0.7461115591552838,0.746,per-seed T143 mean
+GsvLoraMacroApTopFiveSd,0.0031597674380909,0.003,per-seed T143 SD
+GsvLoraMacroAurocAllOneNine,0.9233164945977728,0.923,per-seed T143 mean
+GsvLoraMacroAurocAllOneNineSd,0.0007457891710445,0.001,per-seed T143 SD
+GsvLoraMacroAurocTopFive,0.9316212335882776,0.932,per-seed T143 mean
+GsvLoraMacroAurocTopFiveSd,0.0004645508129933,0.000,per-seed T143 SD
+GsvLoraTopOneAccAll,0.6577766751431703,0.658,per-seed T143 mean
+GsvLoraTopOneAccAllSd,0.0007655113226063,0.001,per-seed T143 SD
+GsvLoraTopOneAccTopFivepx,0.7533922329562657,0.753,per-seed T143 mean
+GsvLoraTopOneAccTopFivepxSd,0.0015498756750393,0.002,per-seed T143 SD
+GsvClipLoraMacroApAllOneNine,0.3348915324488313,0.335,per-seed T143 mean
+GsvClipLoraMacroApAllOneNineSd,0.0058712503778641,0.006,per-seed T143 SD
+GsvClipLoraMacroApTopFive,0.6974524664251746,0.697,per-seed T143 mean
+GsvClipLoraMacroApTopFiveSd,0.0053768479310341,0.005,per-seed T143 SD
+GsvClipLoraMacroAurocAllOneNine,0.8925047742993505,0.893,per-seed T143 mean
+GsvClipLoraMacroAurocAllOneNineSd,0.0022907734727348,0.002,per-seed T143 SD
+GsvClipLoraMacroAurocTopFive,0.9201634681554096,0.920,per-seed T143 mean
+GsvClipLoraMacroAurocTopFiveSd,0.0014724856376449,0.001,per-seed T143 SD
+GsvClipLoraTopOneAccAll,0.6181231780685976,0.618,per-seed T143 mean
+GsvClipLoraTopOneAccAllSd,0.003145499555444,0.003,per-seed T143 SD
+GsvClipLoraTopOneAccTopFivepx,0.7459884953072965,0.746,per-seed T143 mean
+GsvClipLoraTopOneAccTopFivepxSd,0.0030274256034882,0.003,per-seed T143 SD
+GsvVitBOneSixLoraMacroApAllOneNine,0.2795812909794248,0.280,per-seed T143 mean
+GsvVitBOneSixLoraMacroApAllOneNineSd,0.0010948881447659,0.001,per-seed T143 SD
+GsvVitBOneSixLoraMacroApTopFive,0.5418151573459881,0.542,per-seed T143 mean
+GsvVitBOneSixLoraMacroApTopFiveSd,0.0004533764890763,0.000,per-seed T143 SD
+GsvVitBOneSixLoraMacroAurocAllOneNine,0.8612633791384394,0.861,per-seed T143 mean
+GsvVitBOneSixLoraMacroAurocAllOneNineSd,0.0003735575333763,0.000,per-seed T143 SD
+GsvVitBOneSixLoraMacroAurocTopFive,0.8578272536831371,0.858,per-seed T143 mean
+GsvVitBOneSixLoraMacroAurocTopFiveSd,0.0003930189954789,0.000,per-seed T143 SD
+GsvVitBOneSixLoraTopOneAccAll,0.5251090574541545,0.525,per-seed T143 mean
+GsvVitBOneSixLoraTopOneAccAllSd,0.0017392318867909,0.002,per-seed T143 SD
+GsvVitBOneSixLoraTopOneAccTopFivepx,0.6487215479041092,0.649,per-seed T143 mean
+GsvVitBOneSixLoraTopOneAccTopFivepxSd,0.0019050738976327,0.002,per-seed T143 SD
+GsvResnetFiveZeroMacroApAllOneNine,0.2874460565268578,0.287,per-seed T143 mean
+GsvResnetFiveZeroMacroApAllOneNineSd,0.0099792187594341,0.010,per-seed T143 SD
+GsvResnetFiveZeroMacroApTopFive,0.6122402656716238,0.612,per-seed T143 mean
+GsvResnetFiveZeroMacroApTopFiveSd,0.0187860924457479,0.019,per-seed T143 SD
+GsvResnetFiveZeroMacroAurocAllOneNine,0.863417061558437,0.863,per-seed T143 mean
+GsvResnetFiveZeroMacroAurocAllOneNineSd,0.0077714775903976,0.008,per-seed T143 SD
+GsvResnetFiveZeroMacroAurocTopFive,0.8856219263560267,0.886,per-seed T143 mean
+GsvResnetFiveZeroMacroAurocTopFiveSd,0.0078460738457654,0.008,per-seed T143 SD
+GsvResnetFiveZeroTopOneAccAll,0.557071678140958,0.557,per-seed T143 mean
+GsvResnetFiveZeroTopOneAccAllSd,0.0072982970758728,0.007,per-seed T143 SD
+GsvResnetFiveZeroTopOneAccTopFivepx,0.6706575289681557,0.671,per-seed T143 mean
+GsvResnetFiveZeroTopOneAccTopFivepxSd,0.0077017238351909,0.008,per-seed T143 SD
+SkysatLoraMacroApAllOneNine,0.0843034321123071,0.084,per-seed T143 mean
+SkysatLoraMacroApAllOneNineSd,0.0005136491603962,0.001,per-seed T143 SD
+SkysatLoraMacroApTopFive,0.2400381066965984,0.240,per-seed T143 mean
+SkysatLoraMacroApTopFiveSd,0.0026821424138088,0.003,per-seed T143 SD
+SkysatLoraMacroAurocAllOneNine,0.6438551773060361,0.644,per-seed T143 mean
+SkysatLoraMacroAurocAllOneNineSd,0.0020563602316679,0.002,per-seed T143 SD
+SkysatLoraMacroAurocTopFive,0.6851836129549268,0.685,per-seed T143 mean
+SkysatLoraMacroAurocTopFiveSd,0.0034758935845463,0.003,per-seed T143 SD
+SkysatLoraTopOneAccAll,0.331410614236391,0.331,per-seed T143 mean
+SkysatLoraTopOneAccAllSd,0.0018988959876292,0.002,per-seed T143 SD
+SkysatLoraTopOneAccTopFivepx,0.4404260589546693,0.440,per-seed T143 mean
+SkysatLoraTopOneAccTopFivepxSd,0.0023251800578529,0.002,per-seed T143 SD
+SkysatClipLoraMacroApAllOneNine,0.0847773500373487,0.085,per-seed T143 mean
+SkysatClipLoraMacroApAllOneNineSd,0.0010536582787576,0.001,per-seed T143 SD
+SkysatClipLoraMacroApTopFive,0.2417010789424715,0.242,per-seed T143 mean
+SkysatClipLoraMacroApTopFiveSd,0.0035309434695941,0.004,per-seed T143 SD
+SkysatClipLoraMacroAurocAllOneNine,0.6501165405685884,0.650,per-seed T143 mean
+SkysatClipLoraMacroAurocAllOneNineSd,0.0019359120404598,0.002,per-seed T143 SD
+SkysatClipLoraMacroAurocTopFive,0.687858722334869,0.688,per-seed T143 mean
+SkysatClipLoraMacroAurocTopFiveSd,0.0025066347567463,0.003,per-seed T143 SD
+SkysatClipLoraTopOneAccAll,0.3283714775992888,0.328,per-seed T143 mean
+SkysatClipLoraTopOneAccAllSd,0.0018075621157679,0.002,per-seed T143 SD
+SkysatClipLoraTopOneAccTopFivepx,0.4362700575234635,0.436,per-seed T143 mean
+SkysatClipLoraTopOneAccTopFivepxSd,0.0022902203575498,0.002,per-seed T143 SD
+SkysatVitBOneSixLoraMacroApAllOneNine,0.0863226774221004,0.086,per-seed T143 mean
+SkysatVitBOneSixLoraMacroApAllOneNineSd,0.0006235087205644,0.001,per-seed T143 SD
+SkysatVitBOneSixLoraMacroApTopFive,0.2406757014722401,0.241,per-seed T143 mean
+SkysatVitBOneSixLoraMacroApTopFiveSd,0.0022507033625608,0.002,per-seed T143 SD
+SkysatVitBOneSixLoraMacroAurocAllOneNine,0.6559755428397002,0.656,per-seed T143 mean
+SkysatVitBOneSixLoraMacroAurocAllOneNineSd,0.0020240753882534,0.002,per-seed T143 SD
+SkysatVitBOneSixLoraMacroAurocTopFive,0.6853318911178522,0.685,per-seed T143 mean
+SkysatVitBOneSixLoraMacroAurocTopFiveSd,0.0026293705531911,0.003,per-seed T143 SD
+SkysatVitBOneSixLoraTopOneAccAll,0.3321755669953896,0.332,per-seed T143 mean
+SkysatVitBOneSixLoraTopOneAccAllSd,0.0022622176296049,0.002,per-seed T143 SD
+SkysatVitBOneSixLoraTopOneAccTopFivepx,0.4407012908375305,0.441,per-seed T143 mean
+SkysatVitBOneSixLoraTopOneAccTopFivepxSd,0.0032886467095987,0.003,per-seed T143 SD
+SkysatResnetFiveZeroMacroApAllOneNine,0.0809813163403568,0.081,per-seed T143 mean
+SkysatResnetFiveZeroMacroApAllOneNineSd,0.0039399902563088,0.004,per-seed T143 SD
+SkysatResnetFiveZeroMacroApTopFive,0.2273552675435753,0.227,per-seed T143 mean
+SkysatResnetFiveZeroMacroApTopFiveSd,0.0083344417623435,0.008,per-seed T143 SD
+SkysatResnetFiveZeroMacroAurocAllOneNine,0.6341529898613811,0.634,per-seed T143 mean
+SkysatResnetFiveZeroMacroAurocAllOneNineSd,0.0184204867447921,0.018,per-seed T143 SD
+SkysatResnetFiveZeroMacroAurocTopFive,0.6722673072875591,0.672,per-seed T143 mean
+SkysatResnetFiveZeroMacroAurocTopFiveSd,0.0158067373957547,0.016,per-seed T143 SD
+SkysatResnetFiveZeroTopOneAccAll,0.3127623064359404,0.313,per-seed T143 mean
+SkysatResnetFiveZeroTopOneAccAllSd,0.0078594265115693,0.008,per-seed T143 SD
+SkysatResnetFiveZeroTopOneAccTopFivepx,0.4155726199322929,0.416,per-seed T143 mean
+SkysatResnetFiveZeroTopOneAccTopFivepxSd,0.0102954016719572,0.010,per-seed T143 SD
+STwoTcnnMacroApAllOneNine,0.1604361263192882,0.160,per-seed T143 mean
+STwoTcnnMacroApAllOneNineSd,0.0017513505994917,0.002,per-seed T143 SD
+STwoTcnnMacroApTopFive,0.3746267381403975,0.375,per-seed T143 mean
+STwoTcnnMacroApTopFiveSd,0.001517402286754,0.002,per-seed T143 SD
+STwoTcnnMacroAurocAllOneNine,0.7838187895839467,0.784,per-seed T143 mean
+STwoTcnnMacroAurocAllOneNineSd,0.0008540715227404,0.001,per-seed T143 SD
+STwoTcnnMacroAurocTopFive,0.812372512656666,0.812,per-seed T143 mean
+STwoTcnnMacroAurocTopFiveSd,0.0024595369063107,0.002,per-seed T143 SD
+STwoTcnnTopOneAccAll,0.4147491161694474,0.415,per-seed T143 mean
+STwoTcnnTopOneAccAllSd,0.0033670085091211,0.003,per-seed T143 SD
+STwoTcnnTopOneAccTopFivepx,0.5231332397544931,0.523,per-seed T143 mean
+STwoTcnnTopOneAccTopFivepxSd,0.0020991731996441,0.002,per-seed T143 SD
+AutoCrossfitMacroApAllOneNine,0.1274193354232725,0.127,per-seed T143 mean
+AutoCrossfitMacroApAllOneNineSd,0.0033123258523202,0.003,per-seed T143 SD
+AutoCrossfitMacroApTopFive,0.3459414090960963,0.346,per-seed T143 mean
+AutoCrossfitMacroApTopFiveSd,0.0056492075879127,0.006,per-seed T143 SD
+AutoCrossfitMacroAurocAllOneNine,0.6892483271396844,0.689,per-seed T143 mean
+AutoCrossfitMacroAurocAllOneNineSd,0.010922997104018,0.011,per-seed T143 SD
+AutoCrossfitMacroAurocTopFive,0.7863635595028177,0.786,per-seed T143 mean
+AutoCrossfitMacroAurocTopFiveSd,0.0034295151608844,0.003,per-seed T143 SD
+AutoCrossfitTopOneAccAll,0.3891542103413343,0.389,per-seed T143 mean
+AutoCrossfitTopOneAccAllSd,0.003094536954176,0.003,per-seed T143 SD
+AutoCrossfitTopOneAccTopFivepx,0.5108854209671648,0.511,per-seed T143 mean
+AutoCrossfitTopOneAccTopFivepxSd,0.0054704024435328,0.005,per-seed T143 SD
+AutoZeroshotMacroApAllOneNine,0.0999571914313419,0.100,per-seed T143 mean
+AutoZeroshotMacroApAllOneNineSd,0.0021189327892245,0.002,per-seed T143 SD
+AutoZeroshotMacroApTopFive,0.2903421181842694,0.290,per-seed T143 mean
+AutoZeroshotMacroApTopFiveSd,0.0048453695861922,0.005,per-seed T143 SD
+AutoZeroshotMacroAurocAllOneNine,0.6548766408158379,0.655,per-seed T143 mean
+AutoZeroshotMacroAurocAllOneNineSd,0.0053271468742439,0.005,per-seed T143 SD
+AutoZeroshotMacroAurocTopFive,0.7289488352959307,0.729,per-seed T143 mean
+AutoZeroshotMacroAurocTopFiveSd,0.0002807962405806,0.000,per-seed T143 SD
+AutoZeroshotTopOneAccAll,0.2070954536996837,0.207,per-seed T143 mean
+AutoZeroshotTopOneAccAllSd,0.0032234165999345,0.003,per-seed T143 SD
+AutoZeroshotTopOneAccTopFivepx,0.261662951036248,0.262,per-seed T143 mean
+AutoZeroshotTopOneAccTopFivepxSd,0.0039864941638422,0.004,per-seed T143 SD
+STwoMlpMacroApAllOneNine,0.1398268545015139,0.140,per-seed T143 mean
+STwoMlpMacroApAllOneNineSd,0.0050725355358848,0.005,per-seed T143 SD
+STwoMlpMacroApTopFive,0.3434231432238296,0.343,per-seed T143 mean
+STwoMlpMacroApTopFiveSd,0.0013491342422533,0.001,per-seed T143 SD
+STwoMlpMacroAurocAllOneNine,0.7598983209286309,0.760,per-seed T143 mean
+STwoMlpMacroAurocAllOneNineSd,0.0023768339608373,0.002,per-seed T143 SD
+STwoMlpMacroAurocTopFive,0.801038513905168,0.801,per-seed T143 mean
+STwoMlpMacroAurocTopFiveSd,0.002674686979534,0.003,per-seed T143 SD
+STwoMlpTopOneAccAll,0.2335173354834708,0.234,per-seed T143 mean
+STwoMlpTopOneAccAllSd,0.0022431484612076,0.002,per-seed T143 SD
+STwoMlpTopOneAccTopFivepx,0.2372498830264497,0.237,per-seed T143 mean
+STwoMlpTopOneAccTopFivepxSd,0.0050780841799226,0.005,per-seed T143 SD
+STwoXgbMacroApAllOneNine,0.1233066444916303,0.123,per-seed T143 mean
+STwoXgbMacroApAllOneNineSd,0.00352878941648,0.004,per-seed T143 SD
+STwoXgbMacroApTopFive,0.321331625994506,0.321,per-seed T143 mean
+STwoXgbMacroApTopFiveSd,0.0032950587327443,0.003,per-seed T143 SD
+STwoXgbMacroAurocAllOneNine,0.6953657073546974,0.695,per-seed T143 mean
+STwoXgbMacroAurocAllOneNineSd,0.0098127311671133,0.010,per-seed T143 SD
+STwoXgbMacroAurocTopFive,0.7723096964422944,0.772,per-seed T143 mean
+STwoXgbMacroAurocTopFiveSd,0.0011016305673831,0.001,per-seed T143 SD
+STwoXgbTopOneAccAll,0.3054022204304409,0.305,per-seed T143 mean
+STwoXgbTopOneAccAllSd,0.0134079175302895,0.013,per-seed T143 SD
+STwoXgbTopOneAccTopFivepx,0.3613794621969008,0.361,per-seed T143 mean
+STwoXgbTopOneAccTopFivepxSd,0.0161394108051834,0.016,per-seed T143 SD
+SOneTcnnMacroApAllOneNine,0.10438776547777,0.104,per-seed T143 mean
+SOneTcnnMacroApAllOneNineSd,0.0005149572919396,0.001,per-seed T143 SD
+SOneTcnnMacroApTopFive,0.261907166241027,0.262,per-seed T143 mean
+SOneTcnnMacroApTopFiveSd,0.0025838955375239,0.003,per-seed T143 SD
+SOneTcnnMacroAurocAllOneNine,0.7345435891550974,0.735,per-seed T143 mean
+SOneTcnnMacroAurocAllOneNineSd,0.003822281881903,0.004,per-seed T143 SD
+SOneTcnnMacroAurocTopFive,0.7402706600246569,0.740,per-seed T143 mean
+SOneTcnnMacroAurocTopFiveSd,0.003269943846049,0.003,per-seed T143 SD
+SOneTcnnTopOneAccAll,0.3427608592280179,0.343,per-seed T143 mean
+SOneTcnnTopOneAccAllSd,0.0018412986895087,0.002,per-seed T143 SD
+SOneTcnnTopOneAccTopFivepx,0.4394352241763686,0.439,per-seed T143 mean
+SOneTcnnTopOneAccTopFivepxSd,0.0057134320508648,0.006,per-seed T143 SD
+SOneMlpMacroApAllOneNine,0.1020413062713243,0.102,per-seed T143 mean
+SOneMlpMacroApAllOneNineSd,0.0005483787318641,0.001,per-seed T143 SD
+SOneMlpMacroApTopFive,0.2582634994129007,0.258,per-seed T143 mean
+SOneMlpMacroApTopFiveSd,0.002222177720791,0.002,per-seed T143 SD
+SOneMlpMacroAurocAllOneNine,0.7217957930429167,0.722,per-seed T143 mean
+SOneMlpMacroAurocAllOneNineSd,0.0020184529913724,0.002,per-seed T143 SD
+SOneMlpMacroAurocTopFive,0.7370418434762208,0.737,per-seed T143 mean
+SOneMlpMacroAurocTopFiveSd,0.0014848583215584,0.001,per-seed T143 SD
+SOneMlpTopOneAccAll,0.1122206371849738,0.112,per-seed T143 mean
+SOneMlpTopOneAccAllSd,0.0033643415712696,0.003,per-seed T143 SD
+SOneMlpTopOneAccTopFivepx,0.0928081909008339,0.093,per-seed T143 mean
+SOneMlpTopOneAccTopFivepxSd,0.006629775630797,0.007,per-seed T143 SD
+SOneXgbMacroApAllOneNine,0.0948732146533165,0.095,per-seed T143 mean
+SOneXgbMacroApAllOneNineSd,0.0008607213604782,0.001,per-seed T143 SD
+SOneXgbMacroApTopFive,0.2436963502011504,0.244,per-seed T143 mean
+SOneXgbMacroApTopFiveSd,0.002833507961812,0.003,per-seed T143 SD
+SOneXgbMacroAurocAllOneNine,0.663763342596242,0.664,per-seed T143 mean
+SOneXgbMacroAurocAllOneNineSd,0.0042887941779131,0.004,per-seed T143 SD
+SOneXgbMacroAurocTopFive,0.7132564183138088,0.713,per-seed T143 mean
+SOneXgbMacroAurocTopFiveSd,0.0030832485589952,0.003,per-seed T143 SD
+SOneXgbTopOneAccAll,0.2267981558436188,0.227,per-seed T143 mean
+SOneXgbTopOneAccAllSd,0.0149276748055205,0.015,per-seed T143 SD
+SOneXgbTopOneAccTopFivepx,0.2584427380067707,0.258,per-seed T143 mean
+SOneXgbTopOneAccTopFivepxSd,0.0200036593561468,0.020,per-seed T143 SD
+PsTcnnMacroApAllOneNine,0.1602697460145033,0.160,per-seed T143 mean
+PsTcnnMacroApAllOneNineSd,0.0013550679800011,0.001,per-seed T143 SD
+PsTcnnMacroApTopFive,0.3756105921159758,0.376,per-seed T143 mean
+PsTcnnMacroApTopFiveSd,0.0041410472769185,0.004,per-seed T143 SD
+PsTcnnMacroAurocAllOneNine,0.7874186373026237,0.787,per-seed T143 mean
+PsTcnnMacroAurocAllOneNineSd,0.0011016977109324,0.001,per-seed T143 SD
+PsTcnnMacroAurocTopFive,0.8149755578469948,0.815,per-seed T143 mean
+PsTcnnMacroAurocTopFiveSd,0.0007762386726672,0.001,per-seed T143 SD
+PsTcnnTopOneAccAll,0.414521697781637,0.415,per-seed T143 mean
+PsTcnnTopOneAccAllSd,0.0031408079741047,0.003,per-seed T143 SD
+PsTcnnTopOneAccTopFivepx,0.5233534252607822,0.523,per-seed T143 mean
+PsTcnnTopOneAccTopFivepxSd,0.0027661831193135,0.003,per-seed T143 SD
+PsMlpMacroApAllOneNine,0.1311874482146069,0.131,per-seed T143 mean
+PsMlpMacroApAllOneNineSd,0.0018850724746225,0.002,per-seed T143 SD
+PsMlpMacroApTopFive,0.3390223865227195,0.339,per-seed T143 mean
+PsMlpMacroApTopFiveSd,0.0049261500087764,0.005,per-seed T143 SD
+PsMlpMacroAurocAllOneNine,0.7554702086827416,0.755,per-seed T143 mean
+PsMlpMacroAurocAllOneNineSd,0.0032032930228082,0.003,per-seed T143 SD
+PsMlpMacroAurocTopFive,0.7973918147433862,0.797,per-seed T143 mean
+PsMlpMacroAurocTopFiveSd,0.0023733234655425,0.002,per-seed T143 SD
+PsMlpTopOneAccAll,0.2247513903533255,0.225,per-seed T143 mean
+PsMlpTopOneAccAllSd,0.0019811856946486,0.002,per-seed T143 SD
+PsMlpTopOneAccTopFivepx,0.2357361076707126,0.236,per-seed T143 mean
+PsMlpTopOneAccTopFivepxSd,0.0049589881103449,0.005,per-seed T143 SD
+PsXgbMacroApAllOneNine,0.1234247826575678,0.123,per-seed T143 mean
+PsXgbMacroApAllOneNineSd,0.0009445515534923,0.001,per-seed T143 SD
+PsXgbMacroApTopFive,0.3271278958241431,0.327,per-seed T143 mean
+PsXgbMacroApTopFiveSd,0.0092569551398291,0.009,per-seed T143 SD
+PsXgbMacroAurocAllOneNine,0.6998040426184016,0.700,per-seed T143 mean
+PsXgbMacroAurocAllOneNineSd,0.0094624687140263,0.009,per-seed T143 SD
+PsXgbMacroAurocTopFive,0.7747449096169655,0.775,per-seed T143 mean
+PsXgbMacroAurocTopFiveSd,0.0078604322803452,0.008,per-seed T143 SD
+PsXgbTopOneAccAll,0.3105294713556203,0.311,per-seed T143 mean
+PsXgbTopOneAccAllSd,0.0072145358200735,0.007,per-seed T143 SD
+PsXgbTopOneAccTopFivepx,0.3696639418710263,0.370,per-seed T143 mean
+PsXgbTopOneAccTopFivepxSd,0.0113697421337771,0.011,per-seed T143 SD
+SOneTwoTcnnMacroApAllOneNine,0.1587403517880079,0.159,per-seed T143 mean
+SOneTwoTcnnMacroApAllOneNineSd,0.0019027925829844,0.002,per-seed T143 SD
+SOneTwoTcnnMacroApTopFive,0.3739685995183084,0.374,per-seed T143 mean
+SOneTwoTcnnMacroApTopFiveSd,0.0020359358539568,0.002,per-seed T143 SD
+SOneTwoTcnnMacroAurocAllOneNine,0.7853929569665913,0.785,per-seed T143 mean
+SOneTwoTcnnMacroAurocAllOneNineSd,0.0012440655997481,0.001,per-seed T143 SD
+SOneTwoTcnnMacroAurocTopFive,0.8120086267835654,0.812,per-seed T143 mean
+SOneTwoTcnnMacroAurocTopFiveSd,0.0005595498048925,0.001,per-seed T143 SD
+SOneTwoTcnnTopOneAccAll,0.4148111393661229,0.415,per-seed T143 mean
+SOneTwoTcnnTopOneAccAllSd,0.0021458591939473,0.002,per-seed T143 SD
+SOneTwoTcnnTopOneAccTopFivepx,0.5247846310516611,0.525,per-seed T143 mean
+SOneTwoTcnnTopOneAccTopFivepxSd,0.003584254682182,0.004,per-seed T143 SD
+SOneTwoMlpMacroApAllOneNine,0.1430977975814027,0.143,per-seed T143 mean
+SOneTwoMlpMacroApAllOneNineSd,0.0045965536912804,0.005,per-seed T143 SD
+SOneTwoMlpMacroApTopFive,0.3488524071672773,0.349,per-seed T143 mean
+SOneTwoMlpMacroApTopFiveSd,0.00749716941504,0.007,per-seed T143 SD
+SOneTwoMlpMacroAurocAllOneNine,0.7639147258164923,0.764,per-seed T143 mean
+SOneTwoMlpMacroAurocAllOneNineSd,0.0019370903939146,0.002,per-seed T143 SD
+SOneTwoMlpMacroAurocTopFive,0.8002785468211165,0.800,per-seed T143 mean
+SOneTwoMlpMacroAurocTopFiveSd,0.0029320447043374,0.003,per-seed T143 SD
+SOneTwoMlpTopOneAccAll,0.2337861026690649,0.234,per-seed T143 mean
+SOneTwoMlpTopOneAccAllSd,0.0056984884332118,0.006,per-seed T143 SD
+SOneTwoMlpTopOneAccTopFivepx,0.2362040018715767,0.236,per-seed T143 mean
+SOneTwoMlpTopOneAccTopFivepxSd,0.008380031199166,0.008,per-seed T143 SD
+SOneTwoXgbMacroApAllOneNine,0.1243358609474944,0.124,per-seed T143 mean
+SOneTwoXgbMacroApAllOneNineSd,0.0020144467381731,0.002,per-seed T143 SD
+SOneTwoXgbMacroApTopFive,0.3280778665898586,0.328,per-seed T143 mean
+SOneTwoXgbMacroApTopFiveSd,0.0079738200134151,0.008,per-seed T143 SD
+SOneTwoXgbMacroAurocAllOneNine,0.7004155144679193,0.700,per-seed T143 mean
+SOneTwoXgbMacroAurocAllOneNineSd,0.006386162601608,0.006,per-seed T143 SD
+SOneTwoXgbMacroAurocTopFive,0.7771417904370866,0.777,per-seed T143 mean
+SOneTwoXgbMacroAurocTopFiveSd,0.001382738038623,0.001,per-seed T143 SD
+SOneTwoXgbTopOneAccAll,0.3067253819595195,0.307,per-seed T143 mean
+SOneTwoXgbTopOneAccAllSd,0.0066727082831599,0.007,per-seed T143 SD
+SOneTwoXgbTopOneAccTopFivepx,0.3621776346571987,0.362,per-seed T143 mean
+SOneTwoXgbTopOneAccTopFivepxSd,0.0032205658715349,0.003,per-seed T143 SD
+SOneTwopsTcnnMacroApAllOneNine,0.1632898605695285,0.163,per-seed T143 mean
+SOneTwopsTcnnMacroApAllOneNineSd,0.003296776161938,0.003,per-seed T143 SD
+SOneTwopsTcnnMacroApTopFive,0.3789888739247622,0.379,per-seed T143 mean
+SOneTwopsTcnnMacroApTopFiveSd,0.0046769948973351,0.005,per-seed T143 SD
+SOneTwopsTcnnMacroAurocAllOneNine,0.7924597045259079,0.792,per-seed T143 mean
+SOneTwopsTcnnMacroAurocAllOneNineSd,0.0025834961272026,0.003,per-seed T143 SD
+SOneTwopsTcnnMacroAurocTopFive,0.8163446014805361,0.816,per-seed T143 mean
+SOneTwopsTcnnMacroAurocTopFiveSd,0.0011317201184093,0.001,per-seed T143 SD
+SOneTwopsTcnnTopOneAccAll,0.4191941119311956,0.419,per-seed T143 mean
+SOneTwopsTcnnTopOneAccAllSd,0.0018620736834249,0.002,per-seed T143 SD
+SOneTwopsTcnnTopOneAccTopFivepx,0.5280874136459968,0.528,per-seed T143 mean
+SOneTwopsTcnnTopOneAccTopFivepxSd,0.0043888914794324,0.004,per-seed T143 SD
+SOneTwopsMlpMacroApAllOneNine,0.1416563757623513,0.142,per-seed T143 mean
+SOneTwopsMlpMacroApAllOneNineSd,0.00409795604693,0.004,per-seed T143 SD
+SOneTwopsMlpMacroApTopFive,0.3531555570262041,0.353,per-seed T143 mean
+SOneTwopsMlpMacroApTopFiveSd,0.0035981301043564,0.004,per-seed T143 SD
+SOneTwopsMlpMacroAurocAllOneNine,0.7580763822869185,0.758,per-seed T143 mean
+SOneTwopsMlpMacroAurocAllOneNineSd,0.0041049280016398,0.004,per-seed T143 SD
+SOneTwopsMlpMacroAurocTopFive,0.8020049870200318,0.802,per-seed T143 mean
+SOneTwopsMlpMacroAurocTopFiveSd,0.0015666989286396,0.002,per-seed T143 SD
+SOneTwopsMlpTopOneAccAll,0.2521863176828134,0.252,per-seed T143 mean
+SOneTwopsMlpTopOneAccAllSd,0.0047121304752769,0.005,per-seed T143 SD
+SOneTwopsMlpTopOneAccTopFivepx,0.2621033220488262,0.262,per-seed T143 mean
+SOneTwopsMlpTopOneAccTopFivepxSd,0.0082078190011023,0.008,per-seed T143 SD
+SOneTwopsXgbMacroApAllOneNine,0.1296516123083632,0.130,per-seed T143 mean
+SOneTwopsXgbMacroApAllOneNineSd,0.0016665958648786,0.002,per-seed T143 SD
+SOneTwopsXgbMacroApTopFive,0.3414406390330269,0.341,per-seed T143 mean
+SOneTwopsXgbMacroApTopFiveSd,0.0105810206621925,0.011,per-seed T143 SD
+SOneTwopsXgbMacroAurocAllOneNine,0.6987186321443164,0.699,per-seed T143 mean
+SOneTwopsXgbMacroAurocAllOneNineSd,0.0045833877286505,0.005,per-seed T143 SD
+SOneTwopsXgbMacroAurocTopFive,0.7846938409274826,0.785,per-seed T143 mean
+SOneTwopsXgbMacroAurocTopFiveSd,0.0071446543814129,0.007,per-seed T143 SD
+SOneTwopsXgbTopOneAccAll,0.3239678306353242,0.324,per-seed T143 mean
+SOneTwopsXgbTopOneAccAllSd,0.0044692580247001,0.004,per-seed T143 SD
+SOneTwopsXgbTopOneAccTopFivepx,0.3867558417967138,0.387,per-seed T143 mean
+SOneTwopsXgbTopOneAccTopFivepxSd,0.0058972244523719,0.006,per-seed T143 SD
+AeMlpMacroApAllOneNine,0.1505765845785433,0.151,per-seed T143 mean
+AeMlpMacroApAllOneNineSd,0.0047457332467281,0.005,per-seed T143 SD
+AeMlpMacroApTopFive,0.3692191646828386,0.369,per-seed T143 mean
+AeMlpMacroApTopFiveSd,0.004980233168589,0.005,per-seed T143 SD
+AeMlpMacroAurocAllOneNine,0.7946035432393327,0.795,per-seed T143 mean
+AeMlpMacroAurocAllOneNineSd,0.0028233017586299,0.003,per-seed T143 SD
+AeMlpMacroAurocTopFive,0.8160852202207489,0.816,per-seed T143 mean
+AeMlpMacroAurocTopFiveSd,0.0026396731678148,0.003,per-seed T143 SD
+AeMlpTopOneAccAll,0.2131530525749964,0.213,per-seed T143 mean
+AeMlpTopOneAccAllSd,0.0007754966748748,0.001,per-seed T143 SD
+AeMlpTopOneAccTopFivepx,0.2031486527399334,0.203,per-seed T143 mean
+AeMlpTopOneAccTopFivepxSd,0.0011946458819371,0.001,per-seed T143 SD
+AeXgbMacroApAllOneNine,0.1356541234949724,0.136,per-seed T143 mean
+AeXgbMacroApAllOneNineSd,0.0053746492712904,0.005,per-seed T143 SD
+AeXgbMacroApTopFive,0.3537934691176003,0.354,per-seed T143 mean
+AeXgbMacroApTopFiveSd,0.0084172472438564,0.008,per-seed T143 SD
+AeXgbMacroAurocAllOneNine,0.7324792161265652,0.732,per-seed T143 mean
+AeXgbMacroAurocAllOneNineSd,0.004710404181223,0.005,per-seed T143 SD
+AeXgbMacroAurocTopFive,0.7978289108156789,0.798,per-seed T143 mean
+AeXgbMacroAurocTopFiveSd,0.0051723863192331,0.005,per-seed T143 SD
+AeXgbTopOneAccAll,0.3315966838264177,0.332,per-seed T143 mean
+AeXgbTopOneAccAllSd,0.0105975000479223,0.011,per-seed T143 SD
+AeXgbTopOneAccTopFivepx,0.391021935981064,0.391,per-seed T143 mean
+AeXgbTopOneAccTopFivepxSd,0.0130612246258607,0.013,per-seed T143 SD
+PrestoMlpMacroApAllOneNine,0.1360525511326894,0.136,per-seed T143 mean
+PrestoMlpMacroApAllOneNineSd,0.0026351490738853,0.003,per-seed T143 SD
+PrestoMlpMacroApTopFive,0.3572555711217757,0.357,per-seed T143 mean
+PrestoMlpMacroApTopFiveSd,0.0057654154141903,0.006,per-seed T143 SD
+PrestoMlpMacroAurocAllOneNine,0.7814309883100038,0.781,per-seed T143 mean
+PrestoMlpMacroAurocAllOneNineSd,0.0022013495687406,0.002,per-seed T143 SD
+PrestoMlpMacroAurocTopFive,0.8104460571242663,0.810,per-seed T143 mean
+PrestoMlpMacroAurocTopFiveSd,0.0019713279633847,0.002,per-seed T143 SD
+PrestoMlpTopOneAccAll,0.1967789286526494,0.197,per-seed T143 mean
+PrestoMlpTopOneAccAllSd,0.0053109870940038,0.005,per-seed T143 SD
+PrestoMlpTopOneAccTopFivepx,0.1884787933834255,0.188,per-seed T143 mean
+PrestoMlpTopOneAccTopFivepxSd,0.003696621375209,0.004,per-seed T143 SD
+PrestoXgbMacroApAllOneNine,0.1250145016938718,0.125,per-seed T143 mean
+PrestoXgbMacroApAllOneNineSd,0.0026174954010411,0.003,per-seed T143 SD
+PrestoXgbMacroApTopFive,0.3289475312875796,0.329,per-seed T143 mean
+PrestoXgbMacroApTopFiveSd,0.0050741212409689,0.005,per-seed T143 SD
+PrestoXgbMacroAurocAllOneNine,0.7225083990966313,0.723,per-seed T143 mean
+PrestoXgbMacroAurocAllOneNineSd,0.0045688447382933,0.005,per-seed T143 SD
+PrestoXgbMacroAurocTopFive,0.7853954841513694,0.785,per-seed T143 mean
+PrestoXgbMacroAurocTopFiveSd,0.0046194970535813,0.005,per-seed T143 SD
+PrestoXgbTopOneAccAll,0.3088134962475966,0.309,per-seed T143 mean
+PrestoXgbTopOneAccAllSd,0.0032353287491769,0.003,per-seed T143 SD
+PrestoXgbTopOneAccTopFivepx,0.3568106129414031,0.357,per-seed T143 mean
+PrestoXgbTopOneAccTopFivepxSd,0.0064854350437746,0.006,per-seed T143 SD
+TesseraMlpMacroApAllOneNine,0.1482682112113463,0.148,per-seed T143 mean
+TesseraMlpMacroApAllOneNineSd,0.0019725852051451,0.002,per-seed T143 SD
+TesseraMlpMacroApTopFive,0.3457629700789548,0.346,per-seed T143 mean
+TesseraMlpMacroApTopFiveSd,0.0035738705492036,0.004,per-seed T143 SD
+TesseraMlpMacroAurocAllOneNine,0.7737404314890899,0.774,per-seed T143 mean
+TesseraMlpMacroAurocAllOneNineSd,0.0024385706295512,0.002,per-seed T143 SD
+TesseraMlpMacroAurocTopFive,0.7947833667798352,0.795,per-seed T143 mean
+TesseraMlpMacroAurocTopFiveSd,0.0027548737524572,0.003,per-seed T143 SD
+TesseraMlpTopOneAccAll,0.1828030350017573,0.183,per-seed T143 mean
+TesseraMlpTopOneAccAllSd,0.0051529046987653,0.005,per-seed T143 SD
+TesseraMlpTopOneAccTopFivepx,0.1660473949302287,0.166,per-seed T143 mean
+TesseraMlpTopOneAccTopFivepxSd,0.008758214112661,0.009,per-seed T143 SD
+TesseraXgbMacroApAllOneNine,0.1231915103373314,0.123,per-seed T143 mean
+TesseraXgbMacroApAllOneNineSd,0.0018563493193077,0.002,per-seed T143 SD
+TesseraXgbMacroApTopFive,0.3115536525647243,0.312,per-seed T143 mean
+TesseraXgbMacroApTopFiveSd,0.0073010169723253,0.007,per-seed T143 SD
+TesseraXgbMacroAurocAllOneNine,0.7186441971625278,0.719,per-seed T143 mean
+TesseraXgbMacroAurocAllOneNineSd,0.002146584109559,0.002,per-seed T143 SD
+TesseraXgbMacroAurocTopFive,0.7657258711830521,0.766,per-seed T143 mean
+TesseraXgbMacroAurocTopFiveSd,0.0066915755953731,0.007,per-seed T143 SD
+TesseraXgbTopOneAccAll,0.2993446215551282,0.299,per-seed T143 mean
+TesseraXgbTopOneAccAllSd,0.0012095848561111,0.001,per-seed T143 SD
+TesseraXgbTopOneAccTopFivepx,0.3506729419535959,0.351,per-seed T143 mean
+TesseraXgbTopOneAccTopFivepxSd,0.0018389115226917,0.002,per-seed T143 SD
+LsinrMacroApAllOneNine,0.1227407495759942,0.123,per-seed T143 mean
+LsinrMacroApAllOneNineSd,0.0021035032654184,0.002,per-seed T143 SD
+LsinrMacroApTopFive,0.3030294604740752,0.303,per-seed T143 mean
+LsinrMacroApTopFiveSd,0.0051886044075466,0.005,per-seed T143 SD
+LsinrMacroAurocAllOneNine,0.7589735627566648,0.759,per-seed T143 mean
+LsinrMacroAurocAllOneNineSd,0.0031866312126398,0.003,per-seed T143 SD
+LsinrMacroAurocTopFive,0.7791497998779958,0.779,per-seed T143 mean
+LsinrMacroAurocTopFiveSd,0.0049263793938972,0.005,per-seed T143 SD
+LsinrTopOneAccAll,0.3554135913498314,0.355,per-seed T143 mean
+LsinrTopOneAccAllSd,0.0047114501116419,0.005,per-seed T143 SD
+LsinrTopOneAccTopFivepx,0.4568298791732034,0.457,per-seed T143 mean
+LsinrTopOneAccTopFivepxSd,0.0050874735577645,0.005,per-seed T143 SD
+LnetMacroApAllOneNine,0.1170294487805174,0.117,per-seed T143 mean
+LnetMacroApAllOneNineSd,0.0022121663694777,0.002,per-seed T143 SD
+LnetMacroApTopFive,0.3073872428801733,0.307,per-seed T143 mean
+LnetMacroApTopFiveSd,0.0066423490071976,0.007,per-seed T143 SD
+LnetMacroAurocAllOneNine,0.7511754979827554,0.751,per-seed T143 mean
+LnetMacroAurocAllOneNineSd,0.0025472303447015,0.003,per-seed T143 SD
+LnetMacroAurocTopFive,0.776955835463054,0.777,per-seed T143 mean
+LnetMacroAurocTopFiveSd,0.004574466849038,0.005,per-seed T143 SD
+LnetTopOneAccAll,0.3433810911947735,0.343,per-seed T143 mean
+LnetTopOneAccAllSd,0.0021136476535189,0.002,per-seed T143 SD
+LnetTopOneAccTopFivepx,0.4459582198001816,0.446,per-seed T143 mean
+LnetTopOneAccTopFivepxSd,0.005038773446418,0.005,per-seed T143 SD
+LateSTwoPlusSINRMacroApAllOneNine,0.1652949427059838,0.165,per-seed T143 mean
+LateSTwoPlusSINRMacroApAllOneNineSd,0.0019528051721577,0.002,per-seed T143 SD
+LateSTwoPlusSINRMacroApTopFive,0.3829194677804758,0.383,per-seed T143 mean
+LateSTwoPlusSINRMacroApTopFiveSd,0.0001439906402505,0.000,per-seed T143 SD
+LateSTwoPlusSINRMacroAurocAllOneNine,0.7925859474197399,0.793,per-seed T143 mean
+LateSTwoPlusSINRMacroAurocAllOneNineSd,0.0008674391105818,0.001,per-seed T143 SD
+LateSTwoPlusSINRMacroAurocTopFive,0.8188333772288381,0.819,per-seed T143 mean
+LateSTwoPlusSINRMacroAurocTopFiveSd,0.0015930685184035,0.002,per-seed T143 SD
+LateSTwoPlusSINRTopOneAccAll,0.4220058301804875,0.422,per-seed T143 mean
+LateSTwoPlusSINRTopOneAccAllSd,0.0039825461159036,0.004,per-seed T143 SD
+LateSTwoPlusSINRTopOneAccTopFivepx,0.5348856411526711,0.535,per-seed T143 mean
+LateSTwoPlusSINRTopOneAccTopFivepxSd,0.0029320916364568,0.003,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRMacroApAllOneNine,0.1764869219785309,0.176,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRMacroApAllOneNineSd,0.0019436561093315,0.002,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRMacroApTopFive,0.3992182901502506,0.399,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRMacroApTopFiveSd,0.0028289842853515,0.003,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRMacroAurocAllOneNine,0.8043280232995964,0.804,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRMacroAurocAllOneNineSd,0.0009097437040641,0.001,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRMacroAurocTopFive,0.827642744134332,0.828,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRMacroAurocTopFiveSd,0.0008382659852763,0.001,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRTopOneAccAll,0.4348653062912195,0.435,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRTopOneAccAllSd,0.0030171166863217,0.003,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusSINRTopOneAccTopFivepx,0.5543995816475381,0.554,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusSINRTopOneAccTopFivepxSd,0.0025879115950604,0.003,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroApAllOneNine,0.4559375844080475,0.456,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroApAllOneNineSd,0.000709324240143,0.001,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroApTopFive,0.7535657908965406,0.754,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroApTopFiveSd,0.003182617165476,0.003,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroAurocAllOneNine,0.9298743960697784,0.930,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroAurocAllOneNineSd,0.0002105955796086,0.000,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroAurocTopFive,0.938556287456154,0.939,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRMacroAurocTopFiveSd,0.0005920966205703,0.001,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRTopOneAccAll,0.6629659492650251,0.663,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRTopOneAccAllSd,0.0010322717222038,0.001,per-seed T143 SD
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRTopOneAccTopFivepx,0.7759062009743208,0.776,per-seed T143 mean
+LateSTwoPlusSOnePlusPSPlusAEPlusPrestoPlusTesseraPlusGSVPlusSkySatPlusSINRTopOneAccTopFivepxSd,0.0008699243458717,0.001,per-seed T143 SD
+ChanceMacroApAllOneNine,0.0480209918719043,0.048,per-seed T143 mean
+ChanceMacroApTopFive,0.1370720389338464,0.137,per-seed T143 mean
+ChanceMacroAurocAllOneNine,0.5,0.500,per-seed T143 mean
+ChanceMacroAurocTopFive,0.5,0.500,per-seed T143 mean
+ChanceTopOneAccAll,0.285244681510885,0.285,per-seed T143 mean
+ChanceTopOneAccTopFivepx,0.3797374287837503,0.380,per-seed T143 mean
+FewshotGsvLoraKOne,0.1264526619946759,0.126,fewshot curves
+FewshotGsvLoraKThree,0.1260230700356597,0.126,fewshot curves
+FewshotGsvLoraKOneZero,0.11904089484308046,0.119,fewshot curves
+FewshotGsvLoraKThreeZero,0.16925362139207928,0.169,fewshot curves
+FewshotGsvLoraKOneZeroZero,0.2668036090825531,0.267,fewshot curves
+FewshotGsvLoraKThreeZeroZero,0.36779036249382474,0.368,fewshot curves
+FewshotGsvLoraKOneZeroZeroZero,0.4258707547336504,0.426,fewshot curves
+FewshotGsvLoraAlldata,0.4531727746483334,0.453,fewshot curves
+RareGsvLoraNImprove,12.0,12,appendix figure A (rare species)
+RareGsvLoraNSpecies,14.0,14,appendix figure A (rare species)
+RareGsvLoraMedianKOne,0.06296873520031304,0.063,appendix figure A (rare species)
+RareGsvLoraMedianKOneZeroZero,0.16912147250929593,0.169,appendix figure A (rare species)
+FewshotSTwoTcnnKOne,0.05687511824830747,0.057,fewshot curves
+FewshotSTwoTcnnKThree,0.05802850703894852,0.058,fewshot curves
+FewshotSTwoTcnnKOneZero,0.09569379252442978,0.096,fewshot curves
+FewshotSTwoTcnnKThreeZero,0.11115482926131529,0.111,fewshot curves
+FewshotSTwoTcnnKOneZeroZero,0.12550262798051595,0.126,fewshot curves
+FewshotSTwoTcnnKThreeZeroZero,0.14133800082133843,0.141,fewshot curves
+FewshotSTwoTcnnKOneZeroZeroZero,0.15207941713655354,0.152,fewshot curves
+FewshotSTwoTcnnAlldata,0.16954615061042677,0.170,fewshot curves
+RareSTwoTcnnNImprove,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnNSpecies,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnMedianKOne,0.01677276069344935,0.017,appendix figure A (rare species)
+RareSTwoTcnnMedianKOneZeroZero,0.045901929427883154,0.046,appendix figure A (rare species)
+FewshotPsTcnnKOne,0.05605376663105823,0.056,fewshot curves
+FewshotPsTcnnKThree,0.05926127229034102,0.059,fewshot curves
+FewshotPsTcnnKOneZero,0.0756136146704562,0.076,fewshot curves
+FewshotPsTcnnKThreeZero,0.10817284607580975,0.108,fewshot curves
+FewshotPsTcnnKOneZeroZero,0.1270447801340462,0.127,fewshot curves
+FewshotPsTcnnKThreeZeroZero,0.14516041014904668,0.145,fewshot curves
+FewshotPsTcnnKOneZeroZeroZero,0.15753657557347878,0.158,fewshot curves
+FewshotPsTcnnAlldata,0.16884395401275243,0.169,fewshot curves
+RarePsTcnnNImprove,14.0,14,appendix figure A (rare species)
+RarePsTcnnNSpecies,14.0,14,appendix figure A (rare species)
+RarePsTcnnMedianKOne,0.0155360060537116,0.016,appendix figure A (rare species)
+RarePsTcnnMedianKOneZeroZero,0.03994007811334775,0.040,appendix figure A (rare species)
+FewshotLsinrKOne,0.07225505776826013,0.072,fewshot curves
+FewshotLsinrKThree,0.08866461512353307,0.089,fewshot curves
+FewshotLsinrKOneZero,0.09849982857873711,0.098,fewshot curves
+FewshotLsinrKThreeZero,0.10875379310929253,0.109,fewshot curves
+FewshotLsinrKOneZeroZero,0.11940100340072463,0.119,fewshot curves
+FewshotLsinrKThreeZeroZero,0.12283376114019665,0.123,fewshot curves
+FewshotLsinrKOneZeroZeroZero,0.12410165613351246,0.124,fewshot curves
+FewshotLsinrAlldata,0.12538471256211944,0.125,fewshot curves
+RareLsinrNImprove,12.0,12,appendix figure A (rare species)
+RareLsinrNSpecies,14.0,14,appendix figure A (rare species)
+RareLsinrMedianKOne,0.019015828285551,0.019,appendix figure A (rare species)
+RareLsinrMedianKOneZeroZero,0.03998796423260855,0.040,appendix figure A (rare species)
+FewshotSTwoTcnnPlusLsinrKOne,0.0715158646608622,0.072,fewshot curves
+FewshotSTwoTcnnPlusLsinrKThree,0.07935987543578217,0.079,fewshot curves
+FewshotSTwoTcnnPlusLsinrKOneZero,0.10535284198306674,0.105,fewshot curves
+FewshotSTwoTcnnPlusLsinrKThreeZero,0.11893734806288087,0.119,fewshot curves
+FewshotSTwoTcnnPlusLsinrKOneZeroZero,0.13482561817631947,0.135,fewshot curves
+FewshotSTwoTcnnPlusLsinrKThreeZeroZero,0.14917355610537988,0.149,fewshot curves
+FewshotSTwoTcnnPlusLsinrKOneZeroZeroZero,0.15939486249780765,0.159,fewshot curves
+FewshotSTwoTcnnPlusLsinrAlldata,0.17278879479640216,0.173,fewshot curves
+RareSTwoTcnnPlusLsinrNImprove,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnPlusLsinrNSpecies,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnPlusLsinrMedianKOne,0.01883428963345185,0.019,appendix figure A (rare species)
+RareSTwoTcnnPlusLsinrMedianKOneZeroZero,0.0442157693568241,0.044,appendix figure A (rare species)
+FewshotAeXgbKOne,0.055903655217101667,0.056,fewshot curves
+FewshotAeXgbKThree,0.0739860817100443,0.074,fewshot curves
+FewshotAeXgbKOneZero,0.08401214288654174,0.084,fewshot curves
+FewshotAeXgbKThreeZero,0.09956043354503837,0.100,fewshot curves
+FewshotAeXgbKOneZeroZero,0.11447984783568305,0.114,fewshot curves
+FewshotAeXgbKThreeZeroZero,0.1289771327672986,0.129,fewshot curves
+FewshotAeXgbKOneZeroZeroZero,0.13500784788959364,0.135,fewshot curves
+FewshotAeXgbAlldata,0.14168999087605985,0.142,fewshot curves
+RareAeXgbNImprove,14.0,14,appendix figure A (rare species)
+RareAeXgbNSpecies,14.0,14,appendix figure A (rare species)
+RareAeXgbMedianKOne,0.015280118593262601,0.015,appendix figure A (rare species)
+RareAeXgbMedianKOneZeroZero,0.0318422809741103,0.032,appendix figure A (rare species)
+FewshotTesseraXgbKOne,0.05382852718437334,0.054,fewshot curves
+FewshotTesseraXgbKThree,0.0625157978306978,0.063,fewshot curves
+FewshotTesseraXgbKOneZero,0.07511643175040127,0.075,fewshot curves
+FewshotTesseraXgbKThreeZero,0.08517316484585796,0.085,fewshot curves
+FewshotTesseraXgbKOneZeroZero,0.10427482276558003,0.104,fewshot curves
+FewshotTesseraXgbKThreeZeroZero,0.1132617498800097,0.113,fewshot curves
+FewshotTesseraXgbKOneZeroZeroZero,0.12350271874013269,0.124,fewshot curves
+FewshotTesseraXgbAlldata,0.12990323122129852,0.130,fewshot curves
+RareTesseraXgbNImprove,14.0,14,appendix figure A (rare species)
+RareTesseraXgbNSpecies,14.0,14,appendix figure A (rare species)
+RareTesseraXgbMedianKOne,0.01698301177572325,0.017,appendix figure A (rare species)
+RareTesseraXgbMedianKOneZeroZero,0.0264588813005905,0.026,appendix figure A (rare species)
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKOne,0.07201320209186106,0.072,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKThree,0.07613040374484843,0.076,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKOneZero,0.09451513029212444,0.095,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKThreeZero,0.12390512639601296,0.124,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKOneZeroZero,0.14366538735060497,0.144,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKThreeZeroZero,0.15935384162854713,0.159,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrKOneZeroZeroZero,0.17394951434218825,0.174,fewshot curves
+FewshotSTwoTcnnPlusPsTcnnPlusLsinrAlldata,0.18299415421377752,0.183,fewshot curves
+RareSTwoTcnnPlusPsTcnnPlusLsinrNImprove,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnPlusPsTcnnPlusLsinrNSpecies,14.0,14,appendix figure A (rare species)
+RareSTwoTcnnPlusPsTcnnPlusLsinrMedianKOne,0.019288809787857,0.019,appendix figure A (rare species)
+RareSTwoTcnnPlusPsTcnnPlusLsinrMedianKOneZeroZero,0.04996029466734845,0.050,appendix figure A (rare species)
+MaeGsvLoraLoglin,0.1572407418547525,0.157,T141/T146 fit
+MaeGsvLoraPower,0.1800487822620847,0.180,T141/T146 fit
+AlphaGsvLora,0.125919731364214,0.13,T141/T146 fit
+MaeSTwoTcnnLoglin,0.0137593449288159,0.014,T141/T146 fit
+MaeSTwoTcnnPower,0.0187747004986033,0.019,T141/T146 fit
+AlphaSTwoTcnn,0.0798687532282352,0.08,T141/T146 fit
+MaePsTcnnLoglin,0.015552794077055,0.016,T141/T146 fit
+MaePsTcnnPower,0.0196147923153088,0.020,T141/T146 fit
+AlphaPsTcnn,0.068205890552266,0.07,T141/T146 fit
+MaeLsinrLoglin,0.0145591917439001,0.015,T141/T146 fit
+MaeLsinrPower,0.012193335779294,0.012,T141/T146 fit
+AlphaLsinr,0.1642751683552729,0.16,T141/T146 fit
+MaeSTwoTcnnPlusLsinrLoglin,0.0141073607141655,0.014,T141/T146 fit
+MaeSTwoTcnnPlusLsinrPower,0.0172617448311878,0.017,T141/T146 fit
+AlphaSTwoTcnnPlusLsinr,0.0779442217205992,0.08,T141/T146 fit
+MaeAeXgbLoglin,0.0083579570233038,0.008,T141/T146 fit
+MaeAeXgbPower,0.0114190718884236,0.011,T141/T146 fit
+AlphaAeXgb,0.081693528726455,0.08,T141/T146 fit
+MaeTesseraXgbLoglin,0.0071935168443981,0.007,T141/T146 fit
+MaeTesseraXgbPower,0.0102394059760985,0.010,T141/T146 fit
+AlphaTesseraXgb,0.0669534082102062,0.07,T141/T146 fit
+MaeSTwoTcnnPlusPsTcnnPlusLsinrLoglin,0.014761059642347,0.015,T141/T146 fit
+MaeSTwoTcnnPlusPsTcnnPlusLsinrPower,0.0189878904433359,0.019,T141/T146 fit
+AlphaSTwoTcnnPlusPsTcnnPlusLsinr,0.0789850760270255,0.08,T141/T146 fit
+SupersampGsvKTwoFiveEnrichment,37.53159362675183,37.5,bundle item 4
+SupersampGsvKTwoFivePerHundred,230.4147465437788,230,bundle item 4
+SupersampGsvKOneZeroZeroEnrichment,18.36587797299802,18.4,bundle item 4
+SupersampGsvKOneZeroZeroPerHundred,451.12781954887214,451,bundle item 4
+SupersampTwostageKTwoFiveEnrichment,31.78299571423567,31.8,bundle item 4
+SupersampTwostageKTwoFivePerHundred,273.7226277372263,274,bundle item 4
+SupersampTwostageKOneZeroZeroEnrichment,13.492791248769324,13.5,bundle item 4
+SupersampTwostageKOneZeroZeroPerHundred,616.6495375128469,617,bundle item 4
+SupersampGsvstwolocKTwoFiveEnrichment,38.80089473980987,38.8,bundle item 4
+SupersampGsvstwolocKTwoFivePerHundred,222.22222222222223,222,bundle item 4
+SupersampGsvstwolocKOneZeroZeroEnrichment,19.3325815641415,19.3,bundle item 4
+SupersampGsvstwolocKOneZeroZeroPerHundred,430.416068866571,430,bundle item 4
+SupersampStwoKTwoFiveEnrichment,9.688267274264977,9.7,bundle item 4
+SupersampStwoKTwoFivePerHundred,903.6144578313252,904,bundle item 4
+SupersampStwoKOneZeroZeroEnrichment,5.898087971225487,5.9,bundle item 4
+SupersampStwoKOneZeroZeroPerHundred,1369.8630136986303,"1,370",bundle item 4
+SupersampSinrKTwoFiveEnrichment,4.52150180669936,4.5,bundle item 4
+SupersampSinrKTwoFivePerHundred,1923.076923076923,"1,923",bundle item 4
+SupersampSinrKOneZeroZeroEnrichment,4.5135678696576464,4.5,bundle item 4
+SupersampSinrKOneZeroZeroPerHundred,1769.911504424779,"1,770",bundle item 4
+SupersampStwolocKTwoFiveEnrichment,9.7871003453576,9.8,bundle item 4
+SupersampStwolocKTwoFivePerHundred,882.3529411764705,882,bundle item 4
+SupersampStwolocKOneZeroZeroEnrichment,6.371219685716002,6.4,bundle item 4
+SupersampStwolocKOneZeroZeroPerHundred,1298.7012987012988,"1,299",bundle item 4
+supersampRandomPerHundred,8215.885315769081,"8,216",bundle item 4
+labelTopOneZeroShotPct,24.65516662824745,25,bundle item 5
+labelTopOneCrossfitPct,61.8137738451446,62,bundle item 5

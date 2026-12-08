@@ -1,0 +1,19 @@
+{
+ "bundle": "b028_full_20261028a_20261030h",
+ "fewshot_arm_sources": {
+  "gsv_lora": "bundle item 6 (T141)",
+  "s2_tcnn": "bundle item 6 (T141)",
+  "ps_tcnn": "bundle item 6 (T141)",
+  "lsinr": "bundle item 6 (T141)",
+  "s2_tcnn+lsinr": "bundle item 6 (T141)",
+  "ae_xgb": "bundle item 6b (T146)",
+  "tessera_xgb": "bundle item 6b (T146)",
+  "s2_tcnn+ps_tcnn+lsinr": "bundle item 6b (T146)"
+ },
+ "table1_pending_rows": [],
+ "fewshot_missing_k": {
+  "ae_xgb": [],
+  "tessera_xgb": [],
+  "s2_tcnn+ps_tcnn+lsinr": []
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "metadata": {
+  "upload_type": "dataset",
+  "title": "iNaturalist core19 curated occurrence snapshot (2026-08-20) used to train SpeciesMapping location priors",
+  "creators": [
+   {
+    "name": "Sachdeva, Siddharth",
+    "affiliation": "Stanford University",
+    "orcid": "0000-0000-0000-0000 (placeholder)"
+   }
+  ],
+  "description": "78,424 research-grade iNaturalist occurrence records of 19 tree species (core19), curated from the iNaturalist weekly Darwin Core archive published 2026-08-20 (SHA256 b0e8c39f3c02698e3d21d0c0321bf15ff1ed0767a949d9f163a656c4f74bacd7). Used to train the SINR and SatCLIP-BioCLIP external location priors in the SpeciesMapping agroforestry tree-species benchmark (Karnataka and Rajasthan, India). Rows with non-empty informationWithheld (obscured/private coordinates) are excluded; Saraca asoca is excluded (no public-coordinate records); exact duplicates removed (432). Each record keeps its iNaturalist licence (CC0, CC-BY 4.0 or CC-BY-NC 4.0); a per-record licence and attribution table is included. Byte-identical to the snapshot used for training; see README.md for full provenance.",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "keywords": [
+   "iNaturalist",
+   "species occurrence",
+   "location prior",
+   "tree species",
+   "agroforestry",
+   "India",
+   "SINR",
+   "SatCLIP",
+   "Darwin Core"
+  ],
+  "version": "1.0",
+  "publication_date": "YYYY-MM-DD (placeholder: set on upload)",
+  "related_identifiers": [
+   {
+    "relation": "isDerivedFrom",
+    "identifier": "https://www.inaturalist.org/observations/gbif-observations-dwca.zip",
+    "resource_type": "dataset",
+    "note": "iNaturalist weekly DwC-A, ETag \"88975b16ceabc519e13d3403565397ca-5369\", SHA256 b0e8c39f3c02698e3d21d0c0321bf15ff1ed0767a949d9f163a656c4f74bacd7"
+   },
+   {
+    "relation": "isDerivedFrom",
+    "identifier": "10.15468/ab3s5x",
+    "scheme": "doi",
+    "resource_type": "dataset",
+    "note": "GBIF dataset 'iNaturalist Research-grade Observations' (verify DOI before upload)"
+   },
+   {
+    "relation": "isSupplementTo",
+    "identifier": "https://github.com/siddsach/SpeciesMapping",
+    "scheme": "url",
+    "resource_type": "software"
+   },
+   {
+    "relation": "isSupplementTo",
+    "identifier": "https://source.coop/planet/agroforestry-tree-species-identification-india",
+    "scheme": "url",
+    "resource_type": "dataset"
+   }
+  ],
+  "notes": "Licence suggestion: CC-BY-NC-4.0 for the compilation, because 67,860 of 78,424 records are CC-BY-NC 4.0; per-record licences in licence_attribution.csv govern reuse of individual records. Attribution required for CC-BY and CC-BY-NC records."
+ }
+}

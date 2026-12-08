@@ -1,0 +1,5 @@
+Name: mlcroissant
+Version: 1.1.1
+ERROR: Pipe to stdout was broken
+I1029 02:36:47.942183 140264840644416 validate.py:53] Done.
+exit 0

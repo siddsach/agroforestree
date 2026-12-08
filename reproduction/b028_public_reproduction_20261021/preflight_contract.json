@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "batch": "B028",
+  "status": "BLOCKED_BEFORE_T116_ACCEPTANCE",
+  "task_graph": "T116 -> T117 -> T118 -> T119 -> T120 -> {T121,T122,T123} -> T124 -> T125 -> T126 -> T127",
+  "historical_grid": {
+    "full_shot": {
+      "species": 20,
+      "models": ["alphaearth", "gsv_bioclip_lora", "gsv_resnet", "mlp_planetscope", "mlp_s1", "mlp_s1s2", "mlp_s1s2_planetscope", "mlp_s2", "presto", "skysat_bioclip_lora", "skysat_resnet", "tempcnn_planetscope", "tempcnn_s1", "tempcnn_s1s2", "tempcnn_s1s2_planetscope", "tempcnn_s2", "tessera", "xgb_planetscope", "xgb_s1", "xgb_s1s2", "xgb_s1s2_planetscope", "xgb_s2"],
+      "splits": ["grouped_random_seed42", "spatial1km_block_seed42", "spatial1km_block_seed43", "spatial1km_block_seed44"],
+      "expected_cells": 1760
+    },
+    "few_shot": {
+      "species": 20,
+      "models": ["alphaearth", "gsv_bioclip_lora", "mlp_s1s2", "mlp_s1s2_planetscope", "mlp_s2", "presto", "skysat_bioclip_lora", "tempcnn_planetscope", "tempcnn_s1", "tessera"],
+      "spatial_split_seeds": [42, 43, 44],
+      "shot_selection_seeds": [42, 43, 44],
+      "shot_budgets": [1, 10, 100],
+      "model_seed": 42,
+      "expected_cells": 5400
+    },
+    "evidence": {
+      "tracked_full_shot_manifest": "analysis_outputs/derived_protocol_fullshot_20260713/manifest.json",
+      "tracked_few_shot_manifest": "analysis_outputs/fewshot_modality_winners_20260721/manifest.json",
+      "october_audit_ledger_sha256": "d0903c3c6bc863c62dc7d0e474e5093e0083fcbf51793a175f918db40e482637"
+    }
+  },
+  "b026": {
+    "estimand": "core19 excluding Saraca asoca",
+    "routes": ["sinr_coordinate__external_frozen", "sinr_coordinate__target_only", "sinr_coordinate__external_then_target", "satclip_bioclip__external_frozen", "satclip_bioclip__target_only", "satclip_bioclip__external_then_target"],
+    "spatial_split_seeds": [42, 43, 44],
+    "accepted_raw_manifest_sha256": "83318fbb5f5c3e1901a6ed09d44f48ac7bb1e6e14fbdbc99c97e31516ef2d660",
+    "accepted_extraction_pointer_sha256": "e3020eeeacd11bcf3e585cfa369b04af6a5d993cb5882a5112b34f8816cde721",
+    "archive_bytes": 28145674704,
+    "archive_sha256": "b0e8c39f3c02698e3d21d0c0321bf15ff1ed0767a949d9f163a656c4f74bacd7",
+    "archive_etag": "\"88975b16ceabc519e13d3403565397ca-5369\"",
+    "archive_last_modified": "Thu, 20 Aug 2026 04:16:01 GMT",
+    "core19_label_sha256": "9c532a8c693d1cf091fc3eecc1252313e9bdd5f94f374ee1b538498f7fecd8a8",
+    "eligible_rows": 78856,
+    "local_read_only_replay": "PASS: 210 range shards and all 26 accepted raw files rehashed on 2026-10-22"
+  },
+  "public_source_cooperative": {
+    "url": "https://source.coop/planet/agroforestry-tree-species-identification-india",
+    "publication_manifest_object": "manifest/publication_manifest_23156.csv",
+    "publication_manifest_bytes": 2620565,
+    "publication_manifest_sha256": "0b2473b5b2fe906b75cb27d31fec14a0289e855f63cefc4658693c319217e389",
+    "unique_tree_ids": 23156,
+    "unique_pixel_ids": 23156,
+    "species_names": 114,
+    "raw_gsv_images_included": false,
+    "validation_scope": "Manifest streamed and parsed; historical benchmark row alignment and all modality object hashes remain unverified"
+  },
+  "blocker": {
+    "kind": "EXACT_HISTORICAL_PUBLIC_SNAPSHOT_UNAVAILABLE_AT_DOCUMENTED_URL",
+    "current_i_naturalist_url": "https://www.inaturalist.org/observations/gbif-observations-dwca.zip",
+    "observed_public_bytes": 29278135942,
+    "observed_public_etag": "\"c131618c6172ca4590dcbdbb565a144f-5585\"",
+    "observed_public_last_modified": "Thu, 08 Oct 2026 14:19:20 GMT",
+    "decision_needed": "Provide a publicly obtainable immutable copy of the exact August 20 archive with the pinned SHA256, or explicitly revise the public reproduction acceptance contract. The verified local B026 copy alone cannot establish fresh-clone public acquisition."
+  },
+  "execution": {
+    "controller_job_id": 49018266,
+    "experiment_worker_job_ids": [],
+    "training_started": false,
+    "smoke_started": false,
+    "archive_upload_started": false
+  }
+}

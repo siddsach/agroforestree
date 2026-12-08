@@ -1,0 +1,49 @@
+Bootstrap: docker
+From: pytorch/pytorch@sha256:3387e598cb94fc248d82e712a65b10931a990cea3a2e76362ca30d135f565de4
+
+%labels
+    org.opencontainers.image.title SpeciesMapping B019 recovery runtime
+    org.opencontainers.image.source https://github.com/siddsach/SpeciesMapping
+    speciesmapping.amendment B019
+    speciesmapping.created 2026-08-05
+    speciesmapping.base.digest sha256:3387e598cb94fc248d82e712a65b10931a990cea3a2e76362ca30d135f565de4
+    speciesmapping.presto.commit 11e207a668a34336ced1d8e492a1bd5849b96c4a
+
+%files
+    slurm/containers/speciesmap_recovery_20260805.requirements.txt /opt/speciesmapping/requirements.txt
+
+%post
+    set -eu
+    python -m pip install --no-cache-dir --requirement /opt/speciesmapping/requirements.txt
+    # Presto's exact source revision pins an obsolete NumPy/HDF5/Torch stack.
+    # The repository's established container route installs it without those
+    # transitive pins, while the import-time dependencies used here are locked
+    # explicitly above. OpenMapFlow is needed only by Presto's imported module
+    # graph and is likewise installed without its broader optional stack.
+    python -m pip install --no-cache-dir --no-deps \
+        "presto @ https://github.com/nasaharvest/presto/archive/11e207a668a34336ced1d8e492a1bd5849b96c4a.tar.gz" \
+        "openmapflow==0.2.2"
+    # Presto creates this package-adjacent directory during import. Create it
+    # while the image filesystem is writable so import also works in the SIF.
+    python - <<'PY'
+from pathlib import Path
+import sysconfig
+Path(sysconfig.get_paths()["purelib"]).joinpath("data").mkdir(parents=True, exist_ok=True)
+PY
+    python -m pip freeze --all > /opt/speciesmapping/pip-freeze.txt
+
+%environment
+    export PYTHONNOUSERSITE=1
+    export TOKENIZERS_PARALLELISM=false
+
+%test
+    python - <<'PY'
+import h5py
+import numpy
+import open_clip
+import pandas
+import presto
+import sklearn
+import torch
+print("B019 import smoke PASS", torch.__version__, numpy.__version__)
+PY

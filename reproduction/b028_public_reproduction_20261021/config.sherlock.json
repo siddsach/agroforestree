@@ -1,0 +1,9 @@
+{
+ "comment": "B028 roots on Sherlock. A fresh clone copies config.example.json and edits these three paths.",
+ "input_root": "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/inputs_v1",
+ "output_root": "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021",
+ "source_coop_inventory": "/scratch/groups/dlobell/siddsach/agroforestree_experiments/SpeciesMapping/reproduction/b028_public_reproduction_20261021/source_coop_inventory_20261027.csv",
+ "container": "/oak/stanford/groups/dlobell/siddsach/speciesmapping/b028_dependencies_20261027/container/speciesmap_recovery_20260805.sif",
+ "featurize_venv": "/home/groups/dlobell/siddsach/envs/speciesmapping_b028_featurize_py312",
+ "slurm": {"partition": "serc", "gpu_partition": "serc"}
+}

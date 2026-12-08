@@ -1,0 +1,67 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llcccccc}
+\toprule
+Input & Model & AP (19) & AP (top 5) & AUROC (19) & AUROC (top 5) & Top-1 (19) & Top-1 (top 5) \\
+\midrule
+\multicolumn{8}{l}{\textit{Ground-level imagery}} \\
+Street view (GSV) & BioCLIP-2 ViT-L/14 + LoRA & \textbf{0.442\,$\pm$\,0.001} & \textbf{0.746\,$\pm$\,0.003} & \textbf{0.923\,$\pm$\,0.001} & \textbf{0.932\,$\pm$\,0.000} & \textbf{0.658\,$\pm$\,0.001} & \textbf{0.753\,$\pm$\,0.002} \\
+ & CLIP ViT-L/14 + LoRA & 0.335\,$\pm$\,0.006 & 0.697\,$\pm$\,0.005 & 0.893\,$\pm$\,0.002 & 0.920\,$\pm$\,0.001 & 0.618\,$\pm$\,0.003 & 0.746\,$\pm$\,0.003 \\
+ & ViT-B/16 (ImageNet) + LoRA & 0.280\,$\pm$\,0.001 & 0.542\,$\pm$\,0.000 & 0.861\,$\pm$\,0.000 & 0.858\,$\pm$\,0.000 & 0.525\,$\pm$\,0.002 & 0.649\,$\pm$\,0.002 \\
+ & ResNet-50 (ImageNet) & 0.287\,$\pm$\,0.010 & 0.612\,$\pm$\,0.019 & 0.863\,$\pm$\,0.008 & 0.886\,$\pm$\,0.008 & 0.557\,$\pm$\,0.007 & 0.671\,$\pm$\,0.008 \\
+\midrule
+\multicolumn{8}{l}{\textit{Overhead VHR imagery}} \\
+SkySat (0.5\,m RGB) & BioCLIP-2 ViT-L/14 + LoRA & 0.084\,$\pm$\,0.001 & 0.240\,$\pm$\,0.003 & 0.644\,$\pm$\,0.002 & 0.685\,$\pm$\,0.003 & 0.331\,$\pm$\,0.002 & 0.440\,$\pm$\,0.002 \\
+ & CLIP ViT-L/14 + LoRA & 0.085\,$\pm$\,0.001 & \textbf{0.242\,$\pm$\,0.004} & 0.650\,$\pm$\,0.002 & \textbf{0.688\,$\pm$\,0.003} & 0.328\,$\pm$\,0.002 & 0.436\,$\pm$\,0.002 \\
+ & ViT-B/16 (ImageNet) + LoRA & \textbf{0.086\,$\pm$\,0.001} & 0.241\,$\pm$\,0.002 & \textbf{0.656\,$\pm$\,0.002} & 0.685\,$\pm$\,0.003 & \textbf{0.332\,$\pm$\,0.002} & \textbf{0.441\,$\pm$\,0.003} \\
+ & ResNet-50 (ImageNet) & 0.081\,$\pm$\,0.004 & 0.227\,$\pm$\,0.008 & 0.634\,$\pm$\,0.018 & 0.672\,$\pm$\,0.016 & 0.313\,$\pm$\,0.008 & 0.416\,$\pm$\,0.010 \\
+\multicolumn{8}{l}{\quad SkySat bug-check baselines (seed 42)} \\
+ & Frozen BioCLIP-2 + logistic regression & 0.085 & -- & -- & -- & -- & -- \\
+ & Frozen ResNet-50 + logistic regression & 0.084 & -- & -- & -- & -- & -- \\
+ & XGBoost on crop statistics & 0.079 & -- & -- & -- & -- & -- \\
+\midrule
+\multicolumn{8}{l}{\textit{Satellite time series}} \\
+Sentinel-2 & TempCNN & \textbf{0.160\,$\pm$\,0.002} & \textbf{0.375\,$\pm$\,0.002} & \textbf{0.784\,$\pm$\,0.001} & \textbf{0.812\,$\pm$\,0.002} & \textbf{0.415\,$\pm$\,0.003} & \textbf{0.523\,$\pm$\,0.002} \\
+ & TempCNN on GSV-model labels\textsuperscript{\dag} & 0.127\,$\pm$\,0.003 & 0.346\,$\pm$\,0.006 & 0.689\,$\pm$\,0.011 & 0.786\,$\pm$\,0.003 & 0.389\,$\pm$\,0.003 & 0.511\,$\pm$\,0.005 \\
+ & TempCNN on zero-shot BioCLIP-2 labels\textsuperscript{\dag} & 0.100\,$\pm$\,0.002 & 0.290\,$\pm$\,0.005 & 0.655\,$\pm$\,0.005 & 0.729\,$\pm$\,0.000 & 0.207\,$\pm$\,0.003 & 0.262\,$\pm$\,0.004 \\
+ & MLP & 0.140\,$\pm$\,0.005 & 0.343\,$\pm$\,0.001 & 0.760\,$\pm$\,0.002 & 0.801\,$\pm$\,0.003 & 0.234\,$\pm$\,0.002 & 0.237\,$\pm$\,0.005 \\
+ & XGBoost & 0.123\,$\pm$\,0.004 & 0.321\,$\pm$\,0.003 & 0.695\,$\pm$\,0.010 & 0.772\,$\pm$\,0.001 & 0.305\,$\pm$\,0.013 & 0.361\,$\pm$\,0.016 \\
+Sentinel-1 & TempCNN & \textbf{0.104\,$\pm$\,0.001} & \textbf{0.262\,$\pm$\,0.003} & \textbf{0.735\,$\pm$\,0.004} & \textbf{0.740\,$\pm$\,0.003} & \textbf{0.343\,$\pm$\,0.002} & \textbf{0.439\,$\pm$\,0.006} \\
+ & MLP & 0.102\,$\pm$\,0.001 & 0.258\,$\pm$\,0.002 & 0.722\,$\pm$\,0.002 & 0.737\,$\pm$\,0.001 & 0.112\,$\pm$\,0.003 & 0.093\,$\pm$\,0.007 \\
+ & XGBoost & 0.095\,$\pm$\,0.001 & 0.244\,$\pm$\,0.003 & 0.664\,$\pm$\,0.004 & 0.713\,$\pm$\,0.003 & 0.227\,$\pm$\,0.015 & 0.258\,$\pm$\,0.020 \\
+PlanetScope & TempCNN & \textbf{0.160\,$\pm$\,0.001} & \textbf{0.376\,$\pm$\,0.004} & \textbf{0.787\,$\pm$\,0.001} & \textbf{0.815\,$\pm$\,0.001} & \textbf{0.415\,$\pm$\,0.003} & \textbf{0.523\,$\pm$\,0.003} \\
+ & MLP & 0.131\,$\pm$\,0.002 & 0.339\,$\pm$\,0.005 & 0.755\,$\pm$\,0.003 & 0.797\,$\pm$\,0.002 & 0.225\,$\pm$\,0.002 & 0.236\,$\pm$\,0.005 \\
+ & XGBoost & 0.123\,$\pm$\,0.001 & 0.327\,$\pm$\,0.009 & 0.700\,$\pm$\,0.009 & 0.775\,$\pm$\,0.008 & 0.311\,$\pm$\,0.007 & 0.370\,$\pm$\,0.011 \\
+S1 + S2 & TempCNN & \textbf{0.159\,$\pm$\,0.002} & \textbf{0.374\,$\pm$\,0.002} & \textbf{0.785\,$\pm$\,0.001} & \textbf{0.812\,$\pm$\,0.001} & \textbf{0.415\,$\pm$\,0.002} & \textbf{0.525\,$\pm$\,0.004} \\
+ & MLP & 0.143\,$\pm$\,0.005 & 0.349\,$\pm$\,0.007 & 0.764\,$\pm$\,0.002 & 0.800\,$\pm$\,0.003 & 0.234\,$\pm$\,0.006 & 0.236\,$\pm$\,0.008 \\
+ & XGBoost & 0.124\,$\pm$\,0.002 & 0.328\,$\pm$\,0.008 & 0.700\,$\pm$\,0.006 & 0.777\,$\pm$\,0.001 & 0.307\,$\pm$\,0.007 & 0.362\,$\pm$\,0.003 \\
+S1 + S2 + PS & TempCNN & \textbf{0.163\,$\pm$\,0.003} & \textbf{0.379\,$\pm$\,0.005} & \textbf{0.792\,$\pm$\,0.003} & \textbf{0.816\,$\pm$\,0.001} & \textbf{0.419\,$\pm$\,0.002} & \textbf{0.528\,$\pm$\,0.004} \\
+ & MLP & 0.142\,$\pm$\,0.004 & 0.353\,$\pm$\,0.004 & 0.758\,$\pm$\,0.004 & 0.802\,$\pm$\,0.002 & 0.252\,$\pm$\,0.005 & 0.262\,$\pm$\,0.008 \\
+ & XGBoost & 0.130\,$\pm$\,0.002 & 0.341\,$\pm$\,0.011 & 0.699\,$\pm$\,0.005 & 0.785\,$\pm$\,0.007 & 0.324\,$\pm$\,0.004 & 0.387\,$\pm$\,0.006 \\
+\midrule
+\multicolumn{8}{l}{\textit{Geospatial embeddings}} \\
+AlphaEarth & MLP & \textbf{0.151\,$\pm$\,0.005} & \textbf{0.369\,$\pm$\,0.005} & \textbf{0.795\,$\pm$\,0.003} & \textbf{0.816\,$\pm$\,0.003} & 0.213\,$\pm$\,0.001 & 0.203\,$\pm$\,0.001 \\
+ & XGBoost & 0.136\,$\pm$\,0.005 & 0.354\,$\pm$\,0.008 & 0.732\,$\pm$\,0.005 & 0.798\,$\pm$\,0.005 & \textbf{0.332\,$\pm$\,0.011} & \textbf{0.391\,$\pm$\,0.013} \\
+Presto & MLP & \textbf{0.136\,$\pm$\,0.003} & \textbf{0.357\,$\pm$\,0.006} & \textbf{0.781\,$\pm$\,0.002} & \textbf{0.810\,$\pm$\,0.002} & 0.197\,$\pm$\,0.005 & 0.188\,$\pm$\,0.004 \\
+ & XGBoost & 0.125\,$\pm$\,0.003 & 0.329\,$\pm$\,0.005 & 0.723\,$\pm$\,0.005 & 0.785\,$\pm$\,0.005 & \textbf{0.309\,$\pm$\,0.003} & \textbf{0.357\,$\pm$\,0.006} \\
+Tessera & MLP & \textbf{0.148\,$\pm$\,0.002} & \textbf{0.346\,$\pm$\,0.004} & \textbf{0.774\,$\pm$\,0.002} & \textbf{0.795\,$\pm$\,0.003} & 0.183\,$\pm$\,0.005 & 0.166\,$\pm$\,0.009 \\
+ & XGBoost & 0.123\,$\pm$\,0.002 & 0.312\,$\pm$\,0.007 & 0.719\,$\pm$\,0.002 & 0.766\,$\pm$\,0.007 & \textbf{0.299\,$\pm$\,0.001} & \textbf{0.351\,$\pm$\,0.002} \\
+\midrule
+\multicolumn{8}{l}{\textit{Location}} \\
+Location & SINR & \textbf{0.123\,$\pm$\,0.002} & 0.303\,$\pm$\,0.005 & \textbf{0.759\,$\pm$\,0.003} & \textbf{0.779\,$\pm$\,0.005} & \textbf{0.355\,$\pm$\,0.005} & \textbf{0.457\,$\pm$\,0.005} \\
+ & Coordinate network & 0.117\,$\pm$\,0.002 & \textbf{0.307\,$\pm$\,0.007} & 0.751\,$\pm$\,0.003 & 0.777\,$\pm$\,0.005 & 0.343\,$\pm$\,0.002 & 0.446\,$\pm$\,0.005 \\
+\midrule
+\multicolumn{8}{l}{\textit{Fusion with location}} \\
+Sentinel-2 + location & S2 TempCNN + SINR (late fusion) & 0.165\,$\pm$\,0.002 & 0.383\,$\pm$\,0.000 & 0.793\,$\pm$\,0.001 & 0.819\,$\pm$\,0.002 & 0.422\,$\pm$\,0.004 & 0.535\,$\pm$\,0.003 \\
+S1 + S2 + PS + location & TempCNN per sensor + SINR (late fusion) & 0.176\,$\pm$\,0.002 & 0.399\,$\pm$\,0.003 & 0.804\,$\pm$\,0.001 & 0.828\,$\pm$\,0.001 & 0.435\,$\pm$\,0.003 & 0.554\,$\pm$\,0.003 \\
+All inputs + location\textsuperscript{\ddag} & One model per input + SINR (late fusion) & 0.456\,$\pm$\,0.001 & 0.754\,$\pm$\,0.003 & 0.930\,$\pm$\,0.000 & 0.939\,$\pm$\,0.001 & 0.663\,$\pm$\,0.001 & 0.776\,$\pm$\,0.001 \\
+\midrule
+\multicolumn{8}{l}{\textit{Reference}} \\
+Reference & Chance & 0.048 & 0.137 & 0.500 & 0.500 & 0.285 & 0.380 \\
+\bottomrule
+\end{tabular}
+\caption{Species classification across inputs and models (10\,km blocked cross-validation, out-of-fold predictions on all 17{,}671 pixels). Values are the mean $\pm$ SD over $n=3$ model seeds (42/43/44) of the per-seed score; $\pm$ is training (seed) variation, not sampling uncertainty (location-group bootstrap intervals in Appendix). AP = average precision (area under the precision--recall curve), averaged over species (19 or the 5 most common). Top-1 accuracy: a pixel is correct if the highest-scoring species is its labelled species; chance always predicts \textit{Azadirachta indica}. MLP top-1 accuracy is low because its per-species scores come from independent models and are not comparable across species. \textsuperscript{\dag}Sentinel-2 TempCNN trained on labels predicted from street view (cross-fitted BioCLIP-2 LoRA model, or zero-shot BioCLIP-2) instead of human labels; tested on human labels. \textsuperscript{\ddag}Late fusion of S2, S1 and PlanetScope TempCNN, AlphaEarth, Presto and TESSERA XGBoost, GSV and SkySat BioCLIP-2 LoRA, and SINR. SkySat bug-check baselines: seed 42 only. Bold: best model per input and metric.}
+\label{tab:main}
+\end{table*}

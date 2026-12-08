@@ -1,0 +1,233 @@
+{
+ "pool_pixels": 17671,
+ "with_crop": 17671,
+ "modes": {
+  "RGB": 17671
+ },
+ "width_px": {
+  "min": 2.0,
+  "p10": 5.0,
+  "median": 13.0,
+  "p90": 29.0,
+  "max": 85.0
+ },
+ "height_px": {
+  "min": 2.0,
+  "p10": 6.0,
+  "median": 14.0,
+  "p90": 32.0,
+  "max": 88.0
+ },
+ "share_le_16px_side": 0.5400939392224549,
+ "mean_RGB_as_loaded": [
+  90.70999908447266,
+  81.63999938964844,
+  73.08000183105469
+ ],
+ "share_crops_mean_B_gt_R": 0.06581404561145379,
+ "loader": "PIL Image.open(...).convert('RGB') (RGB order; no OpenCV/BGR path); BioCLIP/CLIP mean/std (0.48145466, 0.4578275, 0.40821073)/(0.26862954, 0.26130258, 0.27577711); eval Resize(224, bicubic)+CenterCrop(224) = upsampling x14.0 at the median side",
+ "tree_metadata_missing": 0,
+ "has_skysat_flag_not_1": 0,
+ "label_mismatch_crop_tree_vs_pool": 2164,
+ "label_mismatch_examples": [
+  [
+   "Ajmer_12_50_east",
+   "Ailanthus excelsa",
+   "Azadirachta indica"
+  ],
+  [
+   "Ajmer_21_171_northeast",
+   "Cordia myxa",
+   "Vachellia leucophloea"
+  ],
+  [
+   "Ajmer_6_211_center",
+   "Prosopis cineraria",
+   "Vachellia leucophloea"
+  ],
+  [
+   "Alwar_12_412_north",
+   "Vachellia nilotica",
+   "Azadirachta indica"
+  ],
+  [
+   "Alwar_18_257_center",
+   "Vachellia nilotica",
+   "Ficus religiosa"
+  ],
+  [
+   "Alwar_32_2_northwest",
+   "Vachellia nilotica",
+   "Azadirachta indica"
+  ],
+  [
+   "Alwar_38_86_northwest",
+   "Ficus religiosa",
+   "Ficus benghalensis"
+  ],
+  [
+   "Alwar_4_335_north",
+   "Pongamia pinnata",
+   "Azadirachta indica"
+  ],
+  [
+   "Alwar_5_835_southwest",
+   "Azadirachta indica",
+   "Dalbergia sissoo"
+  ],
+  [
+   "Alwar_66_34_south",
+   "Dalbergia sissoo",
+   "Prosopis cineraria"
+  ]
+ ],
+ "public_vs_oak_jpg_every_20th": {
+  "identical": 749,
+  "different": 135,
+  "absent_on_oak": 0
+ },
+ "oak_npy": {
+  "files": 14999,
+  "jpg_files": 28853,
+  "bands": [
+   3
+  ],
+  "dtypes": [
+   "uint8"
+  ],
+  "side_px": {
+   "min": 2,
+   "max": 34,
+   "median": 10.0
+  },
+  "example": {
+   "file": "Ajmer_0_62_northeast_0.npy",
+   "shape": [
+    9,
+    11,
+    3
+   ],
+   "jpg_size_same_name": [
+    21,
+    17
+   ]
+  }
+ },
+ "lora_seed42": [
+  {
+   "fold": 0,
+   "best_epoch": 9,
+   "selection_ap": 0.09262591000965105,
+   "ival_curve": [
+    0.0721,
+    0.0806,
+    0.0844,
+    0.0884,
+    0.0896,
+    0.0919,
+    0.0909,
+    0.0923,
+    0.0926,
+    0.0925
+   ],
+   "test_p_min": 0.00012898806016892195,
+   "test_p_max": 0.6477842926979065,
+   "share_p_gt_0_99": 0.0,
+   "share_p_lt_1e_3": 0.03656337104443352,
+   "median_within_species_std": 0.012631960213184357,
+   "unique_rows": 3113
+  },
+  {
+   "fold": 1,
+   "best_epoch": 10,
+   "selection_ap": 0.10708640157521786,
+   "ival_curve": [
+    0.079,
+    0.0903,
+    0.0921,
+    0.0985,
+    0.1018,
+    0.1041,
+    0.1066,
+    0.1059,
+    0.1068,
+    0.1071
+   ],
+   "test_p_min": 7.910613203421235e-05,
+   "test_p_max": 0.7578182220458984,
+   "share_p_gt_0_99": 0.0,
+   "share_p_lt_1e_3": 0.028843549697571545,
+   "median_within_species_std": 0.012070109136402607,
+   "unique_rows": 3105
+  },
+  {
+   "fold": 2,
+   "best_epoch": 7,
+   "selection_ap": 0.09154147048395586,
+   "ival_curve": [
+    0.0713,
+    0.0811,
+    0.0826,
+    0.0878,
+    0.088,
+    0.0901,
+    0.0915,
+    0.0907,
+    0.0906,
+    0.0909
+   ],
+   "test_p_min": 5.6122473324649036e-05,
+   "test_p_max": 0.7756612300872803,
+   "share_p_gt_0_99": 0.0,
+   "share_p_lt_1e_3": 0.03420532115822192,
+   "median_within_species_std": 0.015289396978914738,
+   "unique_rows": 3237
+  },
+  {
+   "fold": 3,
+   "best_epoch": 10,
+   "selection_ap": 0.08098268256449136,
+   "ival_curve": [
+    0.0637,
+    0.0695,
+    0.0669,
+    0.0741,
+    0.0761,
+    0.079,
+    0.0808,
+    0.0787,
+    0.0808,
+    0.081
+   ],
+   "test_p_min": 4.425839870236814e-05,
+   "test_p_max": 0.8263322114944458,
+   "share_p_gt_0_99": 0.0,
+   "share_p_lt_1e_3": 0.04611725778099473,
+   "median_within_species_std": 0.012905009090900421,
+   "unique_rows": 3104
+  },
+  {
+   "fold": 4,
+   "best_epoch": 7,
+   "selection_ap": 0.11178318113428395,
+   "ival_curve": [
+    0.0771,
+    0.0913,
+    0.0908,
+    0.0898,
+    0.093,
+    0.1049,
+    0.1118,
+    0.1088,
+    0.1066,
+    0.1065
+   ],
+   "test_p_min": 0.00016253837384283543,
+   "test_p_max": 0.7299072742462158,
+   "share_p_gt_0_99": 0.0,
+   "share_p_lt_1e_3": 0.0063931013975617006,
+   "median_within_species_std": 0.012089351192116737,
+   "unique_rows": 3142
+  }
+ ]
+}

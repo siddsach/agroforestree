@@ -1,0 +1,4 @@
+gated	gated
+gated_sinrext	gated --loc-features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/location_emb/sinr_ext_emb.npz
+locnet_sinrext	loc --loc-features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/location_emb/sinr_ext_emb.npz
+tempcnn_sinrext_loc	tempcnn --loc --loc-features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/location_emb/sinr_ext_emb.npz

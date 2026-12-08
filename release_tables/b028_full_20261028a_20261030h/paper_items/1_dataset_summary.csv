@@ -1,0 +1,18 @@
+item,value
+pool pixels (10 m S2 pixels with a labelled tree),17671
+Karnataka pixels,6012
+Rajasthan pixels,11659
+pixels labelled with a core-19 species,16123
+pixels with a non-core-19 label (all-negative),1548
+location groups (atomic in CV),10299
+10 km blocks,202
+pixels with 1 / 2 / 3 labelled trees,16915/740/16
+pixels with a GSV image,17666
+pixels with a SkySat crop,17671
+pixels with >= 1 S2 / S1 / PlanetScope observation,17671 / 17671 / 17671
+pixels with AlphaEarth / Presto / Tessera embeddings,17671 / 17671 / 17671
+outer fold 0: test pixels / inner-train / inner-val,3531 / 11322 / 2818
+outer fold 1: test pixels / inner-train / inner-val,3498 / 11322 / 2851
+outer fold 2: test pixels / inner-train / inner-val,3539 / 11277 / 2855
+outer fold 3: test pixels / inner-train / inner-val,3563 / 11287 / 2821
+outer fold 4: test pixels / inner-train / inner-val,3540 / 11286 / 2845

@@ -1,0 +1,19 @@
+{
+  "container": {
+    "python": "3.10.13",
+    "relative_path": "container/speciesmap_recovery_20260805.sif",
+    "sha256": "2db8d6797871bdc216bcf3a1ecb600b32b07e4cabaa5aea7b4dfb3e6dc39753a",
+    "size": 4151226368
+  },
+  "core19_label_sha256": "9c532a8c693d1cf091fc3eecc1252313e9bdd5f94f374ee1b538498f7fecd8a8",
+  "packages": {
+    "matplotlib": "3.9.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "pillow": "10.4.0",
+    "scikit_learn": "1.5.1",
+    "torch": "2.1.2"
+  },
+  "schema_version": 1,
+  "shared_data_manifest_sha256": "e553a6900ab3ec7c14567150c9b6f9895c8fefe6d1b3682db71a94025e2f9232"
+}

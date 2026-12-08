@@ -1,0 +1,3 @@
+train_seconds 10142
+SELECT_ONLY: reusing /scratch/groups/dlobell/siddsach/planetscope_student_aaditya1/scratch_out/may-release-repro-20261118/runs/pdetr_r50/seed0/train
+total_seconds 328

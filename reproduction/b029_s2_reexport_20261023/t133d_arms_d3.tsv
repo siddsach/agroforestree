@@ -1,0 +1,8 @@
+s2w_centre__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_centre.npz	-
+s2w_centre_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_centre.npz	-
+s2w_mean__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_mean.npz	-
+s2w_mean_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_mean.npz	-
+s2w_maxndvi__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_maxndvi.npz	-
+s2w_maxndvi_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_maxndvi.npz	-
+s2w_all9__xgb	xgb	img	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_all9.npz	-
+s2w_all9_loc__xgb	xgb	img_loc	/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features/s2w_all9.npz	-

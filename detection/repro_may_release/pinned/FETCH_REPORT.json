@@ -1,0 +1,11 @@
+{
+ "files": 13546,
+ "bytes": 6635247866,
+ "md5_verified": 13545,
+ "multipart_etag_size_only": 1,
+ "skipped_prefixes": [
+  "cogs/",
+  "stac/items/"
+ ],
+ "sha256sums_sha256": "d71e0bfd80ccce5e385ca9c0728a9d014bac865f7d7cd8ed70d3a71c59d5001a"
+}

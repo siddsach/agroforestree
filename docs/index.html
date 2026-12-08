@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</title>
+  <meta name="description" content="Benchmarks for tree-species identification and individual-tree detection in Indian agroforestry.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600&family=Google+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <h1 class="title is-1 publication-title">Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification</h1>
+      <!-- TODO: author links and affiliations (not in the preprint) -->
+      <div class="is-size-5 publication-authors">
+        <span class="author-block">Siddharth Sachdeva</span>
+        <span class="author-block">Sidharth Tadeparti</span>
+        <span class="author-block">Hugo Ingelsson</span>
+        <span class="author-block">Isabel Lopez</span>
+        <span class="author-block">Aaditya Nalawade</span>
+        <span class="author-block">Aadesh Salecha</span>
+        <span class="author-block">Chandrashekhar Biradar</span>
+        <span class="author-block">David B. Lobell</span>
+      </div>
+      <div class="publication-venue">Preprint &middot; under review at DMLR</div>
+
+      <div class="publication-links">
+        <span class="link-block"><a href="static/agroforestree_preprint.pdf" class="button is-dark is-rounded"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a></span>
+        <!-- TODO: re-enable when on arXiv
+        <span class="link-block"><a href="#" class="button is-dark is-rounded"><span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv</span></a></span>
+        -->
+        <span class="link-block"><a href="https://github.com/siddsach/agroforestree" class="button is-dark is-rounded"><span class="icon"><i class="fab fa-github"></i></span><span>Code</span></a></span>
+        <span class="link-block"><a href="#data" class="button is-dark is-rounded"><span class="icon"><i class="fas fa-database"></i></span><span>Data</span></a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video id="teaser" autoplay muted loop playsinline controls poster="static/videos/pipeline_poster.jpg" width="100%">
+        <source src="static/videos/pipeline.mp4" type="video/mp4">
+        <img src="static/videos/pipeline.gif" alt="NUTMGS pipeline animation">
+      </video>
+      <h2 class="subtitle has-text-centered teaser-caption">
+        <b>NUTMGS</b> links each tree across modalities: crowns are detected from aerial imagery, trees near roads are
+        kept, nearby 360&deg; panoramas are linked to each tree by its line of sight (occluded trees are dropped), each
+        tree's street-level crop is labelled with its species, and the tree is linked to its Sentinel-2 pixel.
+      </h2>
+      <p class="has-text-centered demo-note">Illustrated on a Stanford capture: an Insta360 X4 walk instead of Google
+        Street View, NAIP instead of SkySat, and BioCLIP-2 predictions instead of expert species labels.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as India, which have the greatest potential for agroforestry expansion. We develop a framework to scale groundtruth data to build tree species maps using a cross-view geo-localization pipeline called NUTMGS. This pipeline identifies trees in high-resolution satellite imagery and links detected georeferenced tree bounding boxes to street-view images using GPS metadata and ray tracing, linking each individual tree across five co-registered sensor modalities. Applying NUTMGS yields Agroforestree, a training and evaluation dataset spanning three tasks &mdash; individual tree detection from satellite, species identification from street-view imagery, and species identification from remote sensing &mdash; which together provide a framework for scaling data to map individual tree species using globally available data. To our knowledge, Agroforestree is the first expert-labeled individual-tree dataset to align each tree across five co-registered sensor modalities. It contains 353,644 expert-labeled tree crowns across 20 Indian states and 23,156 expert species-labeled trees in Rajasthan and Karnataka. We report species identification for each modality and find that tree species classification using street-view imagery achieves high accuracy across species, and that multi-spectral medium-resolution remote sensing pixel timeseries yield more accurate species classification than high-resolution satellite imagery. We evaluated various foundation models on our three tasks including BioCLIP, DINOv3, and AlphaEarth and find that only BioCLIP-2 substantially improves accuracy over supervised baselines.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="data">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Datasets</h2>
+    <div class="columns">
+      <div class="column">
+        <h3 class="title is-5">Species Identification Dataset</h3>
+        <div class="content">
+          <p>23,156 trees in Karnataka and Rajasthan, each with a species label, a Street View panorama id, a SkySat
+            RGB crop and Sentinel-1, Sentinel-2 and PlanetScope time series. The benchmark uses 17,671 labelled pixels
+            covering 19 species.</p>
+          <p>
+            <a href="https://source.coop/planet/agroforestry-tree-species-identification-india">Source Cooperative</a> &middot;
+            <a href="https://data.source.coop/planet/agroforestry-tree-species-identification-india/croissant.json">Croissant</a>
+            <!-- TODO: add " &middot; <a href=DOI>Sentinel-1/2 re-export (Zenodo)</a>" once minted -->
+          </p>
+        </div>
+      </div>
+      <div class="column">
+        <h3 class="title is-5">Individual Tree Detection Dataset</h3>
+        <div class="content">
+          <p>13,492 aerial image chips with 353,644 annotated tree crowns in COCO format, with STAC metadata, across
+            20 Indian states.</p>
+          <p>
+            <a href="https://source.coop/planet/agroforestry-individual-tree-detection-india">Source Cooperative</a> &middot;
+            <a href="https://data.source.coop/planet/agroforestry-individual-tree-detection-india/croissant.json">Croissant</a>
+          </p>
+        </div>
+      </div>
+    </div>
+    <p class="has-text-centered is-size-6">Datasheets, Croissant metadata with responsible-AI fields and the
+      maintenance plan are in <a href="https://github.com/siddsach/agroforestree/tree/main/release_docs">release_docs</a>.
+      Data are released under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Results</h2>
+
+    <h3 class="title is-5">Species identification</h3>
+    <div class="table-container">
+      <table class="table is-fullwidth is-narrow results">
+        <thead><tr><th>Input</th><th>Model</th><th class="n">AP</th><th class="n">AP top-5</th><th class="n">AUROC</th><th class="n">Top-1</th></tr></thead>
+        <tbody>
+          <tr><td>All inputs + location</td><td>Late fusion</td><td class="n"><b>0.456</b></td><td class="n"><b>0.754</b></td><td class="n"><b>0.930</b></td><td class="n"><b>0.663</b></td></tr>
+          <tr><td>Street view</td><td>BioCLIP-2 + LoRA</td><td class="n">0.442</td><td class="n">0.746</td><td class="n">0.923</td><td class="n">0.658</td></tr>
+          <tr><td>S1 + S2 + PlanetScope + location</td><td>TempCNN + SINR</td><td class="n">0.176</td><td class="n">0.399</td><td class="n">0.804</td><td class="n">0.435</td></tr>
+          <tr><td>Sentinel-2</td><td>TempCNN</td><td class="n">0.160</td><td class="n">0.375</td><td class="n">0.784</td><td class="n">0.415</td></tr>
+          <tr><td>PlanetScope</td><td>TempCNN</td><td class="n">0.160</td><td class="n">0.376</td><td class="n">0.787</td><td class="n">0.415</td></tr>
+          <tr><td>AlphaEarth</td><td>MLP</td><td class="n">0.151</td><td class="n">0.369</td><td class="n">0.795</td><td class="n">0.213</td></tr>
+          <tr><td>Location</td><td>SINR</td><td class="n">0.123</td><td class="n">0.303</td><td class="n">0.759</td><td class="n">0.355</td></tr>
+          <tr><td>Sentinel-1</td><td>TempCNN</td><td class="n">0.104</td><td class="n">0.262</td><td class="n">0.735</td><td class="n">0.343</td></tr>
+          <tr><td>SkySat RGB</td><td>ViT-B/16 + LoRA</td><td class="n">0.086</td><td class="n">0.241</td><td class="n">0.656</td><td class="n">0.332</td></tr>
+          <tr class="muted"><td>Chance</td><td></td><td class="n">0.048</td><td class="n">0.137</td><td class="n">0.500</td><td class="n">0.285</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">Best model per input, macro over 19 species; 10 km blocked spatial cross-validation, mean of three
+      seeds (SD &le; 0.005). Full results: <a href="https://github.com/siddsach/agroforestree/blob/main/figures/out/table1_main.csv">table1_main.csv</a>.</p>
+
+    <h3 class="title is-5">Individual tree detection</h3>
+    <div class="table-container">
+      <table class="table is-fullwidth is-narrow results">
+        <thead><tr><th>Model</th><th class="n">AP50</th><th class="n">Precision</th><th class="n">Recall</th><th class="n">Count R&sup2;</th><th class="n">Crown RMSE (m)</th></tr></thead>
+        <tbody>
+          <tr><td>Grounding DINO</td><td class="n"><b>67.8</b></td><td class="n"><b>0.600</b></td><td class="n"><b>0.697</b></td><td class="n">0.775</td><td class="n"><b>2.15</b></td></tr>
+          <tr><td>Mask R-CNN</td><td class="n">63.9</td><td class="n">0.563</td><td class="n">0.691</td><td class="n"><b>0.800</b></td><td class="n">2.39</td></tr>
+          <tr><td>Faster R-CNN</td><td class="n">62.6</td><td class="n">0.554</td><td class="n">0.679</td><td class="n">0.794</td><td class="n">2.41</td></tr>
+          <tr><td>Plain-DETR</td><td class="n">60.4</td><td class="n">0.598</td><td class="n">0.630</td><td class="n">0.796</td><td class="n">2.21</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="caption">Held-out test split, averaged over the 17 states with at least 10 test images (2,693 images,
+      68,325 trees); mean of three seeds. Checkpoints selected on validation; precision, recall and count R&sup2; at
+      score threshold 0.3.</p>
+
+    <div class="columns figs">
+      <div class="column">
+        <img src="static/images/figure3_fewshot.png" alt="Per-species AP against the number of training examples">
+        <p class="caption">Few-shot learning curves by input.</p>
+      </div>
+      <div class="column">
+        <img src="static/images/figure4_supersampling.png" alt="Annotations needed per 100 rare-species trees">
+        <p class="caption">Annotations needed to collect 100 trees of a rare species.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Code</h2>
+    <div class="content">
+      <p>The <a href="https://github.com/siddsach/agroforestree">repository</a> regenerates every table and figure from the
+        public data: the species benchmark (<a href="https://github.com/siddsach/agroforestree/tree/main/reproduction/b028_public_reproduction_20261021">reproduction/</a>),
+        the detection benchmark (<a href="https://github.com/siddsach/agroforestree/blob/main/detection/reproduce.sh">detection/reproduce.sh</a>)
+        and the NUTMGS cross-view geolocalization that links overhead trees to street-level views (83.6% of matches
+        correct on a 7,380-pair human-validated subset)
+        (<a href="https://github.com/siddsach/agroforestree/tree/main/crossview">crossview/</a>, with a
+        <a href="https://github.com/siddsach/agroforestree/blob/main/examples/crossview_demo.py">runnable example</a>).
+        Code is released under <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <!-- TODO: update to the arXiv / DMLR entry when available -->
+    <pre><code>@misc{sachdeva2026agroforestree,
+  title  = {Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification},
+  author = {Sachdeva, Siddharth and Tadeparti, Sidharth and Ingelsson, Hugo and Lopez, Isabel and
+            Nalawade, Aaditya and Salecha, Aadesh and Biradar, Chandrashekhar and Lobell, David B.},
+  year   = {2026},
+  note   = {Preprint}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="https://github.com/siddsach/agroforestree"><i class="fab fa-github"></i></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

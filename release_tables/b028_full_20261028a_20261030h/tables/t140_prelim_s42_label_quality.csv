@@ -1,0 +1,3 @@
+row,seed,macro_ap_all19,macro_ap_top5,top1_accuracy_core19,n_label_rows
+label quality: GSV zero-shot (BioCLIP-2),42,0.12925099609149232,0.28799300007011214,0.2465516662824745,70664
+label quality: GSV LoRA cross-fitted,42,0.3691491786137381,0.6891662546044187,0.6188394469892374,70684

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "external_occurrence_source": "curated_package",
+  "curated_package_local_zip": "",
+  "roots": {
+    "repository": "${SPECIESMAPPING_REPO_ROOT}",
+    "frozen_archive_attempt": "${SPECIESMAPPING_FROZEN_ARCHIVE_ATTEMPT}",
+    "data": "${SPECIESMAPPING_LOCATION_DATA_ROOT}",
+    "outputs": "${SPECIESMAPPING_LOCATION_OUTPUT_ROOT}",
+    "visual": "${SPECIESMAPPING_VISUAL_ROOT}",
+    "target": "${SPECIESMAPPING_TARGET_ROOT}",
+    "dependencies": "${SPECIESMAPPING_DEPENDENCY_ROOT}"
+  },
+  "runtime": {
+    "python": "python3",
+    "apptainer": "apptainer",
+    "container_relative_path": "container/speciesmap_recovery_20260805.sif"
+  }
+}

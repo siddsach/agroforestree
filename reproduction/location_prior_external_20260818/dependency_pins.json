@@ -1,0 +1,23 @@
+{
+  "bioclip": {
+    "core20_text_bank_path": "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/location_prior_external_20260818/dependencies/bioclip2_core20_text_bank_2957b322.npz",
+    "core20_text_bank_sha256": "1465e125a0508ddf35b5a1dbb0f849e3275fc40de5a59b9f538a40d2de537800",
+    "core20_text_bank_size": 65752,
+    "model_config_sha256": "1bf947e96e943fe50efd5c3e26c37f843a2fa3c358967719a68c8a6d17ce68c8",
+    "model_id": "imageomics/bioclip-2",
+    "model_revision": "2957b322090f9cb17ae72c71981c7218a28d81e0",
+    "model_weights_sha256": "b7b2bf6fbc95799e42630e394cf95803892ab447c1a8ab629dbc82fbeaf7dfef"
+  },
+  "core19_label_sha256": "9c532a8c693d1cf091fc3eecc1252313e9bdd5f94f374ee1b538498f7fecd8a8",
+  "satclip": {
+    "checkpoint_huggingface_revision": "829a79064fade0233c68bf01b7a3155be1b8778b",
+    "checkpoint_model_id": "microsoft/SatCLIP-ViT16-L10",
+    "checkpoint_path": "/scratch/groups/dlobell/siddsach/agroforestree_experiments/hf_cache/hub/models--microsoft--SatCLIP-ViT16-L10/snapshots/829a79064fade0233c68bf01b7a3155be1b8778b/satclip-vit16-l10.ckpt",
+    "checkpoint_sha256": "c7596a5f7aacf72a7c49587a2a5a80f23cf61000a36b46e471c1422b273ca9c0",
+    "checkpoint_size": 102550795,
+    "local_repo": "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/location_prior_external_20260818/dependencies/satclip_copy_1ead1067e9a00d44b132403b6bb2ce061e48d48e",
+    "source_commit": "1ead1067e9a00d44b132403b6bb2ce061e48d48e",
+    "source_url": "https://github.com/microsoft/satclip.git"
+  },
+  "schema_version": 1
+}

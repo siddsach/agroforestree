@@ -1,0 +1,7 @@
+{
+ "runs": 3,
+ "numbers_checked": 96,
+ "mismatches": 0,
+ "tolerance": 1e-06,
+ "examples": []
+}

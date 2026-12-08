@@ -1,0 +1,14 @@
+tempcnn_nocw_dt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_nocw_dt_loc	tempcnn --loc --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+gated_nocw_dt	gated --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_nocw_dt_esi	tempcnn --no-class-weight --es-inner --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_nocw_dt_esi_loc	tempcnn --loc --no-class-weight --es-inner --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+gated_nocw_dt_esi	gated --no-class-weight --es-inner --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_dt	tempcnn --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_dt_loc	tempcnn --loc --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+gated_sinrext_nocw_dt	gated --no-class-weight --loc-features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/location_emb/sinr_ext_emb.npz --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/features_dt/f4_semimonth.npz
+tempcnn_nocw_s2wall9dt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_all9.npz
+tempcnn_nocw_s2wall9dt_loc	tempcnn --loc --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_all9.npz
+tempcnn_nocw_s2wmeandt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_mean.npz
+tempcnn_nocw_s2wmeandt_loc	tempcnn --loc --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_mean.npz
+tempcnn_nocw_s2wcentredt	tempcnn --no-class-weight --features /scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133d/s2_3x3_features_dt/s2w_centre.npz

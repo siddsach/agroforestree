@@ -1,0 +1,10 @@
+{
+ "comment": "Full-mode time limits = measured max wall time in full_20261028a (2026-10-28, all stages COMPLETED) + ~50%, rounded up: cpu_task 22:38, gpu_task 29:12 (LoRA, slowest GPU node), eval 17:18 (t136), combos 24:41, independent 5:19; input stages <= 1:37 keep their defaults. First full attempt used projection-based limits (cpu 1:30, gpu 2:00, eval 1:00, combos 2:00, independent 0:30).",
+ "full": {
+  "cpu_task": "00:35:00",
+  "gpu_task": "00:45:00",
+  "eval": "00:30:00",
+  "combos": "00:40:00",
+  "independent": "00:10:00"
+ }
+}

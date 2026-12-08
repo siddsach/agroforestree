@@ -1,0 +1,23 @@
+{
+ "attempt": "/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/attempts/full_20261028a",
+ "view": "final",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "commits": {
+  "main_pipeline": "caad2f7454d48cbdc99c4e204ee05f379944d2a3",
+  "midfusion": [
+   "17e1a717cef26cae6a3cd0b12f24f7039da82e62",
+   "3bd07fa38175c999d787826b5ea7f9e03e207992",
+   "91a359d28d0fbc8793115f35c62d2487dec3f460"
+  ],
+  "t137": "6efcc0da94e6a3e746ba7d3d0f1ba6e145494cfe",
+  "t140_and_finalize": "c5c3c0332c10f58a6b8ca45cabd85e35a75a3041",
+  "skysat_check": "2fa5b9fc75b1f404d14d3678582f6f17842bf179"
+ },
+ "coverage_complete": true,
+ "independent_replay_pass": true,
+ "independent_replay_worst": 1.1102230246251565e-16
+}

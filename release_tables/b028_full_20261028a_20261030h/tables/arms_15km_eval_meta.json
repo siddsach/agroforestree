@@ -1,0 +1,19 @@
+{
+ "block_km": 15.0,
+ "arms": [
+  "lnet",
+  "lsinr",
+  "s2_tcnn",
+  "s2_tcnn_loc",
+  "s2_xgb"
+ ],
+ "n_boot": 1000,
+ "n_pixels": 17671,
+ "fold_sizes": [
+  3549,
+  3525,
+  3539,
+  3516,
+  3542
+ ]
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Run the pinned B028 featurization Python (module python/3.12 + venv; B028_FEATURIZE_VENV overrides the location).
+ml python/3.12 >/dev/null 2>&1 || true
+export PYTHONNOUSERSITE=1
+exec "${B028_FEATURIZE_VENV:-/home/groups/dlobell/siddsach/envs/speciesmapping_b028_featurize_py312}/bin/python" "$@"

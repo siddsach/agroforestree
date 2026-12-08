@@ -1,0 +1,288 @@
+{
+ "pass_": true,
+ "tolerance": 1e-09,
+ "worst_abs_diff": 1.1102230246251565e-16,
+ "rows_checked": 35,
+ "rows": {
+  "main_table:s2_tcnn": {
+   "independent": {
+    "all": 0.1695461506104268,
+    "Karnataka": 0.1157251164753836,
+    "Rajasthan": 0.1505530581788222
+   },
+   "max_abs_diff": 0.0
+  },
+  "main_table:s1_tcnn": {
+   "independent": {
+    "all": 0.10722204815941234,
+    "Karnataka": 0.07887951895835985,
+    "Rajasthan": 0.0953061439984678
+   },
+   "max_abs_diff": 4.163336342344337e-17
+  },
+  "main_table:ps_tcnn": {
+   "independent": {
+    "all": 0.16884395401275246,
+    "Karnataka": 0.1105067945565364,
+    "Rajasthan": 0.15791818190130247
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "main_table:ae_xgb": {
+   "independent": {
+    "all": 0.1416899908760599,
+    "Karnataka": 0.10862236637863235,
+    "Rajasthan": 0.12189540212396578
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "main_table:presto_xgb": {
+   "independent": {
+    "all": 0.1306095955494063,
+    "Karnataka": 0.08967729963233062,
+    "Rajasthan": 0.12559356963234541
+   },
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "main_table:tessera_xgb": {
+   "independent": {
+    "all": 0.12990323122129857,
+    "Karnataka": 0.10022836899566043,
+    "Rajasthan": 0.10929524038238204
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "main_table:gsv_lora": {
+   "independent": {
+    "all": 0.4531727746483334,
+    "Karnataka": 0.3165321042974163,
+    "Rajasthan": 0.4864773585312248
+   },
+   "max_abs_diff": 0.0
+  },
+  "main_table:skysat_lora": {
+   "independent": {
+    "all": 0.08587670390132096,
+    "Karnataka": 0.05856365261318054,
+    "Rajasthan": 0.09459424025360459
+   },
+   "max_abs_diff": 9.71445146547012e-17
+  },
+  "main_table:lsinr": {
+   "independent": {
+    "all": 0.1253847125621195,
+    "Karnataka": 0.10288310690136002,
+    "Rajasthan": 0.10072101557734636
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "main_table:lnet": {
+   "independent": {
+    "all": 0.11921305037607664,
+    "Karnataka": 0.08591370027779952,
+    "Rajasthan": 0.09893447747810248
+   },
+   "max_abs_diff": 4.163336342344337e-17
+  },
+  "main_table:mf1": {
+   "independent": {
+    "all": 0.17081796869158197,
+    "Karnataka": 0.11755306044364792,
+    "Rajasthan": 0.15386555834326046
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "main_table:mf2": {
+   "independent": {
+    "all": 0.17099976121533955,
+    "Karnataka": 0.11713671966061957,
+    "Rajasthan": 0.1538337037886286
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "main_table:mf3": {
+   "independent": {
+    "all": 0.3570854701380793,
+    "Karnataka": 0.2263377771673673,
+    "Rajasthan": 0.35246602488004497
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "main_table:geo_gsv_lora": {
+   "independent": {
+    "all": 0.4440487653373554,
+    "Karnataka": 0.32155741497510926,
+    "Rajasthan": 0.43507587433864553
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "main_table:geo_s2_tcnn": {
+   "independent": {
+    "all": 0.16909774355001575,
+    "Karnataka": 0.12113362456230246,
+    "Rajasthan": 0.14604620316796568
+   },
+   "max_abs_diff": 6.938893903907228e-17
+  },
+  "fewshot:mf1:k1:shot42": {
+   "independent": {
+    "all": 0.05356087118775235,
+    "Karnataka": 0.056801826745631286,
+    "Rajasthan": 0.07491088394767687
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "fewshot:mf1:k1:shot43": {
+   "independent": {
+    "all": 0.053722586833401406,
+    "Karnataka": 0.054893097356805996,
+    "Rajasthan": 0.07156422168202
+   },
+   "max_abs_diff": 9.71445146547012e-17
+  },
+  "fewshot:mf1:k1:shot44": {
+   "independent": {
+    "all": 0.052130137595000924,
+    "Karnataka": 0.0574323866307801,
+    "Rajasthan": 0.06992974869950999
+   },
+   "max_abs_diff": 9.71445146547012e-17
+  },
+  "fewshot:mf1:k10:shot42": {
+   "independent": {
+    "all": 0.09477001874807969,
+    "Karnataka": 0.06647025582307214,
+    "Rajasthan": 0.08935058132527456
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf1:k10:shot43": {
+   "independent": {
+    "all": 0.09611738215324353,
+    "Karnataka": 0.06748560810143225,
+    "Rajasthan": 0.08743051495351242
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf1:k10:shot44": {
+   "independent": {
+    "all": 0.0963579852392412,
+    "Karnataka": 0.07349579151343663,
+    "Rajasthan": 0.08522511480151605
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf1:k100:shot42": {
+   "independent": {
+    "all": 0.12435399834158269,
+    "Karnataka": 0.08687692858977952,
+    "Rajasthan": 0.10969150991599753
+   },
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "fewshot:mf1:k100:shot43": {
+   "independent": {
+    "all": 0.11572631704334617,
+    "Karnataka": 0.0752279316349666,
+    "Rajasthan": 0.10514175800838375
+   },
+   "max_abs_diff": 1.1102230246251565e-16
+  },
+  "fewshot:mf1:k100:shot44": {
+   "independent": {
+    "all": 0.11881464001126392,
+    "Karnataka": 0.08182992590616744,
+    "Rajasthan": 0.10419181760029646
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf2:k1:shot42": {
+   "independent": {
+    "all": 0.055791665731377095,
+    "Karnataka": 0.055411688654806376,
+    "Rajasthan": 0.06971729093435983
+   },
+   "max_abs_diff": 9.71445146547012e-17
+  },
+  "fewshot:mf2:k1:shot43": {
+   "independent": {
+    "all": 0.05782488900968726,
+    "Karnataka": 0.055429757113391445,
+    "Rajasthan": 0.06933917212855283
+   },
+   "max_abs_diff": 6.245004513516506e-17
+  },
+  "fewshot:mf2:k1:shot44": {
+   "independent": {
+    "all": 0.06502957509242131,
+    "Karnataka": 0.05849669853660365,
+    "Rajasthan": 0.06972561341956288
+   },
+   "max_abs_diff": 6.938893903907228e-17
+  },
+  "fewshot:mf2:k10:shot42": {
+   "independent": {
+    "all": 0.062468508779840434,
+    "Karnataka": 0.0618491860655143,
+    "Rajasthan": 0.07315110538819006
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf2:k10:shot43": {
+   "independent": {
+    "all": 0.06499955670108984,
+    "Karnataka": 0.06141183569487366,
+    "Rajasthan": 0.07293018122352454
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "fewshot:mf2:k10:shot44": {
+   "independent": {
+    "all": 0.06521324555262742,
+    "Karnataka": 0.06279871676686949,
+    "Rajasthan": 0.07126105781624702
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "fewshot:mf2:k100:shot42": {
+   "independent": {
+    "all": 0.12065876072943499,
+    "Karnataka": 0.0840465874268645,
+    "Rajasthan": 0.10649989640570819
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "fewshot:mf2:k100:shot43": {
+   "independent": {
+    "all": 0.12353214771932935,
+    "Karnataka": 0.08275749788256809,
+    "Rajasthan": 0.10857783712954694
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "fewshot:mf2:k100:shot44": {
+   "independent": {
+    "all": 0.12166217877096185,
+    "Karnataka": 0.08450547177956137,
+    "Rajasthan": 0.10351913719261849
+   },
+   "max_abs_diff": 8.326672684688674e-17
+  },
+  "t140:crossfit": {
+   "independent": {
+    "all": 0.13888934054935495,
+    "Karnataka": 0.08784808179451783,
+    "Rajasthan": 0.14159593667278753
+   },
+   "max_abs_diff": 5.551115123125783e-17
+  },
+  "t140:zeroshot": {
+   "independent": {
+    "all": 0.10597930581783876,
+    "Karnataka": 0.075666099099439,
+    "Rajasthan": 0.1111910068771186
+   },
+   "max_abs_diff": 9.71445146547012e-17
+  }
+ }
+}

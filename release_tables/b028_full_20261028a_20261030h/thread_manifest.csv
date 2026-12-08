@@ -1,0 +1,19 @@
+arms,jobs,cpus_per_task,cpu_threads,device
+"B029 reference (T133e training, all CPU arms)",run_t133e_train.sbatch,8,"8 (torch.set_num_threads, XGBoost n_jobs)",CPU
+"B028 main + sensitivity CPU arms: s2_tcnn, s1_tcnn, ps_tcnn, s12_tcnn, s2_tcnn_loc, s2_mlp(+_apsel), lnet, lsinr, s2_xgb, ae_xgb, presto_xgb, tessera_xgb","cpu_A (seed 42) / cpu_B (seeds 43, 44)",4,"4 (torch.set_num_threads, XGBoost n_jobs)",CPU
+"B028 T136 location-source arms (sinr_ext_ft, satclip_tgt, satclip_ext_ft, lnet_satclip, lnet_sinrext; frozen sinr_ext, satclip_ext)",cpu_A / cpu_B,4,4,CPU
+"B028 few-shot CPU arms (s2_tcnn, ps_tcnn, s1_tcnn, ae_xgb, presto_xgb, tessera_xgb, lsinr)",cpu_A / cpu_B,4,4,CPU
+"B028 LoRA arms gsv_lora, skysat_lora (main + few-shot)",gpu_A / gpu_B,8,not pinned (torch default); training on GPU,1 GPU (model per run: gpu_models.csv)
+Presto embeddings (frozen),presto_embed,8,8 (input construction single-threaded per pixel),CPU
+Intermediate fusion configs 1-2 (main + few-shot),"midfusion mf-c1/mf-c2, mf-fs-c1/mf-fs-c2",8,8,CPU
+Intermediate fusion config 3,midfusion mf-c3,8,8; image branches on GPU,1 GPU (gpu_models.csv)
+"T137 Part B (S2 TempCNN, SINR retraining)",t137 partb,8,8,CPU
+T140 S2 TempCNN on pseudo-labels,t140 s2,8,8,CPU
+T140 cross-fit GSV LoRA / zero-shot,t140 crossfit / zeroshot,8,not pinned; GPU,1 GPU (gpu_models.csv)
+"T141 few-shot grid CPU arms (s2_tcnn, ps_tcnn, lsinr; k 3/30/300/1000)",t141 cpu_s42/s43/s44,4,4 (as the P2 few-shot arms),CPU
+T141 few-shot grid gsv_lora,t141 gpu2_s42/s43/s44 (resubmitted; 4 CPUs),4,not pinned; GPU,1 GPU (gpu_models.csv)
+"T146 few-shot grid ae_xgb, tessera_xgb (k 3/30/300/1000)",t141 t146_cpu_s42/s43/s44,4,"4 (XGBoost n_jobs, as the P2 few-shot arms)",CPU
+"T144 satellite / embedding MLP + XGBoost arms, joint s12ps_tcnn",t144 cpu_s42/s43/s44,8,"8 (torch.set_num_threads, XGBoost n_jobs)",CPU
+"T144 GSV backbones gsv_resnet50, gsv_vit_b16_lora, gsv_clip_lora",t144 gpu_<arm>,4,not pinned; GPU,1 GPU (gpu_models.csv)
+"T145 SkySat backbones skysat_resnet50, skysat_vit_b16_lora, skysat_clip_lora",t144 gpu_<arm>,4,not pinned; GPU,1 GPU (gpu_models.csv)
+"SkySat check baselines (logistic regression, XGBoost)",skysat baselines,8,sklearn/XGBoost (XGBoost n_jobs 8),CPU
