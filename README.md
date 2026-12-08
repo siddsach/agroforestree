@@ -8,6 +8,22 @@ paper needs; data and large outputs live in the public releases listed below.
 | Tree-species identification (Tables 1-2, Figures 3-4, appendix) | `reproduction/b028_public_reproduction_20261021/README.md` | [source.coop/planet/agroforestry-tree-species-identification-india](https://source.coop/planet/agroforestry-tree-species-identification-india) |
 | Individual-tree detection (detection table) | `detection/README_REPRO.md`, `detection/reproduce.sh` | [source.coop/planet/agroforestry-individual-tree-detection-india](https://source.coop/planet/agroforestry-individual-tree-detection-india) (2026-05-05 release) |
 
+## Start here
+
+| I want to... | Go to |
+|---|---|
+| See the paper's species results (Tables 1-2) | `figures/out/table1_main.csv`, `figures/out/table2_per_species.csv` |
+| See the paper's detection results | `detection/repro_may_release/results/table-paper/summary.md` |
+| Rebuild the paper's figures and tables | `python figures/make_paper_figures.py` (see `figures/README.md`) |
+| Rerun the species benchmark from the public data | `reproduction/b028_public_reproduction_20261021/README.md` |
+| Rerun the detection benchmark | `bash detection/reproduce.sh` (see `detection/README_REPRO.md`) |
+| See how trees are linked to street-level images | `crossview/README.md`, `examples/crossview_demo.py` |
+| Read the dataset documentation | `release_docs/` (datasheet, Croissant, limitations) |
+
+Folder and file names carry the internal identifiers of the runs that produced the paper's numbers (for example
+`b028` = the species benchmark reproduction, `b029` = the Sentinel-1/2 re-export, `t1xx_*.py` = one analysis each);
+every script starts with a one-line description of what it does.
+
 Project page: https://siddsach.github.io/agroforestree (source in `docs/`, served by GitHub Pages).
 
 ## Layout
