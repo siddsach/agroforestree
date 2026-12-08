@@ -1,11 +1,11 @@
 # ML reproducibility checklist (DRAFT, T142, 2026-10-29)
 
 Answers for the B028 benchmark (attempt `full_20261028a`). Paths are relative to the repository; "bundle" =
-`release_tables/b028_full_20261028a_20261029e/` (or the latest bundle version).
+`results/species/`.
 
 ## Models and algorithms
 
-- **Clear description of the setting, models and algorithms.** Yes: `reproduction/b028_public_reproduction_20261021/README.md` and the module docstrings (each protocol was
+- **Clear description of the setting, models and algorithms.** Yes: `species/README.md` and the module docstrings (each protocol was
   declared before running).
   Paper methods section: PLACEHOLDER.
 - **Complexity / cost.** Measured GPU-hours and CPU-hours per stage in the B028 README (main run: 13.4 GPU-h, about 180
@@ -19,10 +19,10 @@ Answers for the B028 benchmark (attempt `full_20261028a`). Paths are relative to
   per-species support).
 - **Splits.** Frozen 10 km blocked spatial 5-fold cross-validation; inner validation (inner fold 0 of each outer fold)
   for every choice (epochs, early stopping, fusion weights, model selection); test folds scored once. Fold files are
-  regenerated deterministically by `b028.py` and checked against pinned SHA256s (`release_contract.json`). 1/5/15 km
+  regenerated deterministically by `benchmark.py` and checked against pinned SHA256s (`release_contract.json`). 1/5/15 km
   blocks as sensitivity.
 - **Excluded data and preprocessing.** Benchmark = core-19 pool (17,671 pixels; non-core species all-negative);
-  preprocessing in DATASHEET.md and `reproduction/b029_s2_reexport_20261023/`. Exclusions: k500 and historical
+  preprocessing in DATASHEET.md and `species/satellite/`. Exclusions: k500 and historical
   architectures (`release_contract.json` > `exclusions`).
 - **Download.** Public data: Source Cooperative (CC BY-NC 4.0). Inputs without a public route are listed with their
   interim route in `inputs.lock.json` (`public_gap`); `acquire.py` stages and SHA256-verifies all 24 inputs.
@@ -32,13 +32,13 @@ Answers for the B028 benchmark (attempt `full_20261028a`). Paths are relative to
 
 - **Dependencies.** Apptainer container (SHA256-pinned, Python 3.10, torch 2.1.2, sklearn 1.5.1, xgboost 2.1.0) and a
   hash-locked featurisation venv (`env/requirements-featurize.lock.txt`, installed with `--require-hashes`).
-- **Training and evaluation code.** `b028.py` (one-command DAG: inputs, features, folds, training, views, evaluations,
+- **Training and evaluation code.** `benchmark.py` (one-command DAG: inputs, features, folds, training, views, evaluations,
   independent check), add-on scripts (`midfusion*.py`, `t137`-`t141`, `skysat_check.py`), release tables
-  (`t125_release_tables.py`).
+  (`release_tables.py`).
 - **Pretrained models.** BioCLIP-2 (pinned converted weights, SHA256 `bafd2bdf...`), Presto (`559c9d76...`), SatCLIP,
   TESSERA v1.0 embeddings; all hash-pinned in `inputs.lock.json` / `release_contract.json`.
-- **README with commands and results.** `reproduction/b028_public_reproduction_20261021/README.md`; results in the bundle.
-- **Tests and CI.** 26 offline tests (`test_b028_pipeline.py`), smoke mode (`b028.py run --mode smoke`).
+- **README with commands and results.** `species/README.md`; results in the bundle.
+- **Tests and CI.** 26 offline tests (`test_pipeline.py`), smoke mode (`benchmark.py run --mode smoke`).
 
 ## Experimental results
 

@@ -1,5 +1,5 @@
 {
- "bundle": "b028_full_20261028a_20261030h",
+ "bundle": "species",
  "fewshot_arm_sources": {
   "gsv_lora": "bundle item 6 (T141)",
   "s2_tcnn": "bundle item 6 (T141)",

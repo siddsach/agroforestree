@@ -1,1 +1,20 @@
-experiments/reannotated/MANIFEST_SHA256.csv
+kind,name,location,sha256,notes
+dataset,release_SHA256SUMS (13546 files),pinned/release_SHA256SUMS,d71e0bfd80ccce5e385ca9c0728a9d014bac865f7d7cd8ed70d3a71c59d5001a,Source Cooperative planet/agroforestry-individual-tree-detection-india; every file checked by fetch_release.py
+dataset,S3 listing snapshot (54022 objects),pinned/source_listing_20261118.json,fdf925092f4de3cf89e486bac92ee6802e618be71032bcbc2d14370108c88f88,key/size/ETag/LastModified
+protocol,protocol-v1.json,pinned/protocol-v1.json,573bbf3bf8d196e3b18ecde1c60a308edc7fd9887938f467ed26bda8558e339d,split B + geographic val carve + dedup + iscrowd fix
+protocol,size_bins-v1.json,pinned/size_bins-v1.json,c7c0400ccf55377897d2ba7aa45eec408171d4f3db97d98d390b4a49ece1c43e,test GT crown-size tertiles
+code,siddsach/treeshift,github.com/siddsach/treeshift@0fc2763,,May code base; vendored in code/ with code_additions.patch (seed flags only)
+code,code_additions.patch,code_additions.patch,2092173fd6f04f9c9d39729b7bbe461091dcaf6150205db03b43d6b6c9dfb584,
+weights,grounding_dino_swin-t_pretrain_obj365_goldg_grit9m_v3det_20231204_095047-b448804b.pth,$WEIGHTS/grounding_dino_swin-t_pretrain_obj365_goldg_grit9m_v3det_20231204_095047-b448804b.pth,b448804bb1af6fa688887f0f2454625edbeeae4e868bc95620e3e6413581051a,
+weights,model_final_280758.pkl,$WEIGHTS/fvcore/detectron2/COCO-Detection/faster_rcnn_R_50_FPN_3x/137849458/model_final_280758.pkl,3c25caca37baabbff3e22cc9eb0923db165a0c18b867871a3bf3570bac9b7ef0,
+weights,model_final_f10217.pkl,$WEIGHTS/fvcore/detectron2/COCO-InstanceSegmentation/mask_rcnn_R_50_FPN_3x/137849600/model_final_f10217.pkl,9a737e290372f1f70994ebcbd89d8004dbb3ae30a605fd915a190fa4a782dd66,
+weights,resnet50-0676ba61.pth,$WEIGHTS/torch-hub/resnet50-0676ba61.pth,0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a,
+weights,model.safetensors,$WEIGHTS/hf/bert-base-uncased-snapshots/86b5e0934494bd15c9632b12f734a8a67f723594/model.safetensors,68d45e234eb4a928074dfd868cead0219ab85354cc53d20e772753c6bb9169d3,
+weights,dinov3_vits16_pretrain_lvd1689m-08c60483.pth,$DINOV3_VITS_WEIGHTS,,MISSING: gated on HF; needed for pdetr_dinov3s
+container,detectron.sif,/oak/stanford/groups/dlobell/siddsach/containers/may-release-repro-20261118/detectron.sif,8f9967cf78686c53f72a5b90efd427c2fcfbf085c6ae1bbdd41962739419f3d4,built from treeshift@0fc2763 detectron.def (apt retries added); torch 2.1.2+cu121; detectron2 247691a1; packages pinned/detectron_sif_packages.txt
+container,tree-shift.sif,/oak/stanford/groups/dlobell/siddsach/containers/may-release-repro-20261118/tree-shift.sif,e2251cb57302efd2064f7f7b30140b2fc028813bca00a0dafd22782c59a83c9c,built from treeshift@0fc2763 tree-shift.def (apt retries added); torch 1.13.1+cu116; mmdet 3.3.0; GroundingDINO 856dde20; dinov3 31703e4c; packages pinned/tree-shift_sif_packages.txt
+code,code-ba947d5bd1cb.tar,<campaign>/code-ba947d5bd1cb.tar,cfbab24df2314bd823cba1849491fa91002526aa2316b21a29813324ee3c5b75,git archive of detection/code (seed-0 runs except Plain-DETR selection)
+code,code-86738542be5d.tar,<campaign>/code-86738542be5d.tar,674b2c4ef49decbbe0847f563b0fa2d2ca88781923f206f45b20f6af933868bd,git archive of detection/code with the corrected dataset name in code/repro (Plain-DETR selection and seeds 1-2)
+result,results/table-paper/summary.md,results/table-paper/summary.md,32a03440779fd24ef0ae5b364ba77ee412d3038f3a748b5bb1470339d7c65f7e,paper table 2026-11-20 (job 53078495)
+result,results/table-paper/runs_long.csv,results/table-paper/runs_long.csv,58dbad8c07578131c273ea5f243e6cfca765d02e83513067fd70ca5ce656a206,paper table 2026-11-20 (job 53078495)
+result,results/table-paper/RECHECK.json,results/table-paper/RECHECK.json,a528892376280a7496fdd238614b6e7deaa4affa99488dc594834faacb6bb0a1,paper table 2026-11-20 (job 53078495)

@@ -1,14 +1,29 @@
 cff-version: 1.2.0
-message: "Citation metadata is provisional until the project owner approves a release."
-title: "agroforestree"
+message: "If you use this code or data, please cite the paper below."
+title: "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification"
 type: software
 authors:
   - family-names: "Sachdeva"
     given-names: "Siddharth"
+  - family-names: "Tadeparti"
+    given-names: "Sidharth"
+  - family-names: "Ingelsson"
+    given-names: "Hugo"
+  - family-names: "Lopez"
+    given-names: "Isabel"
+  - family-names: "Nalawade"
+    given-names: "Aaditya"
+  - family-names: "Salecha"
+    given-names: "Aadesh"
+  - family-names: "Biradar"
+    given-names: "Chandrashekhar"
+  - family-names: "Lobell"
+    given-names: "David B."
 license: "PolyForm-Noncommercial-1.0.0"
 repository-code: "https://github.com/siddsach/agroforestree"
-version: "unreleased-dmlr-phase2-20260807"
+url: "https://siddsach.github.io/agroforestree"
+version: "1.0.0"
 abstract: >-
-  Validated software and artifact metadata for DMLR Phase 2 tree-species
-  classification analyses using ground imagery, satellite time series, and
-  foundation-model features in Karnataka and Rajasthan.
+  Code and released results for Agroforestree, a multimodal dataset for individual tree detection and tree-species
+  identification in Indian agroforestry: the species and detection benchmarks, the NUTMGS cross-view
+  geolocalization, paper figures and dataset documentation.

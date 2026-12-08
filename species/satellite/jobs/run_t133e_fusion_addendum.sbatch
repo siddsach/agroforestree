@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+#SBATCH --job-name=b029-t133e-fusion
+#SBATCH --partition=serc
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=24G
+#SBATCH --time=02:00:00
+#SBATCH --output=/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023/t133e/logs/fusion-%j.out
+# Fusion addendum: simplex late fusion of stored 10 km runs, paired bootstraps.
+# Trains nothing. Run once, after the s2ps_tcnn2 training array.
+set -euo pipefail
+REPO=/scratch/groups/dlobell/siddsach/agroforestree_experiments/SpeciesMapping
+DATA=/scratch/groups/dlobell/siddsach/data/speciesmapping_s2_reexport_20261023
+SIF=/scratch/groups/dlobell/siddsach/data/speciesmapping_dmlr_recovery_dependencies_20260805/container/speciesmap_recovery_20260805.sif
+CODE=$REPO/species/satellite
+(cd "$REPO" && git rev-parse HEAD) > $DATA/t133e/logs/code_commit_fusion_${SLURM_JOB_ID}.txt
+apptainer exec -B /scratch "$SIF" python -W ignore $CODE/late_fusion.py --block 10 --workers 8

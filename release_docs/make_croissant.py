@@ -1,4 +1,4 @@
-"""Generate release_docs/croissant.json (Croissant 1.0 core + minimal RAI) for the DMLR submission (T142 draft).
+"""Generate release_docs/croissant.json (Croissant 1.0 core + minimal RAI).
 
 Usage: python3 make_croissant.py BUNDLE_DIR LOCK_JSON OUT_JSON
 Hashes of public files come from the B028 inputs lock (verified against Source Cooperative); hashes of benchmark files
@@ -112,12 +112,12 @@ def main():
                         "modalities, fusion, few-shot learning, supersampling and pseudo-labels. Raw Street View images are not "
                         "redistributed. Version 1.0.0 = public data release of 2026-05-05 + B028 benchmark of 2026-10-29."),
         "url": "https://source.coop/planet/agroforestry-tree-species-identification-india",
-        "sameAs": "PLACEHOLDER (DMLR reviewer URL / DOI)",
+        "sameAs": "PLACEHOLDER (DOI)",
         "license": "https://creativecommons.org/licenses/by-nc/4.0/",
         "version": "1.0.0",  # benchmark version; public data release of 2026-05-05 + B028 benchmark of 2026-10-29
         "datePublished": "2026-05-05",
         "creator": [{"@type": "sc:Person", "name": "PLACEHOLDER (author list)"}],
-        "citeAs": "PLACEHOLDER (BibTeX of the DMLR paper)",
+        "citeAs": "PLACEHOLDER (paper BibTeX)",
         "keywords": ["tree species", "agroforestry", "India", "remote sensing", "street-level imagery", "Sentinel-2", "Sentinel-1",
                      "PlanetScope", "SkySat", "multimodal", "few-shot", "benchmark"],
         "isLiveDataset": False,

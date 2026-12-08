@@ -1,9 +1,9 @@
 # Datasheet: Agroforestry tree-species identification, India (Karnataka + Rajasthan)
 
-DRAFT for the DMLR submission (T142, 2026-10-29), following Gebru et al., "Datasheets for Datasets". Facts come from the
+Datasheet following Gebru et al., "Datasheets for Datasets". Facts come from the
 public release files (`README.md`, `dataset_summary.json`, `croissant.json` on Source Cooperative, release of
 2026-05-05), the repository (code, audits) and the B028 release bundle
-(`release_tables/b028_full_20261028a_20261030h/`). Items marked **PLACEHOLDER** must be filled by the authors.
+(`results/species/`). Items marked **PLACEHOLDER** must be filled by the authors.
 
 ## Motivation
 
@@ -29,7 +29,7 @@ public release files (`README.md`, `dataset_summary.json`, `croissant.json` on S
 - **Benchmark additions (B028).** Earth Engine re-exports of S2 and S1 (2022-2023, every acquisition; see
   Preprocessing), a PlanetScope re-export, AlphaEarth, Presto and TESSERA embeddings, frozen fold files (10 km primary;
   1/5/15 km sensitivity), shot lists for few-shot evaluation, and all predictions and tables
-  (`release_tables/.../MANIFEST.csv`).
+  (`results/species/MANIFEST.csv`).
 - **Labels.** Species of the tree as annotated by people on street-level imagery (`species_label`; `label_status` =
   labeled / no_tree / unlabeled; `species_all` lists all species annotated around the location). The benchmark target is
   a hard one-hot over the 19 most frequent ("core") species; pixels whose species is outside the core 19 (1,548 of
@@ -96,13 +96,13 @@ public release files (`README.md`, `dataset_summary.json`, `croissant.json` on S
   v1.0 (2024) at the pixel centre.
 - **Raw data retained?** Yes: per-acquisition rows with UTC time and quality fields are kept (archived; public release of
   the re-exports is PLACEHOLDER, see HOSTING_MAINTENANCE.md).
-- **Software.** All preprocessing code is in the repository (`reproduction/b029_s2_reexport_20261023/`,
-  `reproduction/b028_public_reproduction_20261021/`).
+- **Software.** All preprocessing code is in the repository (`species/satellite/`,
+  `species/`).
 
 ## Uses
 
 - **Used for.** The paper's multimodal benchmark (single sources, fusion, few-shot, supersampling simulation,
-  pseudo-labels; `release_tables/.../paper_items/`).
+  pseudo-labels; `results/species/paper_items/`).
 - **Other possible uses.** Species mapping research, label-efficient learning, sensor-fusion methods, active sampling of
   rare species.
 - **Should not be used for.** Decisions about individual landowners, enforcement, or land tenure; claims about species

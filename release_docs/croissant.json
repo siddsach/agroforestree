@@ -55,7 +55,7 @@
  "name": "Agroforestry tree-species identification benchmark (India)",
  "description": "Individual trees in Karnataka and Rajasthan (India) with species labels annotated on street-level imagery, SkySat RGB crops, Sentinel-1/Sentinel-2/PlanetScope time series and Street View panorama ids, plus the B028 benchmark: 17,671-pixel core-19 pool, frozen 10 km blocked spatial folds and results for single modalities, fusion, few-shot learning, supersampling and pseudo-labels. Raw Street View images are not redistributed. Version 1.0.0 = public data release of 2026-05-05 + B028 benchmark of 2026-10-29.",
  "url": "https://source.coop/planet/agroforestry-tree-species-identification-india",
- "sameAs": "PLACEHOLDER (DMLR reviewer URL / DOI)",
+ "sameAs": "PLACEHOLDER (DOI)",
  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
  "version": "1.0.0",
  "datePublished": "2026-05-05",
@@ -65,7 +65,7 @@
    "name": "PLACEHOLDER (author list)"
   }
  ],
- "citeAs": "PLACEHOLDER (BibTeX of the DMLR paper)",
+ "citeAs": "PLACEHOLDER (paper BibTeX)",
  "keywords": [
   "tree species",
   "agroforestry",

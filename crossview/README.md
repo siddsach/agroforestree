@@ -47,7 +47,7 @@ compass directions are colour-coded, so the demo's crops can be checked by eye.
 - The original images were requested by location (nearest panorama), not by panorama id, so the stored panorama id is
   very likely but not guaranteed to be the one photographed. `GoogleStreetView.view` and the hydration code request by
   panorama id.
-- The released hydration code (`reproduction/b028_public_reproduction_20261021/hydrate_gsv_strict.py`) uses pitch 0
+- The released hydration code (`species/hydrate_gsv_strict.py`) uses pitch 0
   and 640 x 640, while the original captures used pitch 3 and 600 x 400; rehydrated images therefore differ slightly in
   framing from the annotated ones.
 - Occlusion only considered crowns detected in the same 30 m window; an audit found about 2,000 trees with a nearer

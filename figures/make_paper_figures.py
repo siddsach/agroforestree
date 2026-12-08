@@ -1,4 +1,4 @@
-"""B028 T147: DMLR paper figures, tables and numbers (declared before running).
+"""Paper figures, tables and numbers (declared before running).
 
 Builds the paper's figures, tables and numbers from the pinned release bundle. One function per item:
 
@@ -12,7 +12,7 @@ Builds the paper's figures, tables and numbers from the pinned release bundle. O
   numbers()   every number the text quotes                    -> out/numbers.tex (+ numbers.csv)
 
 Sources (nothing is retrained or re-evaluated here):
-  * the pinned release bundle (default `release_tables/b028_full_20261028a_20261030h`): MANIFEST.csv must have the
+  * the pinned release bundle (default `results/species`): MANIFEST.csv must have the
     pinned SHA256 (PINNED below) and every bundle file read must match its MANIFEST row;
   * items not yet in a bundle are read from their staged locations, and their SHA256 is written to out/SOURCES.csv:
       per-seed T143 tables  (bundle `paper_items/7b_t143_perseed_*` if present, else --perseed DIR),
@@ -36,10 +36,10 @@ import numpy as np
 import pandas as pd
 
 REPO = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO / "reproduction" / "b028_public_reproduction_20261021"))
+sys.path.insert(0, str(REPO / "species"))
 PINNED = {"b028_full_20261028a_20261029g": "89fd7141004760c3172bcd87b69c1a66fc9caa0ddefbb49f4dd58541dfc9ad6f",
-          "b028_full_20261028a_20261030h": "7650e520f3451b610b2152db8ae5c7613cc2c8d4042d7ed7a0e567dbafa2933b"}
-DEFAULT_BUNDLE = REPO / "release_tables" / "b028_full_20261028a_20261030h"
+          "species": "c4bb857933edd340a0cc7b6e46bbfb17e59f2d5c420cc04e8591ef6a550becb3"}
+DEFAULT_BUNDLE = REPO / "results" / "species"
 DEFAULT_PERSEED = Path("/scratch/groups/dlobell/siddsach/data/agroforestree_outputs/b028_public_reproduction_20261021/"
                       "attempts/full_20261028a/t143_perseed_20261030b")
 T146_DIRS = [REPO / "analysis_outputs" / "20261030_t146_scaling_law",
@@ -109,7 +109,7 @@ class Sources:
         rel = f"paper_items/7b_{name}"
         if self.has(rel):
             return self.bundle_csv(rel)
-        return self.staged_csv(self.perseed / name, "staged:t143_perseed")
+        return self.staged_csv(self.perseed / name, "staged:per_seed_tables")
 
     def write_log(self):
         pd.DataFrame(self.log).drop_duplicates().to_csv(self.out / "SOURCES.csv", index=False)
@@ -333,7 +333,7 @@ def validation_panel(axv, cv, al, pv, rows):
 
 def figureA_scaling_fits(S, sp, out):
     """Appendix: per-species scaling fits (top 5) for S2, PS, S2 + PS + location and SINR."""
-    import t141_fit
+    import fewshot_fit
     cv, src = fewshot_curves(S)
     al, pv = fit_inputs(S)
     panels = FIT_PANELS
@@ -363,7 +363,7 @@ def figureA_scaling_fits(S, sp, out):
                 sp_pts.append((s, u.n.values, u.ap.values))
         can_fit = not miss and len(sp_pts) > 0
         if can_fit:
-            alpha, c_v, d_v, _ = t141_fit.fit_power([x[:-1] for _, x, _ in sp_pts], [y[:-1] for _, _, y in sp_pts])
+            alpha, c_v, d_v, _ = fewshot_fit.fit_power([x[:-1] for _, x, _ in sp_pts], [y[:-1] for _, _, y in sp_pts])
             idx = {s: i for i, (s, _, _) in enumerate(sp_pts)}
         for s in top5:
             i = species.index(s)

@@ -1,5 +1,0 @@
-# T139 scaling-fit predictability check (2026-10-28)
-
-Declared (T139) before running; no retraining. `t139_final.md` = FINAL view (all-data AP = 3 model seeds; few-shot points = shot seeds 42/43/44, model seed 42); `t139_prelim_s42.md` = seed 42 / shot seed 42 only. Code `reproduction/b028_public_reproduction_20261021/t139_scaling.py`. Excluded (full training-positive count <= 100): Aegle marmelos, Samanea saman, Ziziphus jujuba.
-
-Reading (FINAL): a per-species log fit on k = 1/10/100 predicts the all-data AP well for the satellite and location models (MAE S2 TempCNN 0.022, PS TempCNN 0.024, SINR 0.021; Pearson r ~0.99; small bias: S2/PS under-predicted by ~0.02, SINR over-predicted by ~0.015). It fails for GSV LoRA (MAE 0.187, mean error -0.182: predicted macro 0.33 vs observed 0.51), consistent with the GSV few-shot curve being non-monotonic (k = 10 below k = 1) - the 10-epoch LoRA recipe learns poorly from tiny shot sets, so few-shot GSV points understate its data scaling. Three points per fit; the fit does not use any all-data result.

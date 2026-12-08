@@ -1,4 +1,4 @@
-# DMLR submission documents (DRAFTS, T142, 2026-10-29)
+# Dataset documentation (drafts)
 
 Drafted from facts in the repository, the public Source Cooperative release (README, dataset_summary.json,
 croissant.json of 2026-05-05) and the B028 release bundle. Nothing here has been uploaded or published. Every
@@ -14,4 +14,4 @@ file was added.
 | `REPRODUCIBILITY_CHECKLIST.md` | ML reproducibility checklist incl. thread-count and GPU disclosure |
 | `LIMITATIONS_IMPACT.md` | Limitations and societal-impact paragraphs |
 
-Regenerate the Croissant file after a new bundle version: `python3 make_croissant.py <bundle dir> reproduction/b028_public_reproduction_20261021/inputs.lock.json release_docs/croissant.json`, then validate (mlcroissant in a throwaway venv: `pip install --prefer-binary --only-binary=numpy,pandas,pyarrow,scipy mlcroissant`).
+Regenerate the Croissant file after a new bundle version: `python3 make_croissant.py <bundle dir> species/inputs.lock.json release_docs/croissant.json`, then validate (mlcroissant in a throwaway venv: `pip install --prefer-binary --only-binary=numpy,pandas,pyarrow,scipy mlcroissant`).

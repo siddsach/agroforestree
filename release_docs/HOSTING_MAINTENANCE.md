@@ -1,6 +1,6 @@
 # Hosting, licensing and maintenance plan (DRAFT, T142, 2026-10-29)
 
-DMLR follows the NeurIPS Evaluations & Datasets hosting guidelines: a reviewer-accessible URL, Croissant metadata (core +
+Following the NeurIPS Datasets & Benchmarks hosting guidelines: a reviewer-accessible URL, Croissant metadata (core +
 minimal RAI) and a hosting/licensing/maintenance plan. Source Cooperative is not one of the platforms that generate
 Croissant automatically (Harvard Dataverse, Kaggle, Hugging Face, OpenML), so this counts as self-hosting: we provide
 the URL and a hand-written, validated Croissant file (`release_docs/croissant.json`, validated with mlcroissant 1.1.1,
@@ -16,14 +16,14 @@ the review.
 | PlanetScope re-export (rows / derived features) | PLACEHOLDER | pending the Planet licence (raw rows vs derived features) | archived, not public |
 | AlphaEarth embeddings (pinned npz) | PLACEHOLDER | Google Earth Engine terms; regenerable with an Earth Engine account | archived |
 | Curated iNaturalist core-19 occurrence package | Zenodo, DOI PLACEHOLDER | CC BY-NC (per record licences, observers credited) | prepared, DOI not minted |
-| Google Street View imagery | not redistributed; panorama ids in the public release; users hydrate with their own API key (`reproduction/b028_public_reproduction_20261021/hydrate_gsv_strict.py`) | Google Maps Platform terms | by design |
-| Code and release tables | GitHub `siddsach/agroforestree` (tables: `release_tables/`) | Code: PolyForm Noncommercial 1.0.0; release tables: CC BY-NC 4.0 (`NOTICE.md`) | public repo state PLACEHOLDER |
+| Google Street View imagery | not redistributed; panorama ids in the public release; users hydrate with their own API key (`species/hydrate_gsv_strict.py`) | Google Maps Platform terms | by design |
+| Code and release tables | GitHub `siddsach/agroforestree` (tables: `results/`) | Code: PolyForm Noncommercial 1.0.0; release tables: CC BY-NC 4.0 (`NOTICE.md`) | public repo state PLACEHOLDER |
 | Full predictions, inputs and attempt logs (11 GB) | Oak + GCS (`gs://sidd_rajasthan/results/species_mapping/v3/b028_public_reproduction_20261029/`), private | - | PLACEHOLDER: public mirror for reviewers |
 
 ## Reviewer access
 
 - Data: the Source Cooperative URL above (no login needed).
-- Benchmark: PLACEHOLDER URL for the release bundle `release_tables/b028_full_20261028a_20261029{e or later}/` and code.
+- Benchmark: PLACEHOLDER URL for the release bundle `results/species/` and code.
 
 ## Maintenance and versioning
 
