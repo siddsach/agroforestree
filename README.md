@@ -3,7 +3,7 @@
 Code and results for **Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification**
 (Sachdeva, Tadeparti, Ingelsson, Lopez, Nalawade, Salecha, Biradar, Lobell).
 
-Project page: https://siddsach.github.io/agroforestree
+Paper: https://arxiv.org/abs/2612.12318 · Project page: https://siddsach.github.io/agroforestree
 
 ## Data
 
@@ -61,4 +61,14 @@ Datasets and released result tables: CC BY-NC 4.0. Third-party code keeps its ow
 
 ## Citation
 
-See `CITATION.cff`.
+```bibtex
+@article{sachdeva2026agroforestree,
+  title   = {Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification},
+  author  = {Sachdeva, Siddharth and Tadeparti, Sidharth and Ingelsson, Hugo and Lopez, Isabel and
+             Nalawade, Aaditya and Salecha, Aadesh and Biradar, Chandrashekhar and Lobell, David B.},
+  journal = {arXiv preprint arXiv:2612.12318},
+  year    = {2026}
+}
+```
+
+Also in `CITATION.cff`.
